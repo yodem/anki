@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "book": "Genesis 6–9 / Atrahasis, Gilgamesh XI",
+    "work": "Unit 03 — Biblical Flood Story",
+    "chapter": "3.4 The Flood Story in Other Mesopotamian Sources",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "03 Biblical Flood Story",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "What is the earliest mythological attestation of the Mesopotamian flood story, and who is its hero?",
+      "back": "The Sumerian flood story, preserved in only one fragmentary tablet (making full reconstruction difficult); it describes the creation of humankind and the divine plan to destroy humanity by flood, and names its hero Ziusudra, Sumerian for 'long life.'",
+      "context_logic": "Establishes the Sumerian version as the oldest layer of the tradition, with a hero-name ('long life') that recurs in altered form as 'Ut-napishtim' in the later Akkadian Gilgamesh tradition.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_03", "Sumerian_flood_story", "Ziusudra"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the 'Ark Tablet,' and what does it uniquely contain?",
+      "back": "An Akkadian tablet probably from the Old Babylonian period, deciphered in 2014 by Assyriologist Irving Finkel; it contains Ea's instructions to Atrahasis on boat-building not known from other flood sources, and reveals that Atrahasis's boat was built on a circular plan.",
+      "context_logic": "Introduces a major recent discovery that reshapes understanding of the boat's shape in the earliest Mesopotamian tradition, directly relevant to comparing boat designs across traditions.",
+      "source": "Ark Tablet",
+      "source_snippet": "Draw out the boat that you will make on a circular plan",
+      "tags": ["Concept", "Unit_03", "Ark_Tablet", "Irving_Finkel"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the shape of Atrahasis's boat in the Ark Tablet compare to the boats in Gilgamesh and in the Bible?",
+      "back": "The Ark Tablet describes a round boat, differing from the square-shaped boat in the Epic of Gilgamesh (equal length and breadth) and from Noah's rectangular, elongated boat in the Bible.",
+      "context_logic": "Shows that even within the Mesopotamian tradition itself the boat's shape was not fixed, complicating any simple one-to-one derivation of the biblical ark's design from a single Mesopotamian source.",
+      "source": "Ark Tablet; Gilgamesh XI",
+      "source_snippet": "let her length and breadth be equal",
+      "tags": ["Contrast", "Unit_03", "Ark_Tablet", "boat-shape"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "What new point of similarity to the biblical flood story did the Ark Tablet's discovery reveal, and how was it confirmed in Atrahasis itself?",
+      "back": "The Ark Tablet specifies that wild animals boarded the boat 'two by two'; following this discovery, Finkel reexamined the Atrahasis tablets and found broken traces of the same Akkadian phrase there too — paralleling the biblical detail that animals entered Noah's ark two by two.",
+      "context_logic": "A concrete example of how newly discovered texts can retroactively illuminate previously overlooked parallels in already-known tablets, strengthening the case for a shared 'two by two' animal-boarding motif.",
+      "source": "Ark Tablet; Genesis 6:19-20",
+      "source_snippet": "two by two the boat did [they enter]",
+      "tags": ["Verse-Text Relation", "Unit_03", "Ark_Tablet", "two-by-two"]
+    },
+    {
+      "type": "Context",
+      "front": "What is notable about the flood tablet found at Ugarit, given Ugarit's cultural affiliation?",
+      "back": "Although Ugarit's culture and language belong to the northwest-Semitic branch (close to Israelite culture), this particular flood tablet is written in Akkadian, not Ugaritic, and represents Mesopotamian rather than local tradition — so it is treated as another Mesopotamian version despite being found on the periphery of Mesopotamia.",
+      "context_logic": "Important methodological clarification: geographic proximity to Israel (Ugarit) does not make this a 'local' Canaanite tradition — it is textually and linguistically Mesopotamian, which matters for tracing how the tradition could have reached Canaan.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_03", "Ugarit", "Akkadian"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "What detail links the Ugarit flood tablet's timing of the flood's end to a specific verse in Genesis, and why is this significant?",
+      "back": "The Ugarit tablet says the flood ended 'at the beginning of the month'; Genesis 8:5 similarly notes that the tops of the mountains first became visible on the first day of the month — a chronological detail not paralleled in any other Mesopotamian flood version, suggesting the biblical scribes drew on a broader range of Mesopotamian flood traditions than just Atrahasis and Gilgamesh.",
+      "context_logic": "A key piece of evidence used in the next lecture to argue that no single Mesopotamian text can be identified as the sole source for the biblical flood story — parallels are scattered across multiple sources.",
+      "source": "Genesis 8:5",
+      "source_snippet": "at the beginning of the month",
+      "tags": ["Verse-Text Relation", "Unit_03", "Ugarit", "chronology"]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "book": "Genesis 6–9 / Atrahasis, Gilgamesh XI",
+    "work": "Unit 03 — Biblical Flood Story",
+    "chapter": "3.6 When and How did the Contact between the Flood Traditions Occur?",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "03 Biblical Flood Story",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Argument",
+      "front": "Given the strong resemblance between the biblical and Mesopotamian flood traditions, why do scholars conclude the flood tradition originated in Mesopotamia rather than in Canaan/Israel?",
+      "back": "The flood tradition is deeply rooted in Mesopotamia — attested in multiple Sumerian and Akkadian versions, embedded in the two most important canonical literary works (Atrahasis, Gilgamesh), and briefly alluded to elsewhere (Sumerian King List) — while the biblical version shows specific signs of foreign origin, suggesting the direction of borrowing ran from Mesopotamia to Israel.",
+      "context_logic": "Establishes the scholarly consensus on the direction of dependence before presenting the specific linguistic and geographic evidence supporting it.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_03", "direction-of-borrowing"]
+    },
+    {
+      "type": "Concept",
+      "front": "What linguistic evidence in Genesis 6:14 points to a Mesopotamian origin for the biblical flood story?",
+      "back": "God instructs Noah to seal the ark 'from within and without with bitumen'; the Hebrew term kofer in this sense is unique to this text and was borrowed from the Akkadian word kupru — and sealing ships with bitumen inside and out was standard Mesopotamian shipbuilding technology, not a local Canaanite practice.",
+      "context_logic": "A loanword combined with a specific foreign technology is strong evidence of direct cultural borrowing rather than mere shared regional background, supporting the Mesopotamian-origin argument.",
+      "source": "Genesis 6:14",
+      "source_snippet": "seal it from within and without with bitumen",
+      "tags": ["Concept", "Unit_03", "kofer", "loanword"]
+    },
+    {
+      "type": "Verse",
+      "front": "What geographic evidence in Genesis 8:4 supports a Mesopotamian rather than local Canaanite origin for the flood story?",
+      "back": "The ark rests on 'the mountains of Ararat' — a name reminiscent of Urartu, a region north of Assyria in present-day Armenia; scholars generally locate biblical Ararat east of Canaan, closer to Mesopotamia, rather than within the land of Israel itself.",
+      "context_logic": "Alongside the bitumen loanword, this is the second major piece of internal biblical evidence pointing toward a Mesopotamian geographic and cultural origin for the flood tradition.",
+      "source": "Genesis 8:4",
+      "source_snippet": "the mountains of Ararat",
+      "tags": ["Verse", "Unit_03", "Ararat", "Urartu"]
+    },
+    {
+      "type": "Context",
+      "front": "What environmental argument do some scholars make for why the flood tradition would have originated in Mesopotamia rather than Canaan?",
+      "back": "A flood sweeping away the earth was a more natural, plausible idea in flood-prone Mesopotamia (with its major rivers and periodic flooding) than in the more rocky, less flood-prone terrain of Canaan.",
+      "context_logic": "A supplementary, non-textual argument for Mesopotamian origin based on physical geography, complementing the linguistic (kofer) and toponymic (Ararat) evidence.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_03", "geography"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why do scholars argue that no single Mesopotamian text can be identified as the exclusive source of the biblical flood story?",
+      "back": "The parallels are spread across different sources rather than concentrated in one text — for example, the biblical detail that the flood ended 'at the beginning of the month' is only paralleled in the Ugarit flood tablet, not in Atrahasis or Gilgamesh, suggesting the biblical scribes were familiar with additional Mesopotamian flood traditions that have not survived.",
+      "context_logic": "This nuances the 'direct literary dependence' claim from earlier lectures: dependence is real but diffuse, drawing on a broader Mesopotamian flood tradition rather than copying a single known text.",
+      "source": "Genesis 8:5",
+      "source_snippet": "the first of the month",
+      "tags": ["Argument", "Unit_03", "textual-diffusion"]
+    },
+    {
+      "type": "Context",
+      "front": "Why can the historical question of exactly when Hebrew authors encountered the Mesopotamian flood tradition not be answered with certainty?",
+      "back": "There is no hard data for dating the composition of the flood story in Genesis, and the question is tied to the broader, still-disputed problem of dating the Pentateuch as a whole.",
+      "context_logic": "Sets realistic limits on what the historical-critical method can establish here, motivating the shift in the next lectures toward theological/literary comparison rather than further historical dating attempts.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_03", "dating-the-Pentateuch"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is the fourteenth-century-BCE hypothesis for how the flood story reached Israel, and what evidence supports it?",
+      "back": "Some scholars suggest the flood story traveled from Mesopotamia to Canaan in the fourteenth century BCE, when Canaan was under Mesopotamian cultural influence, Akkadian served as an international language, and Canaanite scribes knew Akkadian literature — supported by a fragment of the Epic of Gilgamesh from this period found at Megiddo in Canaan; on this view, the Israelites inherited the flood story via Canaanite mediation rather than directly from Mesopotamia.",
+      "context_logic": "Presents the leading concrete historical hypothesis for the route of transmission, while flagging (in the next card) that it remains only one hypothesis among possible others.",
+      "source": "Gilgamesh (Megiddo fragment)",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_03", "Megiddo", "Canaanite-mediation"]
+    },
+    {
+      "type": "Concept",
+      "front": "How certain is the fourteenth-century Canaanite-mediation hypothesis for the transmission of the flood story, and what does this mean for the course going forward?",
+      "back": "It remains only one hypothesis — precisely when and how the flood story reached Israel cannot be determined with certainty; because of this, the following lectures shift focus to questions of theology and thought (similarities and differences in meaning) rather than continuing to pursue the unresolved historical question.",
+      "context_logic": "Marks the pivot point of the unit: having established the fact and rough direction of borrowing, the remaining lectures turn to interpretive/theological comparison instead of historical reconstruction.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_03", "methodology"]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "book": "Whole course",
+    "work": "Course Capstone",
+    "chapter": "Course Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "00 Course Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Argument",
+      "front": "What is the single eagle-view thesis this whole course builds toward, unit after unit?",
+      "back": "The Bible is not an isolated, self-contained revelation but a text formed inside a shared ancient Near Eastern cultural world; almost every biblical genre (myth, law, prophecy, wisdom, lament, prayer, treaty-covenant, historiography) has a real ANE counterpart that illuminates it. But 'illuminate' cuts both ways across the 17 units: sometimes the Bible is shown to be deeply continuous with its neighbors (law, poetics, prayer-as-trial), and sometimes the same comparison is what makes a genuine biblical innovation visible (monotheism, ethicized law, sustained prophetic literature). The course never argues only for sameness or only for difference — it argues that you cannot see either one without the comparison.",
+      "context_logic": "This is the master claim every unit overview instantiates in miniature (Units 1, 4, 6, 8, 15-16); a capstone answer should be able to cite at least one unit exemplifying continuity and one exemplifying revolutionary difference.",
+      "source": "",
+      "tags": ["capstone", "overview", "thesis"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the difference between a GENETIC (historical/literary) comparison and a TYPOLOGICAL (phenomenological) comparison, and which unit makes this distinction unmistakable?",
+      "back": "A genetic comparison claims an actual historical link — direct borrowing, shared source, or common transmission chain (e.g., the biblical Flood story and Atrahasis/Gilgamesh XI, Unit 3; Proverbs 22:17-24:22 and the Instructions of Amenemope, Unit 9). A typological comparison sets two independently-arisen traditions side by side to see how each culture solved the same human/literary problem, with no claim of contact. Unit 12 (Lamentations vs. the Sumerian city laments) makes the distinction unmissable: the Sumerian genre had died out roughly a millennium before Lamentations was written, so any historical link is impossible, yet the shared imagery (silenced music, broken pottery, foxes in the ruins) is real — it must be read typologically, as two theologies of destruction answering the same question independently.",
+      "context_logic": "This is the course's single most exam-relevant methodological pair; students must be able to sort any given unit's comparison into one bucket or the other, and explain why misclassifying it (treating Lamentations/city-laments as borrowing, or the Flood story as merely typological) would be a methodological error.",
+      "source": "",
+      "tags": ["capstone", "overview", "comparative_method", "typological_vs_genetic"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does it mean to say two ANE and biblical texts share a 'common nucleus' rather than one directly borrowing from the other, and where does the course first establish this category?",
+      "back": "Unit 2 establishes it for Genesis 1 vs. Enuma Elish: the stories are not similar enough in plot for direct dependence, and the linguistic relationship between Hebrew tehom and Akkadian Tiamat proves Hebrew did not borrow the term from Akkadian. Instead, both texts independently draw on a widely-circulated ancient 'popular science' of a primordial, all-encompassing sea split into upper and lower halves — a shared cultural nucleus that each author then wove into a very different theological narrative. This is a third category distinct from both direct borrowing (Flood, Amenemope) and typological coincidence (Lamentations): it assumes real cultural contact and diffusion, but at the level of a floating motif or idea, not a copied narrative.",
+      "context_logic": "This three-way taxonomy — direct borrowing / shared common nucleus / independent typological parallel — is the master grid the whole course hangs on; a synthesis question should ask a student to place several units' comparisons onto this grid.",
+      "source": "Genesis 1",
+      "tags": ["capstone", "overview", "shared_nucleus", "comparative_method"]
+    },
+    {
+      "type": "Argument",
+      "front": "State the recurring 'similarity-then-transformation' pattern this course repeats across units, and name at least three of its concrete forms.",
+      "back": "Again and again, the course shows the Bible adopting an ANE form, genre, or motif and then reworking it along a predictable axis of transformation. The recurring forms are: DEMYTHOLOGIZATION (Gen 1's sea and luminaries are inert matter, not warring/divine beings, unlike Tiamat and the astral deities); MONOTHEIZATION / qualitative transcendence (Kaufmann's argument in Unit 4 — God is outside and sovereign over nature, not one powerful actor within a shared divine-natural continuum, unlike Marduk-vs-Tiamat); ETHICIZATION (biblical law embeds God, not the king, as sole legislator, reshaping shared casuistic law, Unit 6; Deuteronomy recasts a political vassal-treaty form as a covenant of love and loyalty, Unit 14); and HISTORICIZATION (mythic or ritual material is anchored to Israel's own historical narrative and covenant history rather than staying in the register of timeless cosmic myth). The pattern is: take the shared ANE form, subtract or invert one structural element, and that inversion is where the theology lives.",
+      "context_logic": "This is the connective tissue between units 2, 3, 4, 6, 14 especially; exam questions will ask students to name which transformation-type is operating in a given unit's core comparison.",
+      "source": "",
+      "tags": ["capstone", "overview", "demythologization", "transformation_pattern"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Frame the course's central through-question — 'how revolutionary is biblical thought?' — as a debate between two poles, citing the units that anchor each side.",
+      "back": "One pole (associated with Yehezkel Kaufmann, driving Unit 4) argues the gap is QUALITATIVE: biblical monotheism is not 'the same religious system with fewer gods' but a wholly different conception of reality, where God stands outside and above nature rather than being one item within a shared divine-natural continuum — a genuine revolution, not an evolution. The other pole, illustrated by units where continuity dominates the picture (Unit 6's shared casuistic law and goring-ox parallels; Unit 8's own explicit self-description of biblical prophecy as growing out of Mesopotamian prophecy by 'evolution rather than revolution'; Unit 15-16's shared poetics and prayer-as-trial structure), shows biblical culture absorbing ANE forms so thoroughly that any 'revolution' is a matter of degree and selective emphasis, not wholesale replacement. The course's own methodological self-correction (mid-course) explicitly warns against always maximizing difference, since some units show the Bible's similarity to its environment outweighing the differences.",
+      "context_logic": "This is the single best synthesis question in the whole deck: it forces the student to hold Kaufmann's qualitative-revolution model against the 'evolution not revolution' units and decide, unit by unit, which side of the ledger a given comparison falls on.",
+      "source": "",
+      "tags": ["capstone", "overview", "Kaufmann", "revolution_vs_continuity"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the KIND of comparative evidence available change depending on biblical genre — give the distinct evidentiary basis used in at least four different units.",
+      "back": "The course does not use one comparative method uniformly; the type of source changes with the genre being studied. Creation/flood myth: literary texts read narrative-to-narrative (Enuma Elish, Atrahasis, Gilgamesh XI). Tower of Babel: no narrative twin exists at all — the comparison instead rests on material culture and language (ziggurat archaeology, brick/bitumen building technology, Akkadian etymology of Babel). Law: legal collections compared collection-to-collection by form (casuistic 'if/then' structure, e.g. the goring-ox laws), plus law used to illuminate biblical narrative and custom (Sarah/Hagar in Gen 16, 21 read against ANE social-legal practice). Prophecy: comparable professional/institutional archives (Mari letters, Neo-Assyrian prophecy from Nineveh) rather than literary parallels. Covenant/Deuteronomy: a political-legal genre, the vassal treaty (Hittite, Aramaic Sefire, Neo-Assyrian VTE), read as the literal institutional model behind berit. Historical reconstruction (Jeremiah, Al-Yahudu): non-literary administrative/chronicle records (Babylonian Chronicles, economic tablets) used as external chronological or social controls.",
+      "context_logic": "This card tests whether the student can generalize the course's method-shifts-with-genre principle across units 2/3, 5, 6/7, 8, 14, 13/17 rather than memorizing each unit in isolation.",
+      "source": "",
+      "tags": ["capstone", "overview", "genre", "comparative_method"]
+    },
+    {
+      "type": "Argument",
+      "front": "Beyond illuminating individual biblical texts, what SECOND, distinct use does the course make of ANE material — and which two units exemplify it most directly?",
+      "back": "Besides its primary use — clarifying the meaning, theology, or genre of a biblical text through cultural parallels — ANE material also serves HISTORICAL RECONSTRUCTION: using externally-dated, non-biblical records as an independent control to anchor or fill out events the Bible narrates. Unit 13 uses the Babylonian Chronicles' precise regnal-year/month records to explain why Jeremiah's oracles cluster in Jehoiakim's 4th year and why an unscheduled fast erupts in his 5th — the Chronicles function as an external chronological check on Jeremiah's internal dating. Unit 17 uses the Al-Yahudu tablets — purely administrative debt notes, leases, and marriage contracts with no theological content — to reconstruct the lived, on-the-ground economic-administrative reality of Judean exiles as state-dependent sharecroppers, a 'slice of daily life' the Bible's own theological register never shows directly.",
+      "context_logic": "This card names the course's second axis of value (beside literary/theological illumination): comparative history as evidentiary reconstruction, distinguishing units 13 and 17 methodologically from every other unit in the course.",
+      "source": "",
+      "tags": ["capstone", "overview", "historical_reconstruction", "Al-Yahudu"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is 'parallelomania,' and how does the course itself model the discipline of avoiding it?",
+      "back": "Parallelomania is the overreach of comparative method: treating any surface resemblance between a biblical and an ANE text as proof of direct influence or borrowing, without weighing plot-level similarity, linguistic derivation, chronological feasibility, or the availability of independent/typological explanations. The course models restraint at several points: it explicitly rejects direct Enuma Elish-to-Genesis 1 borrowing because the plots diverge and the Hebrew/Akkadian terms are not linguistically derivable from one another (Unit 2); it rules out any genetic link between Lamentations and the Sumerian city laments purely on chronological grounds — the Sumerian genre had been dead for roughly a millennium (Unit 12); and it reserves 'direct dependence' language only for cases meeting a high bar of sustained, sequential, detailed correspondence (the Flood story, Unit 3; Amenemope/Proverbs, Unit 9). The default assumption is shared background or typological parallel, not borrowing, unless the evidence clears that higher bar.",
+      "context_logic": "This card operationalizes the course's implicit epistemic caution as an explicit named fallacy, giving students a term for the discipline that units 2, 3, 9, and 12 collectively demonstrate.",
+      "source": "",
+      "tags": ["capstone", "overview", "parallelomania", "comparative_method"]
+    },
+    {
+      "type": "Contrast",
+      "front": "The course's own genre survey shows wisdom literature to be structurally more 'open' to direct foreign borrowing than law, narrative, or prophecy. Why, and what is the proof case?",
+      "back": "Wisdom literature is addressed to the individual and deals with pan-human concerns (proper conduct, theodicy, meaning of life) rather than to Israel as a covenant collective or Israel's unique relationship with its God — so it lacks the built-in nationalizing/particularizing filter that shapes law (covenant community), prophecy (Israel's political-religious fate), and narrative (Israel's own history). This universalizing orientation is exactly what makes wisdom the most 'international' biblical genre and hence the one place the course can point to a proven, sustained case of direct literary borrowing: the biblical 'Words of the Wise' (Prov 22:17-24:22) versus the Egyptian Instructions of Amenemope, where the Israelite editor made only light adaptations (substituting God for named Egyptian deities) while leaving the great majority of material untouched — treating the borrowing itself as an acceptable convention, not something to censure.",
+      "context_logic": "This links Units 9 and 10-11 (wisdom's international character) back to the genre-comparison card above, explaining WHY the evidentiary bar for direct dependence is uniquely met in wisdom and nowhere else in the course with such confidence.",
+      "source": "Prov 22:17–24:22",
+      "tags": ["capstone", "overview", "wisdom", "borrowing"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does the comparative method itself have to change for units on Qohelet versus every earlier unit in the course?",
+      "back": "Every earlier unit assumes the relevant comparanda are Mesopotamian, Egyptian, or Canaanite/Ugaritic sources roughly contemporary with the biblical text's likely composition window. Qohelet breaks this pattern: its late biblical Hebrew and other linguistic/thematic features place its composition at the very end of the biblical period — the start of the Hellenistic era, roughly 3rd century BCE Ptolemaic Jerusalem — well after the classical ANE world (Mesopotamia's cuneiform culture, Egypt's classical wisdom tradition) had ceased to be Qohelet's live cultural environment. The comparanda therefore shift to Greek philosophy and Second Temple Jewish literature. The lesson generalizes: the choice of comparative culture is not a fixed default for 'the Bible' as a whole — it is a historical-contextual judgment that depends on when a given book was actually written, which is itself a live scholarly question the comparatist must settle first.",
+      "context_logic": "This is a key methodological caution the course raises only once but which should generalize backward: every earlier unit implicitly assumed a correct dating before choosing comparanda, and Qohelet is where that assumption is made explicit and tested.",
+      "source": "",
+      "tags": ["capstone", "overview", "Qohelet", "dating", "comparative_method"]
+    },
+    {
+      "type": "Argument",
+      "front": "Synthesis: A single biblical unit can show the ANE comparison cutting BOTH ways at once — deep structural continuity alongside a decisive point of difference. Demonstrate this with the Psalms units (15-16) and biblical law (6-7).",
+      "back": "Psalms 15-16: Israel shares with its neighbors not only theology (a creator-warrior-king god enthroned in a temple-house) but the very poetic technology of composition — parallelism, inherited fixed word-pairs with Ugaritic verse — and even the courtroom-plaintiff structure of lament prayer (the worshipper as plaintiff, God as judge, a 'demand for judgment' moving the case from complaint to verdict) mirrored in Akkadian prayers like the Great Prayer to Ishtar. Yet within that shared architecture, only Israel's psalms channel the plea to a single sovereign judge-God with no competing divine court. Law (6-7): the Bible shares casuistic form, topical range, and specific point-for-point provisions (the goring ox) with Hammurabi and Eshnunna, and there is no evidence any ANE law collection (or biblical law) functioned as binding statute cited in real verdicts — yet the Bible alone grounds this shared legal form in God as sole legislator rather than the king, changing what the shared form MEANS even where its content is nearly identical.",
+      "context_logic": "This is a deliberately cross-unit exam-style synthesis card: the answer must hold two units in mind simultaneously and show that 'similarity' and 'difference' are not alternative verdicts across the corpus but frequently coexist within a single comparison.",
+      "source": "",
+      "tags": ["capstone", "overview", "synthesis", "similarity_and_difference"]
+    },
+    {
+      "type": "Argument",
+      "front": "Synthesis: Rank-order the course's genres from LEAST to MOST likely to show direct literary/historical borrowing from the ANE, and justify the ranking using the course's own logic.",
+      "back": "Least likely — cosmology/creation myth (Unit 2): shared nucleus, not borrowing, because plots diverge and the key terms are not linguistically derivable from one another. Also low — city-lament poetry (Unit 12): typological only, because the Sumerian genre was extinct roughly a millennium before Lamentations existed, making genetic contact chronologically impossible. Middle — law (Units 6-7) and covenant/treaty form (Unit 14): a shared institutional/legal koine across the region (casuistic law; vassal-treaty structure) that Israel draws on and reworks theologically, real contact but at the level of genre/form rather than a single borrowed text. Middle-high — prophecy (Unit 8): 'evolution not revolution' — the same institutional roots (Mari, Nineveh) genuinely feed into Israelite prophecy, which then develops those seeds into something more sustained and literary. Highest — narrative with sequential detailed correspondence (Flood, Unit 3) and wisdom instruction (Amenemope/Proverbs, Unit 9): both meet the course's high bar for direct literary dependence — extensive, ordered, specific correspondence that is 'too extensive to be coincidental.'",
+      "context_logic": "This is the deck's most demanding synthesis card, requiring the student to reconstruct across the entire 17-unit arc a graded scale of comparative confidence rather than a flat in/out judgment — the true 'exam-level' test of whether the whole course's method was internalized.",
+      "source": "",
+      "tags": ["capstone", "overview", "synthesis", "borrowing_spectrum"]
+    },
+    {
+      "type": "Concept",
+      "front": "What single piece of scholarly advice does the course leave the student with about HOW to actually perform a comparison, once a genuine parallel has been identified?",
+      "back": "Read each corpus on its own terms before bringing them together: understand the Hebrew Bible's own textual limits, genre conventions, and problems first; separately appreciate the ANE material's archival context, genre conventions, and place in its own documentary record; only then compare them (the Hebrew idiom used in the course is 'dancing at two weddings' — being fully present in both traditions at once, not collapsing one into the other prematurely). And always return to the primary source rather than resting on someone else's first-pass comparison — re-reading the original text typically surfaces richer, more precise connections than a summary or a secondhand parallel would.",
+      "context_logic": "This closing methodological maxim (from the Al-Yahudu unit's closing reflection, Unit 17) functions as the course's final word on disciplined comparative practice, and pairs naturally with the parallelomania card as the two guardrails framing the entire enterprise.",
+      "source": "",
+      "tags": ["capstone", "overview", "comparative_method", "methodology"]
+    }
+  ]
+}

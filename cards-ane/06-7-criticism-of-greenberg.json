@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "book": "Exodus (Covenant Code) / Laws of Hammurabi",
+    "work": "Unit 06 — Biblical Law I",
+    "chapter": "6.7 Criticism of Greenberg's Theory",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "06 Biblical Law I",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "To which scholarly research tradition does Greenberg's theory of biblical criminal law belong, and who led it?",
+      "back": "Greenberg's approach follows the research school, led by Yehezkel Kaufmann, that stresses the distinctive nature of Israelite religion relative to its ancient Near Eastern environment.",
+      "context_logic": "Situates Greenberg's 'crime against God' theory within a broader scholarly tradition emphasizing biblical distinctiveness, which is precisely the premise later critics attack.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_06", "Greenberg", "Kaufmann", "biblical-distinctiveness"]
+    },
+    {
+      "type": "Context",
+      "front": "Where was Greenberg's article on the postulates of biblical criminal law first published, and what debt did he acknowledge there?",
+      "back": "It was first published in Yehezkel Kaufmann's Jubilee Volume (1960); Greenberg explicitly acknowledged that his paper owed a major debt to Kaufmann's work and to the lines of investigation Kaufmann had laid down.",
+      "context_logic": "Documents the direct intellectual link between Greenberg and Kaufmann, showing Greenberg's theory is a continuation of Kaufmann's program rather than an independent claim.",
+      "source": "",
+      "source_snippet": "\"The debt that the present paper owes to this stimulus...is patent\"",
+      "tags": ["Context", "Unit_06", "Greenberg", "Kaufmann", "historiography"]
+    },
+    {
+      "type": "Concept",
+      "front": "What core claim of Greenberg's theory did critics challenge using the biblical 'blood avenger'?",
+      "back": "Critics challenged Greenberg's claim that biblical law treats murder purely as a crime against God rather than against the victim's family, arguing this is incompatible with the role of the blood avenger.",
+      "context_logic": "Identifies the specific counter-evidence scholars use to weaken Greenberg's central distinction between biblical and Mesopotamian conceptions of homicide.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_06", "Greenberg", "blood-avenger", "murder"]
+    },
+    {
+      "type": "Context",
+      "front": "Who is the biblical 'blood avenger,' and what role does he sometimes play in cases of homicide?",
+      "back": "The blood avenger is the representative of a murder victim's family who appears repeatedly in biblical law; in some biblical contexts he is granted the right to execute the death sentence imposed on the murderer.",
+      "context_logic": "Establishes the legal-institutional basis for the critique: a family-based, not purely divine, mechanism of justice operating alongside biblical law.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_06", "blood-avenger", "biblical-law"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the institution of the blood avenger complicate Greenberg's claim that biblical law views murder solely as a sin against God?",
+      "back": "Because the blood avenger acts as the victim's family's representative and can execute the murderer himself, biblical law appears to treat murder—at least in part—as a private matter between the murderer and the victim's family, not purely as an offense against God.",
+      "context_logic": "Shows the comparative/theoretical stakes: if murder also has a private, familial dimension in biblical law, Greenberg's sharp biblical/Mesopotamian dichotomy softens considerably.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_06", "Greenberg", "blood-avenger", "murder"]
+    },
+    {
+      "type": "Concept",
+      "front": "What did Greenberg claim about how Mesopotamian law treats murder in relation to the gods?",
+      "back": "Greenberg claimed that Mesopotamian law never regards murder as a sin against the gods, treating it instead purely as an offense against persons or the state — in contrast to his view of biblical law.",
+      "context_logic": "States the Mesopotamian side of Greenberg's biblical-distinctiveness argument, which the next cards show critics dispute as too narrowly based.",
+      "source": "Laws of Hammurabi",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_06", "Greenberg", "Mesopotamian-law", "Hammurabi"]
+    },
+    {
+      "type": "Concept",
+      "front": "On what methodological grounds have scholars criticized Greenberg's claim about Mesopotamian law and crimes against the gods?",
+      "back": "Critics argue Greenberg's evidentiary base was too limited because he relied only on Mesopotamian law codes; he should also have examined Mesopotamian religious texts, such as hymns of praise to the gods, which do treat crimes like robbery, murder, and adultery as transgressions against the deity.",
+      "context_logic": "Identifies the specific methodological weakness (source selection) that critics use to reopen the question of biblical distinctiveness regarding crime and divine offense.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_06", "Greenberg", "Mesopotamian-religion", "methodology"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does considering Mesopotamian religious literature (beyond law codes) affect Greenberg's argument that treating crime as a sin against God is distinctively biblical?",
+      "back": "It undermines the argument: once hymns and other religious texts are included, Mesopotamian sources also frame serious crimes as transgressions against the gods, showing this religious conception of crime is not unique to biblical law.",
+      "context_logic": "Draws the comparative conclusion of the paragraph — the biblical/Mesopotamian contrast Greenberg drew narrows considerably once the full range of Mesopotamian literature, not just legal codes, is considered.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_06", "Greenberg", "Mesopotamian-religion", "biblical-distinctiveness"]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "book": "Genesis 1 / Enuma Elish",
+    "work": "Unit 02 — Biblical Creation Traditions",
+    "chapter": "2.8 Biblical Hints about God's Battle with the Sea",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "02 Biblical Creation Traditions",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "Why does the Bible contain scattered poetic hints of a divine battle with the sea despite Genesis 1's silence?",
+      "back": "Genesis 1 omits the mythological battle with the sea monster, adjusting the inherited tradition to biblical theology, but Genesis 1 is not the Bible's only creation account — fragmented, abbreviated poetic creation traditions appear elsewhere, preserving hints of the suppressed battle.",
+      "context_logic": "Explains why the sea-battle myth 'missing' from Genesis 1 can still be reconstructed from other biblical texts.",
+      "source": "",
+      "source_snippet": "fragmented, abbreviated poetic creation traditions appear scattered elsewhere in the Bible",
+      "tags": ["Concept", "Unit_02", "sea_battle", "poetic_traditions"]
+    },
+    {
+      "type": "Context",
+      "front": "Where in the Bible do fragmentary creation-battle traditions appear, besides Genesis 1?",
+      "back": "Carefully collected and integrated, poetic fragments scattered through the Bible's prophetic and wisdom literature (e.g., Isaiah, Job, Psalms) reveal hints of an ancient war between God and the sea.",
+      "context_logic": "Points to the specific genre (poetry) and corpus the lecture draws on to reconstruct the lost myth.",
+      "source": "",
+      "source_snippet": "these fragments reveal that the Bible does include hints of an ancient war between God and the sea",
+      "tags": ["Context", "Unit_02", "sea_battle", "poetic_traditions"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Isaiah 51:9 say God's arm did 'in days of old'?",
+      "back": "'Awake, awake, clothe yourself with strength, O arm of the LORD; awake, as in days of old, as in former ages! It was you that hacked Rahab in pieces, that pierced the sea monster (tannin).' The prophet calls for a restoration of the power God's arm once had when it defeated Rahab and the tannin.",
+      "context_logic": "The clearest single biblical verse invoking a primeval divine victory over named sea-monsters.",
+      "source": "Isaiah 51:9",
+      "source_snippet": "It was you that hacked Rahab in pieces, that pierced the sea monster",
+      "tags": ["Verse", "Unit_02", "Isaiah", "Rahab", "tannin"]
+    },
+    {
+      "type": "Concept",
+      "front": "Who/what are Rahab and the tannin in Isaiah 51:9?",
+      "back": "Rahab and the tannin are two mythological sea-creatures that God's arm defeated 'in days of old' — the circumstances of the victory remain mysterious; Isaiah only hints at the ancient battle without narrating it.",
+      "context_logic": "Rahab is introduced as a name distinct from tannin, both belonging to the reconstructed sea-battle tradition.",
+      "source": "Isaiah 51:9",
+      "source_snippet": "defeated two creatures, Rahab and the tannin",
+      "tags": ["Concept", "Unit_02", "Rahab", "tannin"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Isaiah 51:9 preserve a memory of a mythological sea-battle not found in Genesis 1?",
+      "back": "Unlike Genesis 1, where the sea is a neutral, subordinate element, Isaiah 51:9 treats Rahab and the tannin as defeated mythological beings whom God's arm 'hacked' and 'pierced' — a martial image incompatible with Genesis 1's demythologized water.",
+      "context_logic": "Directly shows the poetic corpus retaining what Genesis 1 suppressed, evidencing that demythologization was selective, not total, across the Bible.",
+      "source": "Isaiah 51:9",
+      "source_snippet": "the circumstances of the victory remain mysterious, and the story itself is not told, only hinted at",
+      "tags": ["Verse-Text_Relation", "Unit_02", "Isaiah", "demythologization"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Job 9:8-13 say God did to Rahab and Rahab's helpers?",
+      "back": "'(The one) who alone spread out the heavens, and trod on the back of the sea... God does not withdraw His anger; under Him Rahab's helpers stooped.' At the time of creation, when God spread the heavens, He also prevailed over Rahab and Rahab's helpers.",
+      "context_logic": "Adds a second independent witness (beyond Isaiah) to the mythological sea-battle tradition, this time set explicitly at creation.",
+      "source": "Job 9:8-13",
+      "source_snippet": "trod on the back of the sea... under Him Rahab's helpers stooped",
+      "tags": ["Verse", "Unit_02", "Job", "Rahab"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does Job 9:8-13's depiction of the sea differ from Genesis 1's depiction of the sea?",
+      "back": "In Job 9, the sea is not a natural element but a mythological creature with a 'back' that God treads upon, unlike Genesis 1 where the sea/waters are neutral and inanimate.",
+      "context_logic": "Reinforces that different biblical books retain different degrees of mythological coloring for the same primeval sea.",
+      "source": "Job 9:8-13",
+      "source_snippet": "the sea here is not a natural element but a mythological creature with a back that God treads upon",
+      "tags": ["Contrast", "Unit_02", "Job", "Genesis_1"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Job 9:8-13 reveal about Rahab having 'helpers'?",
+      "back": "Rahab did not act alone in the primeval battle but had assistants ('Rahab's helpers'), who after the battle became enslaved to God and accepted His authority.",
+      "context_logic": "Adds detail to the reconstructed myth's cast of characters — Rahab plus a subordinate army, paralleling Tiamat's sea-creature allies in Enuma Elish.",
+      "source": "Job 9:8-13",
+      "source_snippet": "Rahab did not act alone but had assistants, who became enslaved to God",
+      "tags": ["Concept", "Unit_02", "Job", "Rahab"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Psalm 74:13-14 say God did to the sea and the sea monsters?",
+      "back": "'You broke the sea in pieces by Your strength; You shattered the heads of the sea monsters (tanninim) in the waters. You crushed the heads of Leviathan, You gave him to be food to sea creatures.'",
+      "context_logic": "A third independent poetic witness, adding Leviathan and describing the physical violence of the battle in vivid terms.",
+      "source": "Psalm 74:13-14",
+      "source_snippet": "You crushed the heads of Leviathan, You gave him to be food to sea creatures",
+      "tags": ["Verse", "Unit_02", "Psalms", "Leviathan", "tannin"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is Leviathan, and how is it depicted in Psalm 74:13-14?",
+      "back": "Leviathan is a type of sea dragon whose heads God crushes and gives as food to other sea creatures, in a psalm celebrating God's battle with the sea and its monstrous helpers.",
+      "context_logic": "Introduces the third named sea-creature (alongside Rahab and tannin) in the reconstructed Israelite creation-battle myth.",
+      "source": "Psalm 74:13-14",
+      "source_snippet": "Leviathan (a type of sea dragon)",
+      "tags": ["Concept", "Unit_02", "Leviathan", "Psalms"]
+    },
+    {
+      "type": "Concept",
+      "front": "What lost ancient Israelite creation myth can scholars reconstruct from Isaiah, Job, and Psalms?",
+      "back": "Before creation, God fought the sea and its rebellious creatures — Rahab, the tannin, and Leviathan — killing or enslaving them and silencing the raging sea, before beginning to create the world.",
+      "context_logic": "The synthesized 'lost myth' is the central scholarly payoff of collecting these scattered poetic fragments.",
+      "source": "Isaiah 51:9; Job 9:8-13; Psalm 74:13-14",
+      "source_snippet": "scholars can reconstruct a lost ancient Israelite myth",
+      "tags": ["Concept", "Unit_02", "reconstructed_myth", "sea_battle"]
+    },
+    {
+      "type": "Concept",
+      "front": "Which mythological sea-creatures appear by name in the reconstructed Israelite creation-battle myth?",
+      "back": "Rahab, the tannin, and Leviathan are the named creatures God defeats or enslaves in the reconstructed primeval battle, drawn respectively from Isaiah 51:9, Job 9:8-13, and Psalm 74:13-14.",
+      "context_logic": "Clarifies that the 'reconstruction' rests on combining three distinct named figures from three different books.",
+      "source": "Isaiah 51:9; Job 9:8-13; Psalm 74:13-14",
+      "source_snippet": "Rahab, the tannin, and Leviathan among them named in the Bible",
+      "tags": ["Concept", "Unit_02", "Rahab", "tannin", "Leviathan"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the reconstructed Israelite sea-battle myth compare to Genesis 1 versus to Enuma Elish?",
+      "back": "The reconstructed myth (God defeating Rahab, tannin, and Leviathan before creation) is 'much closer to Enuma Elish than the account in Genesis 1' — Genesis 1 demythologized the battle away, but the poetic fragments preserve a version structurally similar to Marduk's battle with Tiamat.",
+      "context_logic": "The unit's key comparative conclusion: the true closest biblical parallel to Enuma Elish is not Genesis 1 itself but this suppressed, reconstructed tradition.",
+      "source": "Isaiah 51:9; Job 9:8-13; Psalm 74:13-14; Enuma Elish",
+      "source_snippet": "This reconstructed story is much closer to Enuma Elish than the account in Genesis 1",
+      "tags": ["Contrast", "Unit_02", "reconstructed_myth", "Enuma_Elish"]
+    }
+  ]
+}

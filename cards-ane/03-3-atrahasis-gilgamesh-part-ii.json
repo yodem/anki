@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "book": "Genesis 6–9 / Atrahasis, Gilgamesh XI",
+    "work": "Unit 03 — Biblical Flood Story",
+    "chapter": "3.3 Atrahasis and Gilgamesh Part II",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "03 Biblical Flood Story",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "Why is the flood narrative from this point on followed in the Gilgamesh Tablet XI version rather than in Atrahasis, and whose translation is used?",
+      "back": "Gilgamesh Tablet XI is much better preserved than the parallel section of Atrahasis, so it is used as the primary text (with the hero called Utnapishtim rather than Atrahasis); the English translation is Andrew George's authoritative edition.",
+      "context_logic": "Explains the textual-critical reason for privileging Gilgamesh XI in the detailed quotation-based comparison that follows, and credits the specific scholarly translation being cited.",
+      "source": "Gilgamesh XI",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_03", "Gilgamesh_XI", "Andrew_George"]
+    },
+    {
+      "type": "Concept",
+      "front": "What instructions does Ea give Utnapishtim for the boat's construction in Gilgamesh Tablet XI?",
+      "back": "Ea tells him the boat's dimensions should all correspond — breadth and length equal — and that it should be covered with a roof, 'like the Apsu' (Ea's own cosmic watery domain).",
+      "context_logic": "The equal-dimension, covered design differs from Noah's rectangular, multi-story ark (Gen 6:15), one of several concrete construction details worth comparing across traditions.",
+      "source": "Gilgamesh XI",
+      "source_snippet": "her breadth and length should be the same, cover her with a roof, like the Apsu",
+      "tags": ["Verse", "Unit_03", "Gilgamesh_XI", "boat-construction"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Ea instruct Utnapishtim to explain his boat-building enterprise to his fellow citizens?",
+      "back": "Ea advises Utnapishtim to deceive them into thinking he must leave the earth to go live in the Apsu with Ea, because Enlil has supposedly conceived a hatred of him and he can no longer dwell in the city or tread on Enlil's ground.",
+      "context_logic": "Introduces the deception motif — the citizens who help build the ark are themselves doomed to perish, a detail with no equivalent in the biblical account, where Noah alone is instructed and no community is deceived.",
+      "source": "Gilgamesh XI",
+      "source_snippet": "For sure Enlil has conceived a hatred of me!",
+      "tags": ["Concept", "Unit_03", "Gilgamesh_XI", "deception-motif"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Who actually builds Utnapishtim's boat in Gilgamesh Tablet XI, and how does this differ from the biblical account of the ark's construction?",
+      "back": "Utnapishtim's fellow citizens — carpenters, reed-workers, rich and poor alike — build the boat for him, unaware it is meant to save only him and his family while they themselves perish; in Genesis, by contrast, Noah alone builds the ark with no community involvement or deception.",
+      "context_logic": "A structural difference in how each tradition frames the flood hero's isolation: Genesis omits any doomed communal labor force, focusing narrative attention solely on Noah's household.",
+      "source": "Gilgamesh XI",
+      "source_snippet": "The carpenter was carrying [his] axe, the reed-worker was carrying [his] stone",
+      "tags": ["Contrast", "Unit_03", "Gilgamesh_XI", "ark-construction"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Utnapishtim treat the workforce building his boat, and what is the effect?",
+      "back": "He slaughters oxen and sheep daily and gives the workers beer, ale, oil, and wine 'like the waters of a very river,' so that they celebrate as if it were a New Year feast-day — all while unknowingly building the vessel that will let them drown.",
+      "context_logic": "Heightens the dramatic irony of the deception motif: festive abundance for those about to be destroyed, a narrative texture entirely absent from the sparse biblical account.",
+      "source": "Gilgamesh XI",
+      "source_snippet": "They were celebrating as on the feast-days of the New Year itself!",
+      "tags": ["Concept", "Unit_03", "Gilgamesh_XI", "irony"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the loading of the boat in Gilgamesh Tablet XI compare to God's instructions to Noah in Genesis 6:19–20?",
+      "back": "Utnapishtim loads silver, gold, seed of every living thing, his kith and kin, wild animals, and craftsmen of every skill; Genesis similarly has Noah bring 'two of every sort' of living creature into the ark to keep them alive, though Genesis omits the silver/gold/craftsmen details and focuses purely on family and animal preservation.",
+      "context_logic": "Shows both the close overlap (preserving 'seed'/animals of every kind) and a difference in scope — the Mesopotamian account includes material wealth and skilled workers, while Genesis narrows to family and animal life alone.",
+      "source": "Gilgamesh XI; Genesis 6:19-20",
+      "source_snippet": "I loaded aboard it whatever silver I had, I loaded aboard it whatever gold I had",
+      "tags": ["Verse-Text Relation", "Unit_03", "Gilgamesh_XI", "ark-cargo"]
+    },
+    {
+      "type": "Concept",
+      "front": "What happens once Utnapishtim seals himself into the boat, per Gilgamesh Tablet XI?",
+      "back": "At first light of dawn a black cloud rises from the horizon, within which the storm god Adad bellows continually, marking the storm's onset immediately after the hatch is sealed.",
+      "context_logic": "Marks the narrative transition from preparation to the flood event itself, with the storm god Adad as the active mythological agent of the deluge.",
+      "source": "Gilgamesh XI",
+      "source_snippet": "within it Adad did bellow continually",
+      "tags": ["Verse", "Unit_03", "Gilgamesh_XI", "Adad"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Gilgamesh Tablet XI depict the flood itself, and what is striking about the gods' reaction to it?",
+      "back": "The flood is described in violent, mythological terms ('like a battle it passed over the people... one person could not see another'), and strikingly, even the gods take fright at the deluge, withdrawing to the heaven of Anu and cowering 'like dogs, lying out in the open.'",
+      "context_logic": "The gods' terror and helplessness before their own unleashed flood is a key point of contrast later drawn against the biblical God's total, calm control over the flood.",
+      "source": "Gilgamesh XI",
+      "source_snippet": "Even the gods took fright at the Deluge! ... The gods were curled up like dogs",
+      "tags": ["Verse", "Unit_03", "Gilgamesh_XI", "divine-fear"]
+    },
+    {
+      "type": "Concept",
+      "front": "How long does the flood last in Gilgamesh Tablet XI, and how does it end?",
+      "back": "For six days and seven nights the wind, downpour, gale, and deluge blow; on the seventh day the gale relents, the sea grows calm, and the storm ends — though all the people had turned to clay.",
+      "context_logic": "The seven-day framework recurs across the Gilgamesh account (storm duration, waiting periods before sending birds), paralleling the structured time periods (seven days, forty days) used in the Genesis flood chronology.",
+      "source": "Gilgamesh XI",
+      "source_snippet": "When the seventh day arrived, the gale relented",
+      "tags": ["Verse", "Unit_03", "Gilgamesh_XI", "flood-duration"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "Where does the boat land in Gilgamesh Tablet XI, and how does this compare to the ark's landing place in Genesis 8:4?",
+      "back": "Utnapishtim's boat runs aground on Mount Nimush and is held fast there; in Genesis, the ark similarly comes to rest 'on the mountains of Ararat' (Gen 8:4) — both traditions place the flood survivor's vessel landing on a high mountain after the waters recede.",
+      "context_logic": "One of the clearest general-storyline parallels between the two traditions: a mountain landing site, though the specific named mountain differs (Nimush vs. Ararat/Urartu).",
+      "source": "Gilgamesh XI; Genesis 8:4",
+      "source_snippet": "On Mount Nimus the boat ran aground",
+      "tags": ["Verse-Text Relation", "Unit_03", "Gilgamesh_XI", "mountain-landing"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Utnapishtim's sequence of releasing birds in Gilgamesh Tablet XI compare to Noah's in Genesis 8:6–12?",
+      "back": "Utnapishtim releases a dove (returns, no perch), then a swallow (also returns), then a raven (does not return, since it finds the receding waters); Noah releases a raven first, then a dove three times in succession (which eventually does not return after finding an olive leaf) — both traditions use the same core device of sending birds to test whether the waters have receded, including a dove and a raven, though the order and number of species differ.",
+      "context_logic": "One of the most cited close parallels between the two flood traditions, useful for illustrating both the strong similarity (bird-testing motif, dove and raven shared) and a specific structural difference (order/species) worth noting precisely rather than blurring.",
+      "source": "Gilgamesh XI; Genesis 8:6-12",
+      "source_snippet": "I brought out a raven, setting it free... it did not come back to me",
+      "tags": ["Verse-Text Relation", "Unit_03", "Gilgamesh_XI", "bird-sending"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why do the gods in Gilgamesh Tablet XI gather 'like flies' around Utnapishtim's post-flood sacrifice?",
+      "back": "Having destroyed the providers of their own offerings in the flood, the gods had gone hungry and thirsty; when Utnapishtim sacrifices upon disembarking, they smell the savour and gather eagerly around the sacrificer, like flies.",
+      "context_logic": "Establishes the Mesopotamian gods' physical dependence on sacrificial offerings for sustenance, a detail directly contrasted in the next lecture with God's non-dependent 'smelling' of Noah's offering in Genesis 8:21.",
+      "source": "Gilgamesh XI",
+      "source_snippet": "the gods gathered like flies around the sacrificer",
+      "tags": ["Verse", "Unit_03", "Gilgamesh_XI", "sacrifice"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Enlil ultimately respond to discovering that Utnapishtim survived the flood, and what does he grant him?",
+      "back": "Initially angry, Enlil is persuaded by Ea that the flood was an extreme, excessive measure; his anger appeased, Enlil comes aboard the boat, blesses Utnapishtim and his wife, and elevates them from mortal to divine status ('Utnapishtim and his woman shall be like us gods'), settling them at the mouth of the rivers.",
+      "context_logic": "The flood hero's reward — outright deification — is unique to the Mesopotamian tradition and stands in sharp contrast to Noah, who receives no divine status, only a covenant and blessing to be fruitful.",
+      "source": "Gilgamesh XI",
+      "source_snippet": "Utnapishtim and his woman shall be like us gods!",
+      "tags": ["Verse", "Unit_03", "Gilgamesh_XI", "Enlil", "deification"]
+    }
+  ]
+}

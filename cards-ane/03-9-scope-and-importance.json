@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "book": "Genesis 6–9 / Atrahasis, Gilgamesh XI",
+    "work": "Unit 03 — Biblical Flood Story",
+    "chapter": "3.9 Scope and Importance of the Differences between Flood Traditions",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "03 Biblical Flood Story",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Argument",
+      "front": "What two scholarly positions exist regarding the significance of the theological differences between the Mesopotamian and biblical flood traditions?",
+      "back": "Scholars such as Cassuto suggest the biblical scribes' changes are deliberately polemical, aimed at emphasizing distinctly Israelite ideas of divinity and humanity; other scholars dispute this, arguing the dissimilarities should not be exaggerated and that the overall picture should not be presented as too polarized between the two traditions.",
+      "context_logic": "Sets up the central scholarly debate this final lecture examines, testing the strength of the 'polemical rewriting' thesis against counter-evidence.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_03", "Cassuto", "scholarly-debate"]
+    },
+    {
+      "type": "Argument",
+      "front": "What argument, based on Ea's speech in Gilgamesh Tablet XI, do some scholars use to challenge the claim that the Mesopotamian flood was not punishment for sin?",
+      "back": "At the story's end, Ea rebukes Enlil: 'On him who commits a sin, inflict his crime! On him who does wrong, inflict [his] wrongdoing!' — some scholars read this as implying the flood was meant as collective punishment for sin, with the 'noise' motif reinterpreted as a religious revolt against the gods rather than mere physical disturbance.",
+      "context_logic": "Directly challenges the Part I/II lecture's clean polytheism/moral-vs-practical-cause contrast by citing textual evidence that could complicate the picture, requiring careful evaluation rather than simple acceptance.",
+      "source": "George, The Babylonian Gilgamesh Epic, 715:181–186, Gilgamesh Tablet XI",
+      "source_snippet": "On him who commits a sin, inflict his crime!",
+      "tags": ["Argument", "Unit_03", "Ea", "sin-as-cause"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why is the 'metaphorical noise-as-sin' reading of Ea's speech considered problematic, and what is the alternative interpretation?",
+      "back": "A straightforward reading shows the gods treating the noise as a mere physical disturbance rather than a sin — the motif of senior gods disliking noise and punishing its makers also appears in other myths like Enūma Eliš; the more likely reading is that Ea's argument means Enlil should have acted with moral discrimination, killing only sinners rather than solving a noise problem with an indiscriminate flood.",
+      "context_logic": "Resolves the challenge from the previous card: it is not that the Mesopotamian flood was punishment for sin, but that Ea criticizes Enlil's disproportionate, non-discriminating method of response — a subtler but still real moral critique embedded within the Mesopotamian text itself.",
+      "source": "Gilgamesh XI",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_03", "Enlil", "noise-motif"]
+    },
+    {
+      "type": "Context",
+      "front": "What later evidence outside Mesopotamia suggests that flood-as-punishment-for-sin may not be purely a biblical innovation?",
+      "back": "Later Greek flood stories, which inherited the tradition from Mesopotamia, include at least one version where the flood is caused by human sin, with prediluvian humanity depicted as cruel and disdainful of traditional values — though whether this reflects a Greek innovation or an earlier idea already present in the (largely lost) Mesopotamian tradition remains unknown.",
+      "context_logic": "Adds an external check on the debate: if a moral-cause flood tradition surfaces independently in Greek sources descended from Mesopotamia, the biblical moral framing may be less uniquely revolutionary than the polemical-rewriting thesis assumes.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_03", "Greek-flood-tradition"]
+    },
+    {
+      "type": "Concept",
+      "front": "What larger question does the debate over how polarized the Mesopotamian and biblical flood traditions really are lead into for the next unit?",
+      "back": "Whether the biblical tradition is unique among ancient Near Eastern cultures or is a natural part of a shared regional legacy — i.e., does the Bible represent a religious revolution, and what is the relationship between continuity and change in biblical thought?",
+      "context_logic": "Explicitly bridges this unit's flood-story case study to the course's next, broader thematic unit on continuity versus revolution in biblical religion relative to its ANE context.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_03", "continuity-and-change", "religious-revolution"]
+    }
+  ]
+}

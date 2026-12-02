@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "book": "Prophets / Mari & Neo-Assyrian prophecy",
+    "work": "Unit 08 — ANE & Biblical Prophecy",
+    "chapter": "8.4 Mari Prophecies and the Bible: Politics",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "08 ANE & Biblical Prophecy",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What was the typical political content of Mari prophecies concerning the king?",
+      "back": "They predicted the king's victory over his enemies or warned him against a risky course of action. Several prophets specifically opposed Mari's alliance with the kingdom of Eshnunna, arguing that the Eshnunnites were not genuine peace-seekers.",
+      "context_logic": "Establishes that Mari prophecy, like biblical prophecy, regularly addressed matters of state security and foreign policy rather than only personal or cultic matters.",
+      "source": "",
+      "source_snippet": "several prophets objected to this pact, arguing that the Eshnunnites were not real peace-seekers",
+      "tags": ["Concept", "Unit_08", "Mari_politics", "Eshnunna"]
+    },
+    {
+      "type": "Context",
+      "front": "Why is King Zimri-Lim's order to report every prophecy in his territory significant?",
+      "back": "It shows that the Mari court took prophecy seriously as a channel of political information, not as a marginal or purely religious curiosity.",
+      "context_logic": "Highlights the institutional weight given to prophecy at the royal level, paralleling the political seriousness with which biblical kings sometimes treated prophets.",
+      "source": "",
+      "source_snippet": "King Zimri-Lim exhibited great interest in these prophecies, and in one letter explicitly commanded an official to report every prophecy delivered in his territory",
+      "tags": ["Context", "Unit_08", "Zimri-Lim", "royal_attention"]
+    },
+    {
+      "type": "Concept",
+      "front": "What did the prophet Lupaḫum of Dagan and the prophetess of Dagan of Terqa both advise King Zimri-Lim regarding Eshnunna?",
+      "back": "Both delivered militaristic messages assuring the king of victory and warning him not to make an alliance or oath with the man of Eshnunna without first consulting the god.",
+      "context_logic": "Gives the concrete textual example behind the general claim that Mari prophets opposed the Eshnunna alliance and demanded divine consultation before political decisions.",
+      "source": "",
+      "source_snippet": "The king should not take an oath without consulting God",
+      "tags": ["Concept", "Unit_08", "Lupahum", "Dagan", "Eshnunna"]
+    },
+    {
+      "type": "Context",
+      "front": "What idiom did the prophetess of Dagan use to warn Zimri-Lim about Eshnunna's professed friendship?",
+      "back": "'Beneath straw water runs' — warning that despite Eshnunna's messages of friendship and even sending their gods, in their hearts they were planning something else.",
+      "context_logic": "Introduces the key literary image (floating straw) that the lecture later links to the biblical 'broken reed' metaphor.",
+      "source": "",
+      "source_snippet": "Beneath straw water ru[ns]. They keep on send[ing to you] messages of friendship... but in their hearts they are planning something else",
+      "tags": ["Context", "Unit_08", "straw_water_idiom", "Eshnunna"]
+    },
+    {
+      "type": "Concept",
+      "front": "What fee did the prophetess of Dagan request after delivering her prophecy, and what does this indicate?",
+      "back": "She demanded a laḫarûm-garment and a nose-ring, which the official duly gave her — indicating Mari prophets could receive material compensation for their oracles.",
+      "context_logic": "Introduces the theme of prophetic compensation, which the unit later connects to biblical criticism of prophets who prophesy for pay (Micah 3:5).",
+      "source": "",
+      "source_snippet": "She demanded a laḫarûm-garment and a nose-ring, and I ga[ve them to] her",
+      "tags": ["Concept", "Unit_08", "prophet_fee", "Dagan"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the Mari idiom 'beneath straw water runs' mean?",
+      "back": "It compares Eshnunna's conduct to straw floating on water: the straw hides the current and gives the illusion of firm ground, so anyone who tries to cross loses their footing — meaning Eshnunna's apparent peace conceals treachery and cannot be trusted.",
+      "context_logic": "Unpacks the metaphor in detail so its later parallel to Isaiah's 'broken reed' image can be understood precisely.",
+      "source": "",
+      "source_snippet": "the straw hides the current and misleads the observer into thinking there is firm ground",
+      "tags": ["Concept", "Unit_08", "straw_water_idiom", "metaphor"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Isaiah 30:1-2 parallel the Mari prophetess's warning against an alliance with Eshnunna without consulting the god?",
+      "back": "Isaiah condemns Judah's alliance with Egypt as made 'not of me' and 'not asked at my mouth' — structurally paralleling the Mari prophetess's insistence that the king not ally with Eshnunna without consulting the god.",
+      "context_logic": "Shows a direct structural parallel between Mari and biblical political prophecy: both frame alliance-making as requiring prior divine consultation.",
+      "source": "Isaiah 30:1-2",
+      "source_snippet": "Who walk to go down to Egypt, and have not asked at my mouth",
+      "tags": ["Verse-Text Relation", "Unit_08", "Isaiah_30", "Egypt_alliance"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the literary style of the Mari political prophecies compare to biblical prophecy, and what caveat applies?",
+      "back": "Mari prophecies are relatively simple in style, lacking the high poetic language of biblical prophecy — though this may reflect the reporting official's simplified paraphrase rather than the prophecy's original spoken form.",
+      "context_logic": "Cautions against over-reading the stylistic gap as evidence of a real difference, since the Mari texts are secondhand reports rather than the prophets' verbatim words.",
+      "source": "",
+      "source_snippet": "though this may reflect an official's simplified paraphrase rather than the prophecy's original form",
+      "tags": ["Contrast", "Unit_08", "literary_style", "Mari_vs_biblical"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Isaiah 36:6 (Rabshakeh's speech) parallel the Mari 'floating straw' image?",
+      "back": "Rabshakeh calls Egypt a 'broken reed' that pierces the hand of anyone who leans on it — like the floating straw at Mari, both metaphors depict an ally that appears supportive but proves unreliable and harmful.",
+      "context_logic": "Demonstrates that the same underlying political-rhetorical image (an unreliable ally that looks solid but collapses) recurs independently in Mari and biblical political speech.",
+      "source": "Isaiah 36:6",
+      "source_snippet": "that broken reed of a staff – on Egypt, whereon if a man leans, it will go into his hand, and pierce it",
+      "tags": ["Verse-Text Relation", "Unit_08", "broken_reed", "Rabshakeh"]
+    }
+  ]
+}

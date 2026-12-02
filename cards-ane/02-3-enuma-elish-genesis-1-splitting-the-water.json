@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "book": "Genesis 1 / Enuma Elish",
+    "work": "Unit 02 — Biblical Creation Traditions",
+    "chapter": "2.3 Enuma Elish and Genesis 1 — Splitting the Water",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "02 Biblical Creation Traditions",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What conflict arises between Apsu and the younger gods in Enuma Elish, and how is it first resolved?",
+      "back": "The mating of Apsu (fresh water) and Tiamat (sea) produces younger gods whose noisy behavior disturbs their parents' rest. Apsu decides to destroy them so 'silence may reign,' but he loses this first battle and is killed by the god Ea.",
+      "context_logic": "Introduces the intergenerational divine conflict pattern typical of Mesopotamian theogony, absent from Genesis 1's single, ageless deity.",
+      "source": "Enuma Elish",
+      "source_snippet": "I will destroy and break up their way of life / That silence may reign and we may sleep",
+      "tags": ["Concept", "Unit_02", "Enuma_Elish", "Apsu", "Ea"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does Apsu decide to destroy the younger gods in Enuma Elish?",
+      "back": "The divine children's loud clamor disturbs Tiamat and prevents Apsu from resting day or night, so he proposes to destroy their 'way of life' to restore silence.",
+      "context_logic": "Shows the very human, domestic motivation behind the first divine war, part of the mythological (not transcendent) portrayal of the gods.",
+      "source": "Enuma Elish",
+      "source_snippet": "Their behavior has become displeasing to me / And I cannot rest in the day-time or sleep at night",
+      "tags": ["Context", "Unit_02", "Enuma_Elish", "Apsu"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Marduk defeat Tiamat and what does he do with her body?",
+      "back": "Marduk, grandson of Apsu and Tiamat, fights and kills Tiamat, then 'split her into two like a dried fish': one half he stretched out as the heavens, the other became the underworld waters (Apsu).",
+      "context_logic": "This is the central act of world-formation in Enuma Elish, later paralleled by the biblical firmament splitting the waters.",
+      "source": "Enuma Elish",
+      "source_snippet": "He split her into two like a dried fish: / One half of her he set up and stretched out as the heavens",
+      "tags": ["Concept", "Unit_02", "Enuma_Elish", "Tiamat", "Marduk"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the function of Tiamat's skin in Marduk's construction of the heavens?",
+      "back": "Marduk stretches Tiamat's skin as an impermeable sheet over the upper half (now heaven) with 'the instruction not to let her waters escape,' so the heavenly waters do not leak down onto the lower, underworld half (Apsu).",
+      "context_logic": "This mechanism — a barrier preventing upper water from leaking — is precisely what Genesis 1's firmament (raqia) will be shown to replicate.",
+      "source": "Enuma Elish",
+      "source_snippet": "He stretched the skin and appointed a watch / With the instruction not to let her waters escape",
+      "tags": ["Concept", "Unit_02", "Enuma_Elish", "Tiamat", "firmament_parallel"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Genesis 1:6-8 say the firmament does?",
+      "back": "'Let there be a firmament in the midst of the waters, that it may divide water from water... And God made the firmament, and divided the waters which were under the firmament from the waters which were above the firmament... And God called the firmament Heaven.'",
+      "context_logic": "The biblical act of creating the firmament is the direct structural counterpart to Marduk splitting Tiamat.",
+      "source": "Genesis 1:6-8",
+      "source_snippet": "divided the waters which were under the firmament from the waters which were above the firmament",
+      "tags": ["Verse", "Unit_02", "Genesis_1", "firmament", "raqia"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the biblical firmament (raqia) parallel Marduk's use of Tiamat's skin in Enuma Elish?",
+      "back": "The raqia, like Tiamat's stretched skin, is a thin sheet set in the midst of the waters to separate upper from lower water and prevent the upper water from leaking — 'the biblical and Mesopotamian traditions share the same basic conception of how the world is built.'",
+      "context_logic": "Demonstrates that the two traditions share not just a general motif but a specific cosmological mechanism for dividing the waters.",
+      "source": "Genesis 1:6-8; Enuma Elish",
+      "source_snippet": "the biblical and Mesopotamian traditions share the same basic conception of how the world is built",
+      "tags": ["Verse-Text_Relation", "Unit_02", "Genesis_1", "Enuma_Elish", "raqia"]
+    }
+  ]
+}

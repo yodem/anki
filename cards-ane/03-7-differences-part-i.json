@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "book": "Genesis 6–9 / Atrahasis, Gilgamesh XI",
+    "work": "Unit 03 — Biblical Flood Story",
+    "chapter": "3.7 The Flood in Mesopotamia and the Bible — Differences Part I",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "03 Biblical Flood Story",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "Why is the flood story treated as a classic case for Cassuto's approach of emphasizing differences over similarities with the ancient Near East?",
+      "back": "Precisely because the surface storyline parallels are so strong, a careful examination of the flood story's striking underlying differences can reveal how biblical scribes deliberately adapted a shared Mesopotamian story to fit Israelite religion and spirit.",
+      "context_logic": "Frames the purpose of this and the following lecture: strong narrative similarity makes theological divergence more, not less, significant and diagnostic of deliberate authorial intent.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_03", "Cassuto", "comparative-method"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the central difference between the Mesopotamian and biblical flood stories regarding the divine decision-makers?",
+      "back": "In the Mesopotamian sources, the flood involves disputes between multiple gods — one man is saved because one god (Ea) violates an oath of secrecy, and the gods keep arguing about the survivor's fate even afterward — whereas the Bible attributes both the decision to destroy the world and the decision to save one man to a single sovereign God acting independently.",
+      "context_logic": "The foundational polytheism-vs-monotheism contrast from which the unit's subsequent differences (motivation, moral criteria, divine composure) all follow.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_03", "monotheism", "polytheism"]
+    },
+    {
+      "type": "Contrast",
+      "front": "According to Genesis 6:11–13, why does God decide to send the flood, and how does this differ from the Mesopotamian gods' motivation?",
+      "back": "God sends the flood because the earth is 'filled with lawlessness' and 'violence' — a moral judgment on humanity's sins; the Mesopotamian gods, by contrast, feel threatened by humanity's growing numbers and noise disturbing their sleep, a practical/emotional grievance rather than a moral one.",
+      "context_logic": "Reframes the flood's cause from divine self-interest (noise) to divine justice (sin), a central theological shift attributed to the biblical authors.",
+      "source": "Genesis 6:11-13",
+      "source_snippet": "the earth is filled with violence through them",
+      "tags": ["Verse", "Unit_03", "sin-as-cause", "noise-motif"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the Sodom narrative (Gen 18:20–21) show the Bible reusing but reinterpreting the Mesopotamian 'noise' motif?",
+      "back": "God decides to investigate and destroy Sodom because 'the cry of Sodom and Gomorrah is great' — reusing the flood tradition's 'noise disturbing the gods' motif, but transforming its meaning: the 'cry' is not mere physical noise but an expression of sin and evil deeds, reflecting the Bible's moral rather than practical understanding of what provokes divine action.",
+      "context_logic": "Demonstrates that biblical authors did not simply omit the Mesopotamian noise motif but consciously repurposed it elsewhere with a new moral meaning — evidence of deliberate theological adaptation rather than ignorance of the source motif.",
+      "source": "Genesis 18:20-21",
+      "source_snippet": "the cry of Sodom and Gomorrah is great",
+      "tags": ["Verse-Text Relation", "Unit_03", "noise-motif", "Sodom"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How do the criteria for the flood hero's rescue differ between the Mesopotamian and biblical traditions?",
+      "back": "In the Mesopotamian tradition, the hero is saved because of his personal relationship with the god Ea, while others less fortunate in that connection simply perish; in the Bible, Noah is explicitly saved for his righteousness — 'Noah was a righteous man; he was blameless in his age; Noah walked with God' (Gen 6:9) — a moral rather than relational criterion.",
+      "context_logic": "Parallels the shift already seen in the flood's cause (practical vs. moral): the Bible systematically replaces arbitrary divine favoritism with an ethical rationale for who is saved.",
+      "source": "Genesis 6:9",
+      "source_snippet": "Noah was a righteous man; he was blameless in his age",
+      "tags": ["Contrast", "Unit_03", "Noah", "righteousness"]
+    }
+  ]
+}

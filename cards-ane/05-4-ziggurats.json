@@ -1,0 +1,147 @@
+{
+  "meta": {
+    "book": "Genesis 11 / Mesopotamian ziggurats",
+    "work": "Unit 05 — Tower of Babel",
+    "chapter": "5.4 Ziggurats",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "05 Tower of Babel",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What structure do modern scholars identify with the tower described in Genesis 11:4?",
+      "back": "Most probably the ziggurat — a terraced, step-pyramid-shaped tower erected inside Mesopotamian temple complexes.",
+      "context_logic": "Establishes the key archaeological identification underlying the entire unit's interpretive approach.",
+      "source": "Genesis 11:4",
+      "source_snippet": "it should be identified with the structure known as the ziggurat",
+      "tags": ["Concept", "Unit_05", "ziggurat", "genesis_11"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the term 'ziggurat' (ziqqurat) derive from, and what does that etymology convey?",
+      "back": "It derives from the Akkadian root zaqar, meaning 'to project' or 'to stick up,' reflecting the structure's prominent, lofty character.",
+      "context_logic": "Links the structure's name to its physical characteristic of height and prominence.",
+      "source": "",
+      "source_snippet": "derived from the root zaqar, meaning 'to project' or 'to stick up'",
+      "tags": ["Concept", "Unit_05", "ziggurat", "etymology"]
+    },
+    {
+      "type": "Context",
+      "front": "Where were ziggurats typically located within Mesopotamian cities?",
+      "back": "Inside temple complexes, as part of the sacred precinct rather than as freestanding secular monuments.",
+      "context_logic": "Establishes the ziggurat's religious function, relevant to the story's tower-as-cultic-structure reading.",
+      "source": "",
+      "source_snippet": "Ziggurats were erected inside Mesopotamian temple complexes",
+      "tags": ["Context", "Unit_05", "ziggurat", "temple"]
+    },
+    {
+      "type": "Concept",
+      "front": "What were the approximate dimensions and historical span of Mesopotamian ziggurats?",
+      "back": "They averaged about fifty meters in height with bases of roughly two thousand square meters, and were built from around 2200 BCE until as late as about 500 CE, making them a constant feature of Mesopotamian civilization.",
+      "context_logic": "Establishes scale and longevity, supporting the claim that ziggurats were a defining trademark of Mesopotamian civilization.",
+      "source": "",
+      "source_snippet": "reached an average height of about fifty meters",
+      "tags": ["Concept", "Unit_05", "ziggurat", "dimensions"]
+    },
+    {
+      "type": "Concept",
+      "front": "What materials and internal structure characterized typical ziggurats?",
+      "back": "The core was built of sun-dried bricks, the outer casing of fired bricks, and the interior consisted of a single large mass rather than internal rooms.",
+      "context_logic": "Connects ziggurat construction directly back to the brick technologies discussed in the previous lectures.",
+      "source": "",
+      "source_snippet": "The core of most ziggurats was built from dried bricks, while the outer structure was made of fired bricks",
+      "tags": ["Concept", "Unit_05", "ziggurat", "brick_technology"]
+    },
+    {
+      "type": "Concept",
+      "front": "How did people reach the tops of some ziggurats, and what remains uncertain about their summits?",
+      "back": "Some ziggurats had outer staircases or a spiral ramp; for others no means of ascent survive, and while some scholars theorize a cultic shrine stood at the top, no archaeological remains currently confirm this.",
+      "context_logic": "Notes the limits of current archaeological knowledge about ziggurat summits, relevant to cautious historical claims.",
+      "source": "",
+      "source_snippet": "there are currently no archeological remains to support this theory",
+      "tags": ["Concept", "Unit_05", "ziggurat", "cultic_shrine"]
+    },
+    {
+      "type": "Context",
+      "front": "What decorative feature is noted for some ziggurats besides their core brick structure?",
+      "back": "Trees and bushes were sometimes planted along the ziggurat's slopes for ornamental purposes.",
+      "context_logic": "Adds a minor material detail rounding out the physical description of ziggurats.",
+      "source": "",
+      "source_snippet": "trees and bushes were planted along the slopes of the ziggurats",
+      "tags": ["Context", "Unit_05", "ziggurat", "ornamentation"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Dr. Jon Taylor's description of a cuneiform ziggurat tablet suggest about its original purpose?",
+      "back": "He suggests it may be a practical architect's drawing or scale model with measurements, depicting what would have been a seven-story temple tower, rather than merely a decorative image.",
+      "context_logic": "Shows how cuneiform evidence can illuminate ziggurat construction as a planned engineering project.",
+      "source": "cuneiform tablet depicting a ziggurat (Jon Taylor)",
+      "source_snippet": "It might be an architect's drawing, like a scale model or something",
+      "tags": ["Concept", "Unit_05", "ziggurat", "cuneiform_tablet"]
+    },
+    {
+      "type": "Context",
+      "front": "How many stories does the ziggurat tablet described by Jon Taylor preserve, and on which sides?",
+      "back": "Three or four stories are preserved on one side of the tablet and two more on the other side, with a staircase visible on the side showing the additional stories.",
+      "context_logic": "Gives a concrete example of physical evidence for ziggurats' multi-story stepped design.",
+      "source": "cuneiform tablet depicting a ziggurat (Jon Taylor)",
+      "source_snippet": "three, maybe four stories preserved, and another two on the other side",
+      "tags": ["Context", "Unit_05", "ziggurat", "cuneiform_tablet"]
+    },
+    {
+      "type": "Context",
+      "front": "How many ziggurats have been discovered in Mesopotamia and its surroundings, and which is the best preserved?",
+      "back": "More than thirty ziggurats have been found; the best preserved is the Great Ziggurat of Ur.",
+      "context_logic": "Establishes the broader archaeological record before narrowing to the ziggurat of Babylon specifically.",
+      "source": "",
+      "source_snippet": "the remains of more than thirty ziggurats have been discovered",
+      "tags": ["Context", "Unit_05", "ziggurat", "ur"]
+    },
+    {
+      "type": "Concept",
+      "front": "What was the name of the ziggurat of Babylon, and what does it mean?",
+      "back": "E-temen-an-ki, Sumerian for 'House, foundation platform of heaven and underworld.'",
+      "context_logic": "Introduces the key name used throughout the rest of the unit to connect the ziggurat to cosmic symbolism.",
+      "source": "",
+      "source_snippet": "E-temen-an-ki—in Sumerian: 'House, foundation platform of heaven and underworld'",
+      "tags": ["Concept", "Unit_05", "e-temen-an-ki", "babylon"]
+    },
+    {
+      "type": "Context",
+      "front": "What do scholars estimate about the height and dating of the Babylon ziggurat E-temen-an-ki?",
+      "back": "It was probably seven stories high and likely established at the end of the second millennium BCE, later expanded and renovated by various Babylonian kings.",
+      "context_logic": "Provides the chronological and structural facts needed for later discussion of the ziggurat's role in the biblical story.",
+      "source": "",
+      "source_snippet": "Scholars estimate that it was seven stories high",
+      "tags": ["Context", "Unit_05", "e-temen-an-ki", "babylon"]
+    },
+    {
+      "type": "Context",
+      "front": "Why is only the foundation of E-temen-an-ki known to archaeologists today?",
+      "back": "Only the foundations of the ziggurat of Babylon survive; information about its full structure must be reconstructed from textual sources rather than physical remains.",
+      "context_logic": "Explains the evidentiary limits that make textual sources (developed in the next lecture) indispensable.",
+      "source": "",
+      "source_snippet": "Only the foundations remain of the great Ziggurat of Babylon",
+      "tags": ["Context", "Unit_05", "e-temen-an-ki", "archaeology"]
+    },
+    {
+      "type": "Context",
+      "front": "What did Nebuchadnezzar II add to the Ziggurat of Babylon, and what larger complex surrounded it in his time?",
+      "back": "He had the top decorated with turquoise tiles; the ziggurat stood within a grandiose complex including a magnificent temple area, the Ishtar Gate, and the Processional Way.",
+      "context_logic": "Situates the ziggurat within Babylon's monumental urban landscape at its historical height.",
+      "source": "",
+      "source_snippet": "had the top part decorated with turquoise tiles",
+      "tags": ["Context", "Unit_05", "nebuchadnezzar", "babylon"]
+    },
+    {
+      "type": "Concept",
+      "front": "What happened to the Ziggurat of Babylon after the Persian era, and how did Alexander the Great's intervention affect it?",
+      "back": "It was probably destroyed during the Persian era; Alexander the Great attempted to restore it but abandoned the project after removing the old bricks, so locals reused the high-quality bricks and tiles elsewhere, leaving only the foundations for modern archaeologists to find.",
+      "context_logic": "Completes the historical arc of the ziggurat's destruction, explaining why only foundations remain today.",
+      "source": "",
+      "source_snippet": "Alexander's endeavor thus resulted in more harm than good",
+      "tags": ["Concept", "Unit_05", "alexander_the_great", "babylon"]
+    }
+  ]
+}

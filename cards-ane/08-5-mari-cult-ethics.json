@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "book": "Prophets / Mari & Neo-Assyrian prophecy",
+    "work": "Unit 08 — ANE & Biblical Prophecy",
+    "chapter": "8.5 Mari Prophecies and the Bible: Cult and Ethics",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "08 ANE & Biblical Prophecy",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What cultic concern did a Mari prophet press on King Zimri-Lim regarding a city gate, and in what tone?",
+      "back": "The prophet insisted the king build a new temple city gate, warning in an anxious, threatening tone that disaster and failure would follow if he did not comply.",
+      "context_logic": "Shows Mari prophets, like Israelite prophets, actively pressed the king on matters of temple maintenance rather than only politics.",
+      "source": "",
+      "source_snippet": "If you do not build this city gate, there will be a [dis]aster and you will [n]ot succeed",
+      "tags": ["Concept", "Unit_08", "Mari_cult", "city_gate"]
+    },
+    {
+      "type": "Context",
+      "front": "Besides the city-gate demand, what other cultic obligations did Mari prophets impose on the king?",
+      "back": "Prophets demanded that the king fund temple offerings, contribute precious objects to temples, or even consecrate his daughter as a temple priestess.",
+      "context_logic": "Broadens the picture of prophetic involvement in temple/cultic administration beyond the single gate example.",
+      "source": "",
+      "source_snippet": "prophets demand that the king fund offerings, contribute precious objects to temples, or even consecrate his daughter as a temple priestess",
+      "tags": ["Context", "Unit_08", "Mari_cult", "temple_offerings"]
+    },
+    {
+      "type": "Concept",
+      "front": "What combination of tone characterized Mari prophets' cultic demands on the king?",
+      "back": "An assertive, sometimes threatening tone (warning of disaster for non-compliance) combined with promises of reward if the king obeyed.",
+      "context_logic": "Captures the rhetorical pattern (threat + reward) common to Mari cultic prophecy, useful for comparing with biblical prophetic rhetoric of blessing/curse.",
+      "source": "",
+      "source_snippet": "combining an assertive tone with promises of reward if the king complies",
+      "tags": ["Concept", "Unit_08", "prophetic_rhetoric", "threat_and_reward"]
+    },
+    {
+      "type": "Concept",
+      "front": "What two ethical demands did the prophet Abiya, speaking for the god Adad of Aleppo, make of the king?",
+      "back": "(1) To judge fairly and respond to anyone who cries out for justice claiming to have been wronged; and (2) never to go to war without first consulting an oracle.",
+      "context_logic": "This is the key Mari text bridging cult and ethics — it shows a Mesopotamian god demanding social justice from the king, not just ritual devotion.",
+      "source": "",
+      "source_snippet": "If anyone cries out to <you> for judgment... be there to decide his case; an[swer him fai]rly",
+      "tags": ["Concept", "Unit_08", "Abiya", "Adad", "justice"]
+    },
+    {
+      "type": "Context",
+      "front": "On what basis does Adad, through the prophet Abiya, claim authority to make ethical demands of the king?",
+      "back": "Adad states he restored the king to his father's throne and gave him the weapons with which he fought the Sea — implying the king's legitimacy rests on divine grace, and thus his obedience to Adad's ethical demands is a condition of that grace.",
+      "context_logic": "Explains the theological logic linking royal legitimacy to obedience — comparable to the biblical link between covenant/kingship and moral obligation.",
+      "source": "",
+      "source_snippet": "I restored you to the th[rone of your father's house], and the weapon[s] with which I fought with the sea I handed you",
+      "tags": ["Context", "Unit_08", "Adad", "royal_legitimacy"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Isaiah 1:16-17 demand regarding justice for the oppressed?",
+      "back": "It calls to cease evil, learn to do good, seek justice, rescue the oppressed, uphold the rights of the orphan, and plead for the widow.",
+      "context_logic": "Provides the clearest biblical parallel to the justice-for-the-oppressed demand voiced by Adad through the prophet Abiya at Mari.",
+      "source": "Isaiah 1:16-17",
+      "source_snippet": "seek justice, rescue the oppressed, uphold the rights of the orphan, plead for the widow",
+      "tags": ["Verse", "Unit_08", "Isaiah_1", "social_justice"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How do Micah 6:8 and Jeremiah 22:15 echo the ethical demand voiced in the Mari Adad-Abiya prophecy?",
+      "back": "Micah 6:8 defines God's requirement of a person as doing justice, loving kindness, and walking humbly with God; Jeremiah 22:15 praises a king for upholding the rights of the poor and needy as true knowledge of God — both paralleling Adad's demand, through Abiya, that the king judge fairly and defend the wronged.",
+      "context_logic": "Shows the justice-demand-of-the-king theme recurring across multiple biblical prophets, reinforcing that it is not an isolated motif but a core prophetic concern shared with the Mari material.",
+      "source": "Micah 6:8; Jeremiah 22:15",
+      "source_snippet": "He upheld the rights of the poor and needy—then it was well. That is truly knowing me, says the Lord",
+      "tags": ["Verse-Text Relation", "Unit_08", "Micah_6", "Jeremiah_22", "royal_justice"]
+    }
+  ]
+}

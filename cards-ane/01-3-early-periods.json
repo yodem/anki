@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "book": "Ancient Near East (Mesopotamian history)",
+    "work": "Unit 01 — Historical & Cultural Introduction",
+    "chapter": "1.3 Early Periods",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "01 Historical & Cultural Introduction",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "When and in what language did the first written texts in Mesopotamia appear?",
+      "back": "Around 3200 BCE, in the Sumerian language (as far as can be determined) — these are considered the oldest written sources in world history.",
+      "context_logic": "Anchors the earliest point of the Mesopotamian writing timeline that the rest of the unit's historical survey builds on.",
+      "source": "",
+      "source_snippet": "The first written texts in Mesopotamia appeared in approximately 3200 BCE",
+      "tags": ["Concept", "Unit_01", "cuneiform", "Sumerian", "early-writing"]
+    },
+    {
+      "type": "Context",
+      "front": "What scholarly debate exists over which civilization produced the world's oldest writing system?",
+      "back": "While Sumerian texts from ~3200 BCE are usually regarded as the oldest written sources in world history, some scholars argue that the earliest Egyptian texts may actually predate the Sumerian ones.",
+      "context_logic": "Shows that the 'oldest writing' claim is not settled fact but a live scholarly dispute, encouraging appropriate academic caution when citing 'the first writing system.'",
+      "source": "",
+      "source_snippet": "some scholars would argue that the earliest Egyptian texts predate the Sumerian ones",
+      "tags": ["Context", "Unit_01", "Sumerian", "Egyptian_writing", "history-of-scholarship"]
+    },
+    {
+      "type": "Concept",
+      "front": "What was the visual/graphic nature of the earliest (c. 3200 BCE) Mesopotamian script, and roughly how many signs did it have?",
+      "back": "The script was pictorial — signs were more or less pictures of concrete objects. Early cuneiform had well over a thousand characters, most of them pictures of objects or parts of objects, especially the heads of animals.",
+      "context_logic": "Establishes the starting point of cuneiform's graphic evolution (large, picture-based sign inventory) against which the later Early Dynastic schematization/abstraction is contrasted.",
+      "source": "",
+      "source_snippet": "cuneiform has well over a thousand characters, and the individual characters are mostly pictures of objects... particularly the heads of animals",
+      "tags": ["Concept", "Unit_01", "cuneiform", "pictographic_script"]
+    },
+    {
+      "type": "Context",
+      "front": "What did the earliest Sumerian texts (c. 3200 BCE) typically record, and what other artifact type emerged in this same period?",
+      "back": "Content was usually simple — the texts document financial/economic transactions. This same early period also saw the introduction of cylinder seals adorned with drawings.",
+      "context_logic": "Characterizes the earliest stage of writing as administrative/economic in function rather than literary, and notes a parallel visual-culture innovation (cylinder seals) from the same era.",
+      "source": "",
+      "source_snippet": "the texts document financial transactions... the introduction of cylinder seals adorned with drawings",
+      "tags": ["Context", "Unit_01", "Sumerian", "cylinder_seals", "early-writing"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the Early Dynastic Period, and how did the range of text types change during it compared to the earlier period?",
+      "back": "The Early Dynastic Period (2800-2350 BCE) followed the earliest writing stage. Texts became more diverse: alongside economic records, literary texts and royal inscriptions (glorifying the king's achievements) now emerged, mostly written in southern Mesopotamia.",
+      "context_logic": "Marks the shift from writing used purely for economic bookkeeping to a broader range of genres, setting up the specific literary example (Instructions of Shuruppak) and the new genre of royal inscriptions.",
+      "source": "",
+      "source_snippet": "The texts from this period are more diverse in nature",
+      "tags": ["Context", "Unit_01", "Early_Dynastic_Period", "royal_inscriptions"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the Instructions of Shuruppak, and what literary genre does it represent within Early Dynastic textual output?",
+      "back": "It is a wisdom collection — one of the new literary texts that emerged during the Early Dynastic Period (2800-2350 BCE), alongside economic texts and the new genre of royal inscriptions.",
+      "context_logic": "Gives a concrete named example of the 'literary texts' that diversified Early Dynastic writing beyond simple economic records, and is itself a wisdom-literature genre relevant to later ANE/biblical wisdom comparisons.",
+      "source": "Instructions of Shuruppak",
+      "source_snippet": "the wisdom collection known as the Instructions of Shuruppak",
+      "tags": ["Concept", "Unit_01", "Instructions_of_Shuruppak", "wisdom_literature", "Early_Dynastic_Period"]
+    },
+    {
+      "type": "Concept",
+      "front": "What technological change in the stylus during the Early Dynastic Period gave cuneiform its wedge-shaped signs, and where does the term 'cuneiform' come from?",
+      "back": "Scribes began using a triple-edged, sharpened stylus, which schematized the script so each sign's basic unit resembled a wedge. This wedge shape later gave the script its modern name 'cuneiform,' from the Latin word cuneus, meaning 'wedge.'",
+      "context_logic": "Explains the material/technological cause behind cuneiform's defining visual feature and the etymology of the script's name, a key fact for understanding how the script's form evolved.",
+      "source": "",
+      "source_snippet": "scribes began using a triple-edged, sharpened stylus... 'Cuneiform', after the Latin word cuneus, 'wedge'",
+      "tags": ["Concept", "Unit_01", "cuneiform", "Early_Dynastic_Period", "stylus"]
+    },
+    {
+      "type": "Concept",
+      "front": "How did the character of cuneiform signs shift during the Early Dynastic Period, both graphically/functionally and in geographic reach?",
+      "back": "Graphically, the script became less and less pictorial as it was schematized into wedge-shaped signs; functionally, many signs began to signify syllables rather than whole concrete words (syllabic writing). At the same time, the writing technology itself spread beyond southern Mesopotamia to cities in northern Mesopotamia and Syria.",
+      "context_logic": "Tracks the linked developments — visual abstraction, the move to syllabic representation, and geographic diffusion — that transformed cuneiform from a localized picture-based system into a more abstract, widely-used phonetic/syllabic writing system.",
+      "source": "",
+      "source_snippet": "many of the signs began to signify syllables rather than concrete words... spread beyond southern Mesopotamia, reaching cities in northern Mesopotamia and Syria",
+      "tags": ["Concept", "Unit_01", "cuneiform", "syllabic_writing", "Early_Dynastic_Period"]
+    }
+  ]
+}

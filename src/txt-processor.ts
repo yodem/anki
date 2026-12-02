@@ -21,6 +21,8 @@ export interface DocumentMeta {
   work: string;
   chapter: string;
   domain?: string;
+  course?: string;
+  parentDeck?: string;
 }
 
 export interface ParsedDocument {
@@ -81,6 +83,10 @@ function parseDocumentContent(text: string, filename: string): ParsedDocument {
       meta.chapter = value;
     } else if (key!.toLowerCase().trim() === 'domain') {
       meta.domain = value;
+    } else if (key!.toLowerCase().trim() === 'course') {
+      meta.course = value;
+    } else if (key!.toLowerCase().trim() === 'parent-deck') {
+      meta.parentDeck = value;
     }
   }
 
@@ -104,20 +110,21 @@ function parseDocumentContent(text: string, filename: string): ParsedDocument {
   // Parse content section - each paragraph starts with --- or ---+
   // Format: ---\nparagraph\n---+\nparagraph\n etc.
   const paragraphsWithExtra: Array<{ text: string; extraCards: boolean; subDeck?: string }> = [];
-  
+
   // SUB_DECK pattern: [[SUB_DECK - ...]] or [[SUBDECK - ...]] (case-insensitive)
   const subDeckPattern = /\[\[SUB_?DECK\s*-\s*(.+?)\]\]/i;
-  
+
   // Split by separator lines (--- or ---+) at the start of lines
   const lines = contentSection.split('\n');
   let currentParagraph = '';
   let currentExtraCards = false;
   let currentSubDeck: string | undefined = undefined;
+  let persistedSubDeck: string | undefined = undefined; // Persists across paragraphs
   let inParagraph = false;
-  
+
   for (const line of lines) {
     const trimmedLine = line.trim();
-    
+
     // Check if this is a separator line
     if (trimmedLine === '---' || trimmedLine === '---+') {
       // Save previous paragraph if it exists
@@ -125,13 +132,16 @@ function parseDocumentContent(text: string, filename: string): ParsedDocument {
         paragraphsWithExtra.push({
           text: currentParagraph.trim(),
           extraCards: currentExtraCards,
-          subDeck: currentSubDeck
+          subDeck: currentSubDeck || persistedSubDeck
         });
+        // Persist the subdeck from this paragraph for the next one
+        persistedSubDeck = currentSubDeck || persistedSubDeck;
       }
-      
+
       // Start new paragraph
       currentParagraph = '';
       currentExtraCards = trimmedLine === '---+';
+      currentSubDeck = undefined; // Reset for this paragraph
       inParagraph = true;
     } else if (inParagraph) {
       // Check if this line contains a SUB_DECK pattern
@@ -142,7 +152,7 @@ function parseDocumentContent(text: string, filename: string): ParsedDocument {
         // Don't add this line to the paragraph content
         continue;
       }
-      
+
       // Add to current paragraph
       currentParagraph += (currentParagraph ? '\n' : '') + line;
     }
@@ -153,7 +163,7 @@ function parseDocumentContent(text: string, filename: string): ParsedDocument {
     paragraphsWithExtra.push({
       text: currentParagraph.trim(),
       extraCards: currentExtraCards,
-      subDeck: currentSubDeck
+      subDeck: currentSubDeck || persistedSubDeck
     });
   }
   

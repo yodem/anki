@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "book": "Genesis 1 / Enuma Elish",
+    "work": "Unit 02 — Biblical Creation Traditions",
+    "chapter": "2.6 Enuma Elish and Genesis 1 — Differences",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "02 Biblical Creation Traditions",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "Who is Umberto Cassuto and what did he emphasize in the comparative study of Genesis 1?",
+      "back": "Umberto Cassuto was a leading scholar who emphasized the differences between Genesis 1 and Enuma Elish, arguing that comparative study reveals the unique ideas and innovations of biblical religion relative to its ANE neighbors.",
+      "context_logic": "Introduces the scholar whose views anchor the 'differences' side of the comparison, balancing the emphasis on similarities in prior sections.",
+      "source": "",
+      "source_snippet": "several scholars believe the differences... are no less important",
+      "tags": ["Context", "Unit_02", "Cassuto", "differences"]
+    },
+    {
+      "type": "Argument",
+      "front": "According to Cassuto, what is the Torah's purpose in the Genesis 1 creation account relative to neighboring religions?",
+      "back": "Cassuto: 'The purpose of the Torah in this section is to teach us that the whole world and all that it contains were created by the word of the One God, according to His will, which operates without restraint... opposed to the concepts current among the peoples of the ancient East.'",
+      "context_logic": "Frames Genesis 1 not merely as passively similar to ANE myth but as a deliberate theological counter-statement.",
+      "source": "",
+      "source_snippet": "It is thus opposed to the concepts current among the peoples of the ancient East",
+      "tags": ["Argument", "Unit_02", "Cassuto", "monotheism"]
+    },
+    {
+      "type": "Context",
+      "front": "How does Cassuto describe the Torah's method of polemicizing against surrounding mythological views?",
+      "back": "Cassuto argues the Torah's polemic is indirect and quiet: 'the controversial note is heard indirectly... through the deliberate, quiet utterances of Scripture, which sets the opposing views at nought by silence or by subtle hint.'",
+      "context_logic": "Explains the interpretive method used throughout the unit — reading Genesis 1's silences and word choices as deliberate theological statements.",
+      "source": "",
+      "source_snippet": "sets the opposing views at nought by silence or by subtle hint",
+      "tags": ["Context", "Unit_02", "Cassuto", "polemic"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How do the gods of Enuma Elish differ from the biblical God in nature and origin?",
+      "back": "In Enuma Elish the gods are born, give birth, fight, and can be killed — they are part of, and identified with, elements of nature such as the sea. The biblical God stands above nature, has no history or genealogy, and is a single sovereign ruler with no rival during or after creation.",
+      "context_logic": "The most fundamental theological difference between the two traditions, underlying nearly every other divergence discussed.",
+      "source": "",
+      "source_snippet": "the biblical God stands above nature, has no history or genealogy",
+      "tags": ["Contrast", "Unit_02", "monotheism", "divine_nature"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why is there no divine battle with the sea narrated in Genesis 1?",
+      "back": "Because the biblical God has no rival and nature (including the sea) is not itself divine, there is no room in Genesis 1 for a mythological battle between God and the sea — though such a battle is not entirely absent from the Bible as a whole, only from Genesis 1.",
+      "context_logic": "Sets up the later unit sections (2.7-2.9) on suppressed sea-battle traditions surviving elsewhere in the Bible.",
+      "source": "",
+      "source_snippet": "this is why the story of a divine battle with the ancient sea is absent from Genesis 1",
+      "tags": ["Concept", "Unit_02", "sea_battle", "Genesis_1"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Genesis 1 substitute for the divided body of a slain mythological monster, compared to Enuma Elish?",
+      "back": "Because Genesis 1 admits almost no divine entities besides God, the object split apart in creation is simply water — a neutral, inanimate element with no independent power to rebel, unlike Tiamat's dead mythological body in Enuma Elish.",
+      "context_logic": "Directly contrasts the object of division in each account: a slain deity's corpse vs. an inert natural substance.",
+      "source": "Genesis 1:6-8",
+      "source_snippet": "the object separated is simply water — a neutral, inanimate element",
+      "tags": ["Concept", "Unit_02", "demythologization", "firmament"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is 'demythologization' and how does it apply to Genesis 1's account of the divided waters?",
+      "back": "Demythologization is the process of stripping mythological qualities from inherited material for religious/theological purposes; in Genesis 1 it turns the mythological monster Tiamat, split by Marduk, into ordinary, inanimate water divided by God's word.",
+      "context_logic": "Names and defines the key technical concept used throughout the rest of the unit to explain how Genesis 1 adapts ANE material.",
+      "source": "",
+      "source_snippet": "This process of stripping mythological qualities from inherited material... is called demythologization",
+      "tags": ["Concept", "Unit_02", "demythologization", "key_term"]
+    }
+  ]
+}

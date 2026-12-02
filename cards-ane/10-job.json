@@ -1,0 +1,372 @@
+{
+  "meta": {
+    "book": "Job / Babylonian Theodicy, Ludlul bēl nēmeqi",
+    "work": "Unit 10 — Wisdom: Job",
+    "chapter": "10 Wisdom: Job",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "10 Wisdom: Job",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What broader literary category does the lecture use to frame the book of Job comparatively?",
+      "back": "The literature of the 'righteous sufferer' — a genre found throughout the Bible and Mesopotamia in which a pious person suffers unjustly and the text grapples with divine justice. Job is the most prominent biblical representative of this genre.",
+      "context_logic": "Establishes the comparative frame for the whole unit: Job is not read as an isolated theological work but as one instance of an ancient Near Eastern genre.",
+      "source": "Job",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "righteous_sufferer", "genre", "Job"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the reader of the book of Job know about the cause of Job's suffering that Job himself never learns?",
+      "back": "The reader knows the suffering stems from a wager between God and Satan; Job himself is never told this and must confront his suffering without that knowledge.",
+      "context_logic": "This dramatic-irony structure is central to the book's design: it separates the reader's privileged knowledge from Job's existential confusion, sharpening the theological problem the friends' debate will address.",
+      "source": "Job",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "Job", "dramatic_irony", "divine_justice"]
+    },
+    {
+      "type": "Concept",
+      "front": "How is the debate in the book of Job structured before Elihu and God's speeches?",
+      "back": "Three friends debate Job across three rounds/cycles: each friend argues for God's righteousness in turn, and Job responds to each with sharp complaints against God and against them.",
+      "context_logic": "The three-cycle structure is the literary backbone of the book's central section and sets up the eventual escalation to Elihu and the divine speeches.",
+      "source": "Job",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "Job", "structure", "friends_debate"]
+    },
+    {
+      "type": "Concept",
+      "front": "What happens in the book of Job after the three cycles of debate between Job and his friends conclude?",
+      "back": "A fourth, younger friend named Elihu delivers additional speeches, followed by the book's climax: two long speeches by God himself. The book then ends happily, with God restoring Job's fortunes to a status greater than before.",
+      "context_logic": "Shows the book's escalating structure — human argument (friends) gives way to a younger voice (Elihu), then finally to direct divine response, resolving in restoration.",
+      "source": "Job",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "Job", "Elihu", "restoration"]
+    },
+    {
+      "type": "Concept",
+      "front": "What central philosophical/theological question does the book of Job address, according to the lecture?",
+      "back": "Why is there evil in the world, and if it is orchestrated by God, how can it be justified? This question of theodicy is what has fascinated commentators across generations.",
+      "context_logic": "Frames why Job is read comparatively: the same question of theodicy recurs across the Mesopotamian righteous-sufferer texts discussed later.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "theodicy", "Job"]
+    },
+    {
+      "type": "Context",
+      "front": "How did ancient Near Eastern (especially Mesopotamian) discoveries change how scholars read the book of Job?",
+      "back": "Job was long studied as a stand-alone work or only within its biblical context. ANE findings revealed it as part of a broader, older 'righteous sufferer' literature — a genre known throughout the ancient Near East that had disappeared and was rediscovered only in modern times.",
+      "context_logic": "This is the historiographical pivot of the unit: it explains why comparative Mesopotamian texts are now essential to interpreting Job rather than optional background.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_10", "Job", "ANE_discoveries", "genre"]
+    },
+    {
+      "type": "Context",
+      "front": "In what languages are the main Mesopotamian parallels to the book of Job composed?",
+      "back": "Partly in Sumerian and partly in Akkadian — reflecting the genre's presence across different periods and scribal traditions of Mesopotamian literature.",
+      "context_logic": "Sets up the two-language corpus (Sumerian 'Man and His God' vs. Akkadian Ludlul bēl nēmeqi and the Babylonian Theodicy) that the lecture will examine in turn.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_10", "Sumerian", "Akkadian"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is 'Man and His God', and when/in what language was it composed?",
+      "back": "'Man and His God' (a modern scholarly title) is a Sumerian composition dated to the Old Babylonian period, preserved on cuneiform tablets, considered one of the earliest known 'righteous sufferer' texts.",
+      "context_logic": "Identifies the earliest text in the comparative corpus, establishing its date and language before examining its content.",
+      "source": "Man and His God",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "Man_and_His_God", "Sumerian", "Old_Babylonian"]
+    },
+    {
+      "type": "Concept",
+      "front": "What moral admonition opens 'Man and His God', and what behavior does it prescribe?",
+      "back": "It opens: 'Let every mortal praise the words of his god' — every person should behave reverently toward the divine and keep praising god even when circumstances make this difficult.",
+      "context_logic": "The composition states its didactic lesson up front, before narrating the story that illustrates it — a structural feature distinct from Job, which opens with narrative rather than moral instruction.",
+      "source": "Man and His God",
+      "source_snippet": "Let every mortal praise the words of his god",
+      "tags": ["Concept", "Unit_10", "Man_and_His_God", "piety", "moral_admonition"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the 'personal god' concept in 'Man and His God', and how does it relate to monotheism?",
+      "back": "Despite Mesopotamian polytheism, each individual has a singular, personal god considered his closest intermediary between the human and divine worlds. This one-on-one relationship resembles, to some extent, the relationship monotheism envisions between a man and his one God.",
+      "context_logic": "Highlights a structural parallel to biblical monotheism even within a polytheistic religious system, which is key to why this text can meaningfully parallel Job's God-Job relationship.",
+      "source": "Man and His God",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "personal_god", "polytheism", "monotheism"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does 'Man and His God' state as its explicit purpose?",
+      "back": "To teach obedient and faithful behavior toward god — the composition is didactic, aiming to model correct piety rather than merely narrate one man's ordeal.",
+      "context_logic": "Clarifies the genre's function: a wisdom/teaching text, distinct from Job's more open theological interrogation.",
+      "source": "Man and His God",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "Man_and_His_God", "didactic_purpose"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does 'Man and His God' describe its righteous protagonist, and how does this parallel Job?",
+      "back": "He 'never violently lifted his hand to do wickedness,' yet his 'days pass in sorrow, illness, and bitter suffering' — a man who refrains from evil yet suffers grief and sickness, directly paralleling Job's blameless suffering.",
+      "context_logic": "This is the core generic parallel to Job: righteousness does not prevent suffering, which is exactly the theological problem both texts stage.",
+      "source": "Man and His God",
+      "source_snippet": "never violently lifted his hand to do wickedness",
+      "tags": ["Concept", "Unit_10", "Man_and_His_God", "righteous_sufferer", "parallel_Job"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the sufferer in 'Man and His God' respond to his suffering, in contrast to Job's response?",
+      "back": "He weeps bitterly and, in humility, bows before his god — expressing sorrow and supplication rather than complaint. This is more submissive than Job, who directly and sharply argues and complains against God.",
+      "context_logic": "This contrast in tone (humble supplication vs. Job's confrontational argumentation) is a key point of divergence between the two righteous-sufferer traditions despite their shared premise.",
+      "source": "Man and His God",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_10", "Man_and_His_God", "Job", "humility_vs_complaint"]
+    },
+    {
+      "type": "Concept",
+      "front": "In 'Man and His God', how does the sufferer explain the gap between his righteousness and his suffering?",
+      "back": "He cannot fully explain it — his wisdom does not account for the injustice — but he suggests he may have unknowingly sinned: 'my hands, the innocent, have brought this disgrace upon me before you.'",
+      "context_logic": "Unlike Job, who insists on his innocence throughout, this sufferer entertains the possibility of unknown personal guilt as the explanation for his suffering.",
+      "source": "Man and His God",
+      "source_snippet": "my hands, the innocent, have brought this disgrace upon me before you",
+      "tags": ["Concept", "Unit_10", "Man_and_His_God", "unknown_sin", "theodicy"]
+    },
+    {
+      "type": "Concept",
+      "front": "What social suffering does the protagonist of 'Man and His God' describe alongside his physical/emotional suffering?",
+      "back": "His companion and friend distort his truthfully spoken words; a man of low standing insults him while his god does not respond; he laments being wise yet counted among the ignorant and foolish.",
+      "context_logic": "Social degradation alongside personal affliction is a recurring motif across the righteous-sufferer genre, later echoed in Ludlul bēl nēmeqi's slave-insult scene and in Job 30.",
+      "source": "Man and His God",
+      "source_snippet": "I am wise — why is my fate tied to the fate of ignorant youths?",
+      "tags": ["Concept", "Unit_10", "Man_and_His_God", "social_suffering"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the sufferer in 'Man and His God' ultimately try to resolve his suffering through confession?",
+      "back": "He recalls sins he may have committed and promises to confess them publicly at the city gate, both hidden and revealed, as part of a purification process — presenting himself as a humble servant confessing before his god.",
+      "context_logic": "This confession-based resolution (accepting possible guilt and seeking purification) contrasts with Job's refusal to confess any wrongdoing, marking a key theological divergence.",
+      "source": "Man and His God",
+      "source_snippet": "I, a humble servant, confess my sins before you",
+      "tags": ["Concept", "Unit_10", "Man_and_His_God", "confession", "purification"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does 'Man and His God' end?",
+      "back": "The sufferer is redeemed from his afflictions and offers a prayer of gratitude ascribing the redemption to his god, asking him to 'pass over my sins, turn away your anger from me.'",
+      "context_logic": "The happy-ending structure (suffering → redemption → thanksgiving) parallels Job's restoration and recurs across the genre, including in Ludlul bēl nēmeqi and the biblical complaint psalms.",
+      "source": "Man and His God",
+      "source_snippet": "please turn your heart towards me, pass over my sins",
+      "tags": ["Concept", "Unit_10", "Man_and_His_God", "redemption", "thanksgiving"]
+    },
+    {
+      "type": "Context",
+      "front": "Besides the Sumerian 'Man and His God', what other composition shares a closely similar plot pattern?",
+      "back": "A very similar Akkadian composition exists with a plot pattern closely resembling 'Man and His God,' though the lecture does not discuss it in detail.",
+      "context_logic": "Signals that the righteous-sufferer pattern recurs across Sumerian and Akkadian literature, not as an isolated text but as a broader tradition.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_10", "Akkadian", "Man_and_His_God"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is Ludlul bēl nēmeqi, and to which god is it dedicated?",
+      "back": "An Akkadian composition whose title means 'I will praise the lord of wisdom.' It survives in many copies as a popular Mesopotamian scribal work and is dedicated to the god Marduk, opening with his praise before lamenting the sufferer's condition.",
+      "context_logic": "Establishes the second major Akkadian righteous-sufferer text discussed, distinct from the Sumerian 'Man and His God' in language, popularity, and its single named deity, Marduk.",
+      "source": "Ludlul bēl nēmeqi",
+      "source_snippet": "I will praise the lord of wisdom",
+      "tags": ["Concept", "Unit_10", "Ludlul_bel_nemeqi", "Marduk", "Akkadian"]
+    },
+    {
+      "type": "Concept",
+      "front": "What recurring social complaint does the sufferer voice in Ludlul bēl nēmeqi?",
+      "back": "He has become a social outcast: people of the lowest rank — his own slaves and maidservants — dare to insult and curse him publicly ('My male slave openly cursed me in the assembly; my female slave slandered me before the crowd').",
+      "context_logic": "This motif of total social inversion (the lowest ranks openly mocking the sufferer) is the strongest thematic bridge to Job's own description of social degradation.",
+      "source": "Ludlul bēl nēmeqi",
+      "source_snippet": "My male slave openly cursed me in the assembly",
+      "tags": ["Concept", "Unit_10", "Ludlul_bel_nemeqi", "social_outcast"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Job 30 parallel the social-degradation motif in Ludlul bēl nēmeqi?",
+      "back": "Job describes an extreme reversal of social status: men younger than him, whose fathers he 'would have disdained to set with the dogs of my flock,' now mock him, abhor him, and spit at the sight of him — closely echoing the slave-insult scene in Ludlul bēl nēmeqi.",
+      "context_logic": "This is a concrete point-by-point thematic parallel cited by the lecture to demonstrate that the Mesopotamian pious-sufferer tradition and Job share genre-level motifs, not just a general theme.",
+      "source": "Job 30; Ludlul bēl nēmeqi",
+      "source_snippet": "I am a byword to them; they abhor me, they keep aloof from me",
+      "tags": ["Verse-Text Relation", "Unit_10", "Job_30", "Ludlul_bel_nemeqi", "social_reversal"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the sufferer in Ludlul bēl nēmeqi defend his righteousness before describing his affliction?",
+      "back": "He lists the commandments he carefully observed and the social/cultic practices in which he excelled: praying properly, offering sacrifices, celebrating festivals, and honoring the king and the temple.",
+      "context_logic": "This self-declaration of piety mirrors Job's insistence on his own blamelessness, setting up the same theological puzzle: why does a devout, observant person suffer?",
+      "source": "Ludlul bēl nēmeqi",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "Ludlul_bel_nemeqi", "self_righteousness", "cultic_observance"]
+    },
+    {
+      "type": "Argument",
+      "front": "What extreme theological possibility does the sufferer in Ludlul bēl nēmeqi briefly raise about his own piety?",
+      "back": "He fears he may lack proper knowledge to please god, and that things which seem desirable and righteous to humans may actually be abominations in god's eyes — raised only in passing, not as the composition's main message, but showing how hard it is to construct a convincing theodicy.",
+      "context_logic": "This is the text's most radical theological move — suggesting human moral certainty may be entirely disconnected from divine judgment — illustrating the genre's shared struggle to rationalize unjust suffering.",
+      "source": "Ludlul bēl nēmeqi",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_10", "Ludlul_bel_nemeqi", "theodicy", "divine_inscrutability"]
+    },
+    {
+      "type": "Concept",
+      "front": "How is the sufferer in Ludlul bēl nēmeqi ultimately saved, and how does the composition end?",
+      "back": "After many afflictions bring him nearly to death, he is informed of his salvation through a series of dreams; the god saves him from all afflictions, and he goes up to the temple to bless and praise Marduk before all the people of Babylon.",
+      "context_logic": "The dream-revelation mechanism of salvation, followed by public temple thanksgiving, parallels the redemption-and-praise structure found in 'Man and His God' and the biblical complaint psalms.",
+      "source": "Ludlul bēl nēmeqi",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "Ludlul_bel_nemeqi", "salvation", "dreams", "Marduk"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Why does the lecture doubt that the protagonist of 'Man and His God' can truly be called a 'righteous' sufferer, unlike Job?",
+      "back": "In his own reflections, the protagonist concludes he probably sinned unintentionally and recalls various cultic sins — meaning the text ultimately grants that he deserves at least some of his suffering, unlike Job, who is depicted as fully innocent throughout.",
+      "context_logic": "This is the key theological distinction the lecture draws: shared plot (suffering then redemption) does not mean shared theology — Job's radical innocence is not fully matched by 'Man and His God.'",
+      "source": "Man and His God; Job",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_10", "Man_and_His_God", "Job", "innocence"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What do 'Man and His God' and Job share in structure, despite their theological difference?",
+      "back": "In both, god imposes suffering and then redeems the sufferer, and both protagonists wonder about the source of their suffering — a shared narrative arc even though the two works do not share the same difficult theological conflict.",
+      "context_logic": "Establishes the shared plot skeleton of the righteous-sufferer genre (affliction → questioning → redemption) that underlies even texts with different theological stances.",
+      "source": "Man and His God; Job",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_10", "Man_and_His_God", "Job", "shared_structure"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Which of the two Mesopotamian texts — 'Man and His God' or Ludlul bēl nēmeqi — is theologically closer to Job, and why?",
+      "back": "Ludlul bēl nēmeqi is closer to Job: it features a righteous sufferer who wonders about the reason for his suffering and is ultimately redeemed, without the same admission of probable guilt found in 'Man and His God.'",
+      "context_logic": "This ranks the two Mesopotamian parallels by theological proximity to Job, guiding which text is the stronger comparative anchor for the innocence-and-suffering problem.",
+      "source": "Ludlul bēl nēmeqi; Job",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_10", "Ludlul_bel_nemeqi", "Job", "theological_proximity"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to the lecture, what may be the closest biblical parallel to 'Man and His God' and Ludlul bēl nēmeqi — closer even than Job?",
+      "back": "The biblical complaint psalms — sufferer's laments found mainly in Psalms but also elsewhere in the Bible — are arguably closer parallels than the book of Job itself.",
+      "context_logic": "This reframes the comparative landscape: Job is not the only, or even the closest, biblical analog to the Mesopotamian pious-sufferer pattern; the psalms of individual lament may match it more precisely.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "complaint_psalms", "biblical_parallel"]
+    },
+    {
+      "type": "Verse",
+      "front": "What motifs does Psalm 22 share with the Mesopotamian pious-sufferer pattern?",
+      "back": "Psalm 22 includes the same structuring motifs: social suffering, physical suffering, deliverance, and finally pilgrimage to the temple with a thanksgiving feast — matching the arc seen in 'Man and His God' and Ludlul bēl nēmeqi.",
+      "context_logic": "Psalm 22 is presented as the clearest biblical case matching the full four-part structure of the Mesopotamian genre, making it a stronger structural parallel than Job.",
+      "source": "Psalm 22",
+      "source_snippet": "",
+      "tags": ["Verse", "Unit_10", "Psalm_22", "pious_sufferer_pattern"]
+    },
+    {
+      "type": "Context",
+      "front": "Besides Psalm 22, what other biblical passages show a similarly structured song matching the pious-sufferer pattern?",
+      "back": "Isaiah 38 and Job 33 contain similarly structured songs following the same motif pattern (suffering, deliverance, thanksgiving).",
+      "context_logic": "Shows the pattern is not confined to Psalms alone but recurs elsewhere in the Bible, reinforcing that it is a genre convention rather than a coincidence in one text.",
+      "source": "Isaiah 38; Job 33",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_10", "Isaiah_38", "Job_33", "pious_sufferer_pattern"]
+    },
+    {
+      "type": "Context",
+      "front": "Who identified the parallels between the Mesopotamian pious-sufferer pattern and biblical complaint psalms, and what did this scholar conclude?",
+      "back": "Moshe Weinfeld identified these parallels in an influential paper, showing that these psalm-type songs display stronger similarities to the Mesopotamian pious-sufferer literature than the book of Job itself does.",
+      "context_logic": "Attributes the key comparative claim to a named scholar, and crystallizes the lecture's broader point: Job's parallel to Mesopotamian sufferer literature is real but not the tightest biblical match.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_10", "Moshe_Weinfeld", "scholarship"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the Babylonian Theodicy, and how is it structured as a text?",
+      "back": "A modern scholarly title (like 'Job' itself) for a dialogue between a righteous sufferer, who blames the gods for his bad fate, and his friend, who tries to defend the gods and explain the suffering by other means.",
+      "context_logic": "Introduces the text the lecture calls the closest Mesopotamian parallel to Job, defined by its two-party dialogue structure around the problem of divine justice.",
+      "source": "Babylonian Theodicy",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "Babylonian_Theodicy", "dialogue"]
+    },
+    {
+      "type": "Concept",
+      "front": "How do the surviving tablets of the Babylonian Theodicy visually mark the alternation between speakers?",
+      "back": "The composition is divided into sections by ruled lines on the tablets, each section representing a different speaker (the sufferer or the friend), so the dialogue proceeds in clear alternation.",
+      "context_logic": "This physical/scribal feature demonstrates that alternating dialogue was a deliberate compositional structure, not just a modern editorial inference — directly comparable to Job's structured back-and-forth.",
+      "source": "Babylonian Theodicy",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "Babylonian_Theodicy", "tablet_structure"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the alternating-dialogue structure of the Babylonian Theodicy recall the book of Job?",
+      "back": "It strongly recalls Job's structure of Job and his three friends arguing the same topic in a similar alternating pattern, with the entire book organized as a series of dialogues.",
+      "context_logic": "This structural parallel — not just thematic but formal (alternating speeches on divine justice) — is why the lecture treats the Babylonian Theodicy as the closest Mesopotamian analog to Job.",
+      "source": "Babylonian Theodicy; Job",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_10", "Babylonian_Theodicy", "Job", "dialogue_structure"]
+    },
+    {
+      "type": "Concept",
+      "front": "What complaints does the sufferer raise in the Babylonian Theodicy, beyond his own personal fate?",
+      "back": "He complains of being a lonely orphan, is troubled by the suffering of others afflicted by social injustice and poverty (broadening the case beyond himself), accuses his friend of lacking empathy, and threatens to leave society and become a wandering fugitive.",
+      "context_logic": "The sufferer's complaint extends from personal grievance to a general critique of social injustice, widening the theodicy question beyond one man's case — a scope broader than most of Job's individual complaints.",
+      "source": "Babylonian Theodicy",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "Babylonian_Theodicy", "social_injustice"]
+    },
+    {
+      "type": "Argument",
+      "front": "What arguments does the friend make in response to the sufferer in the Babylonian Theodicy?",
+      "back": "The friend hints the sufferer is punished because he did not pray and offer sacrifices properly; claims the sufferer will ultimately be redeemed while the wicked are punished; and encourages continued service to the gods even without understanding their ways, citing his own devotion as a model.",
+      "context_logic": "These are essentially the same rhetorical moves used by Job's friends — accusing hidden fault, promising eventual justice, and urging pious submission — which is why the lecture calls this parallel 'striking and significant.'",
+      "source": "Babylonian Theodicy",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_10", "Babylonian_Theodicy", "friend_argument"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Why does the lecture call the friend's arguments in the Babylonian Theodicy 'a striking and significant parallel' to Job?",
+      "back": "Nearly every one of the friend's arguments and rhetorical moves (hidden guilt, eventual justice, pious submission despite non-understanding, boasting of his own devotion) is also known from the speeches of Job's friends.",
+      "context_logic": "This cumulative rhetorical overlap is the strongest evidence the lecture offers that Job and the Babylonian Theodicy share not just a theme but a genre-specific set of argumentative conventions.",
+      "source": "Babylonian Theodicy; Job",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_10", "Babylonian_Theodicy", "Job", "rhetorical_parallel"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the Babylonian Theodicy resolve the debate between the sufferer and his friend at its end?",
+      "back": "The friend agrees there is some injustice in the world created by the gods, but argues this injustice is carried out by humans — which absolves the gods of direct responsibility for human suffering.",
+      "context_logic": "This partial-agreement ending is a distinctive theodicy move: injustice is real, but responsibility is shifted from gods to human agents, differing from Job's resolution via direct divine speech rather than negotiated compromise.",
+      "source": "Babylonian Theodicy",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "Babylonian_Theodicy", "resolution", "theodicy"]
+    },
+    {
+      "type": "Concept",
+      "front": "What shared ancient Near Eastern genre do Job and the Babylonian Theodicy belong to, according to the lecture?",
+      "back": "A genre of debate about the righteous sufferer, addressing the question of divine justice specifically through the literary form of dialogue; other examples of this genre likely existed in the ANE but have not yet been found.",
+      "context_logic": "This is the lecture's culminating classification: Job and the Theodicy are not just thematically similar but belong to the same formal literary genre — dialogic theodicy — which may have been more widespread than surviving evidence shows.",
+      "source": "Babylonian Theodicy; Job",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_10", "Babylonian_Theodicy", "Job", "genre_classification"]
+    },
+    {
+      "type": "Context",
+      "front": "What open question about the Babylonian Theodicy and Job does the lecture flag but not address in detail?",
+      "back": "Despite the strong formal and argumentative similarities, there are significant dissimilarities between the Babylonian Theodicy and Job in how each approaches the problem of suffering — a question left open for further study.",
+      "context_logic": "This closing caveat prevents overstating the parallel: the lecture explicitly signals that similarity in form/argument does not mean the two works are theologically identical.",
+      "source": "Babylonian Theodicy; Job",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_10", "Babylonian_Theodicy", "Job", "open_question"]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "book": "Ancient Near East (Mesopotamian history)",
+    "work": "Unit 01 — Historical & Cultural Introduction",
+    "chapter": "1.8 The Assyrian Empire",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "01 Historical & Cultural Introduction",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What process led from the small kingdom of Assur to the formation of the Neo-Assyrian Empire?",
+      "back": "Starting at the end of the 10th century BCE, the kings of Assur progressively conquered more territory in northern Mesopotamia, first building a strong local kingdom; over roughly the next 200 years this kingdom transformed into a vast empire, the largest and strongest ever seen in the region.",
+      "context_logic": "Establishes the chronological frame for all the individual Assyrian kings discussed later in the unit, and shows the empire grew gradually from a local base rather than appearing suddenly.",
+      "source": "",
+      "source_snippet": "kings of Assur began conquering... until they built a strong local kingdom",
+      "tags": ["Concept", "Unit_01", "Neo-Assyrian_Empire", "Mesopotamian_history", "chronology"]
+    },
+    {
+      "type": "Concept",
+      "front": "How extensive was the Neo-Assyrian Empire at its height, and how do historians reconstruct its political history in such detail?",
+      "back": "It ruled the entire Fertile Crescent and, for a limited period, parts of Egypt — the largest and strongest empire the region had yet seen. Historians can reconstruct a detailed political history because of the genre of Assyrian royal annals, which record each king's endeavors year by year during his reign.",
+      "context_logic": "Highlights why Assyria is uniquely well-documented compared to earlier ANE empires, which matters for how confidently scholars can correlate Assyrian records with biblical events.",
+      "source": "",
+      "source_snippet": "It ruled over the entire Fertile Crescent, including... parts of Egypt",
+      "tags": ["Concept", "Unit_01", "Neo-Assyrian_Empire", "Assyrian_annals", "historiography"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does this period mark a turning point in the relationship between Mesopotamian history and biblical/Israelite history?",
+      "back": "This is the first period in which we find a direct historical link between Mesopotamia and Israel recorded in contemporary historical (non-biblical) texts, since the westward-expanding Assyrian empire conquered Israel among the many nations it occupied.",
+      "context_logic": "This is the methodological pivot point of the unit: from here on, biblical claims about kings and events can be cross-checked against independent Mesopotamian sources.",
+      "source": "",
+      "source_snippet": "we find, for the first time, a direct historical link between Mesopotamia and Israel",
+      "tags": ["Concept", "Unit_01", "Assyria_and_Israel", "extrabiblical_sources", "comparative_method"]
+    },
+    {
+      "type": "Concept",
+      "front": "Who was Shalmaneser III and why is his reign significant for biblical history specifically?",
+      "back": "Shalmaneser III (859–824 BCE) was an aggressive conqueror who greatly expanded imperial boundaries. His inscriptions explicitly name two Israelite kings, Ahab and Jehu, against both of whom he campaigned — making him one of the earliest Assyrian kings with a direct, named link to the biblical narrative.",
+      "context_logic": "Provides the first concrete example of an Assyrian king whose inscriptions independently corroborate the existence of specific Israelite/biblical kings.",
+      "source": "",
+      "source_snippet": "His inscriptions explicitly mention two Israelite kings: King Ahab and King Jehu",
+      "tags": ["Concept", "Unit_01", "Shalmaneser_III", "Ahab", "Jehu"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the Black Obelisk, and what does it commemorate?",
+      "back": "It is a stone monument excavated by Layard at Nimrud in 1846, now known as the Black Obelisk. Its inscription and five wraparound relief scenes record the long, successful military career of Shalmaneser III, with each scene drawn from a different region he campaigned in, emphasizing the geographic reach of his conquests.",
+      "context_logic": "Shows how Assyrian royal monuments functioned as propaganda documenting imperial reach — the same monument that happens to preserve the earliest depiction of an Israelite king.",
+      "source": "Black Obelisk",
+      "source_snippet": "this imposing black obelisk... a record of the long and successful military career",
+      "tags": ["Context", "Unit_01", "Black_Obelisk", "Shalmaneser_III", "archaeology"]
+    },
+    {
+      "type": "Context",
+      "front": "Why did the Black Obelisk attract particular scholarly attention once its cuneiform was deciphered?",
+      "back": "Scholars worked out that one of its captions named 'Yau, of the house of Omri' and connected this figure to the Israelite king Jehu, giving the monument special importance as a rare Assyrian depiction of a biblical-era Israelite king.",
+      "context_logic": "Illustrates how decipherment of cuneiform directly created a point of contact between Mesopotamian archaeology and biblical history.",
+      "source": "Black Obelisk",
+      "source_snippet": "they related it to Jehu, and this must be the house of Omri",
+      "tags": ["Context", "Unit_01", "Black_Obelisk", "Jehu", "decipherment"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the second scene of the Black Obelisk depict, and who protects the Assyrian king in the image?",
+      "back": "It shows Shalmaneser III with the winged disk of the god Assur above him as protector, while a groveling king figure — captioned as 'Yau from the house of Omri' — submits before him on the ground.",
+      "context_logic": "Concrete visual/iconographic detail that grounds the abstract claim of an Israelite king appearing on an Assyrian monument.",
+      "source": "Black Obelisk",
+      "source_snippet": "the winged disk... this is God Assur, who protects him",
+      "tags": ["Concept", "Unit_01", "Black_Obelisk", "Assyrian_iconography", "Jehu"]
+    },
+    {
+      "type": "Concept",
+      "front": "What historical inaccuracy is embedded in the Black Obelisk's identification of Jehu as being 'from the house of Omri'?",
+      "back": "Jehu was not actually a descendant of the Omride dynasty — he seized the throne by overthrowing it. The Assyrians nonetheless labeled him this way, likely because 'house of Omri' had become their standing designation for the kingdom of Israel, a detail of internal Israelite politics they were not particularly concerned with getting right.",
+      "context_logic": "A key point of scholarly nuance: an ANE source can independently confirm a biblical figure's existence while still containing an error, showing why such sources must be used critically rather than taken as simply accurate.",
+      "source": "Black Obelisk",
+      "source_snippet": "he seems not to be from the house of Omri... this is a detail they weren't too bothered about",
+      "tags": ["Concept", "Unit_01", "Black_Obelisk", "Jehu", "source_criticism"]
+    },
+    {
+      "type": "Concept",
+      "front": "What did Tiglath-Pileser III (744–727 BCE) do to the Kingdom of Israel, and how did this affect its power?",
+      "back": "He conquered extensive areas of the Kingdom of Israel and exiled many of its inhabitants, significantly weakening the kingdom in the process.",
+      "context_logic": "Marks the beginning of the terminal decline of the northern kingdom, setting up the sequence completed by Shalmaneser V and Sargon II.",
+      "source": "",
+      "source_snippet": "He conquered extensive areas of the kingdom of Israel, exiling many of its inhabitants",
+      "tags": ["Concept", "Unit_01", "Tiglath-Pileser_III", "Kingdom_of_Israel", "exile"]
+    },
+    {
+      "type": "Verse",
+      "front": "What do 2 Kings 16, 2 Chronicles 28, and Isaiah 7–9 report about Tiglath-Pileser III?",
+      "back": "They record that Ahaz, King of Judah, submitted to and accepted the authority of Tiglath-Pileser III (i.e., Ahaz's surrender/appeal to the Assyrian king).",
+      "context_logic": "Ties a named Assyrian king directly to a specific biblical episode involving a Judahite king, illustrating how biblical narrative and Assyrian imperial expansion intersect at named points.",
+      "source": "2 Kings 16; 2 Chronicles 28; Isaiah 7-9",
+      "source_snippet": "he accepted the surrender of Ahaz, King of Judea",
+      "tags": ["Verse", "Unit_01", "Tiglath-Pileser_III", "Ahaz", "Kingdom_of_Judah"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the multi-book biblical witness (2 Kings 16, 2 Chronicles 28, Isaiah 7–9) to Ahaz's dealings with Tiglath-Pileser III function as historical evidence?",
+      "back": "The same episode — Ahaz's submission to Tiglath-Pileser III — is attested across three different biblical books/genres (royal narrative, chronicle, and prophecy), which converges with the independently known historical activity of Tiglath-Pileser III as a powerful conqueror of the region, strengthening confidence that a real historical event underlies the biblical accounts.",
+      "context_logic": "Demonstrates the comparative method: multiple biblical witnesses plus external Assyrian context corroborate a single historical event, a key argumentative pattern in this course.",
+      "source": "2 Kings 16; 2 Chronicles 28; Isaiah 7-9",
+      "source_snippet": "The Bible also tells us that he accepted the surrender of Ahaz",
+      "tags": ["Verse-Text_Relation", "Unit_01", "Tiglath-Pileser_III", "Ahaz", "comparative_method"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does 2 Kings 18:9 report about Shalmaneser V?",
+      "back": "It records that Shalmaneser V (727–722 BCE) imposed the final siege on the Kingdom of Israel.",
+      "context_logic": "Marks the penultimate stage of the northern kingdom's fall, immediately before its destruction is completed under Sargon II.",
+      "source": "2 Kings 18:9",
+      "source_snippet": "Shalmaneser V (727–722 BCE) imposed the final siege on the kingdom of Israel",
+      "tags": ["Verse", "Unit_01", "Shalmaneser_V", "Kingdom_of_Israel", "fall_of_Samaria"]
+    },
+    {
+      "type": "Concept",
+      "front": "Which Assyrian king completed the destruction and exile of the Kingdom of Israel after Shalmaneser V's siege, and when?",
+      "back": "Sargon II (722–705 BCE) completed the process begun by Shalmaneser V, destroying the kingdom of Israel and exiling its inhabitants.",
+      "context_logic": "Completes the sequence of kings responsible for the end of the northern kingdom, a core datum for dating the fall of Samaria.",
+      "source": "",
+      "source_snippet": "The subsequent king, Sargon II... completed the process by destroying the kingdom and exiling its inhabitants",
+      "tags": ["Concept", "Unit_01", "Sargon_II", "Kingdom_of_Israel", "fall_of_Samaria"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does 2 Kings 19 record about Sennacherib's campaign against Judah?",
+      "back": "It records Sennacherib's (705–681 BCE) famous campaign against Judah, during which Jerusalem was saved at the last minute — though Lachish, another major Judahite city, was destroyed.",
+      "context_logic": "Sets up the contrast between Jerusalem's survival (emphasized biblically) and Lachish's documented destruction (emphasized in the Assyrian relief), a key point of comparative analysis.",
+      "source": "2 Kings 19",
+      "source_snippet": "Jerusalem was saved at the last minute... but Lachish was destroyed",
+      "tags": ["Verse", "Unit_01", "Sennacherib", "Jerusalem", "Lachish"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How do the biblical account (2 Kings 19) and the Assyrian Lachish reliefs together characterize Sennacherib's 701 BCE campaign against Judah?",
+      "back": "The Bible emphasizes that Jerusalem was miraculously saved from Sennacherib, while the Assyrian palace reliefs from Sennacherib's palace at Nineveh document in detail the actual destruction of Lachish and the exile of its inhabitants — the two sources together depict a single campaign that devastated Judah's second city while sparing its capital.",
+      "context_logic": "A central comparative case in the unit: two independent sources (Israelite religious narrative and Assyrian imperial art) describe the same military campaign with different emphases, each filling gaps the other leaves.",
+      "source": "2 Kings 19; Lachish reliefs",
+      "source_snippet": "The destruction of Lachish... described in detail in a large relief from Sennacherib's palace",
+      "tags": ["Verse-Text_Relation", "Unit_01", "Sennacherib", "Lachish_reliefs", "comparative_method"]
+    },
+    {
+      "type": "Context",
+      "front": "Where were the famous narrative relief carvings of the Assyrian kings found, and in what condition do they survive today?",
+      "back": "They decorated the Assyrian royal palaces, notably the Southwest Palace at Nineveh (the 'palace without a rival'). Originally brightly colored, they survive today only as carved stone, the paint having been lost.",
+      "context_logic": "Establishes the physical/archaeological source of the Lachish reliefs discussed in the following paragraph, and reminds students that ancient Mesopotamian art was originally polychrome.",
+      "source": "",
+      "source_snippet": "Originally brightly colored, now the paint is gone",
+      "tags": ["Context", "Unit_01", "Assyrian_palace_reliefs", "Nineveh", "archaeology"]
+    },
+    {
+      "type": "Context",
+      "front": "What do the Assyrian palace reliefs preserve as historical evidence, despite the loss of their original coloring?",
+      "back": "Even without their original paint, the carved stone reliefs preserve an incredible visual record of the military deeds of the Assyrian kings, such as scenes of the army attacking and defeating enemies.",
+      "context_logic": "Frames why these reliefs (including the Lachish relief discussed next) are treated as primary historical sources alongside written annals.",
+      "source": "",
+      "source_snippet": "they preserve an incredible record of the deeds of the Assyrian kings",
+      "tags": ["Context", "Unit_01", "Assyrian_palace_reliefs", "primary_sources", "Nineveh"]
+    },
+    {
+      "type": "Context",
+      "front": "How is the city depicted in the famous Lachish relief identified, and what is the scene showing?",
+      "back": "A caption on the relief names the city 'Lakisu' — Lachish. The scene shows the defeated population groveling before Assyrian soldiers and officials, who approach King Sennacherib enthroned with servants fanning away flies.",
+      "context_logic": "Grounds the identification of the Lachish relief in the actual cuneiform caption rather than assumption, modeling how archaeologists confirm a site's identity from inscriptional evidence.",
+      "source": "Lachish reliefs",
+      "source_snippet": "the caption tells us... for them it's Lakisu, or as we know it, Lachish",
+      "tags": ["Context", "Unit_01", "Lachish_reliefs", "Sennacherib", "epigraphy"]
+    },
+    {
+      "type": "Concept",
+      "front": "When did Sennacherib campaign at Lachish, and what strategic role did the city play in his invasion?",
+      "back": "Sennacherib campaigned at Lachish in 701 BCE and made it his headquarters for the invasion of that part of the world (Judah).",
+      "context_logic": "Anchors the Lachish relief to a specific, well-attested date, allowing correlation with the biblical account of the same campaign.",
+      "source": "Lachish reliefs",
+      "source_snippet": "Sennacherib campaigned in 701 BCE at the city of Lachish, he made it his headquarters",
+      "tags": ["Concept", "Unit_01", "Sennacherib", "Lachish", "701_BCE_campaign"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "In what sense does the Lachish relief function as a 'parallel account' to the biblical narrative of Sennacherib's campaign?",
+      "back": "The relief depicts, from the Assyrian imperial perspective, the very episode of Sennacherib's Judahite campaign that the biblical text in 2 Kings 19 narrates from the Judahite/religious perspective — giving two independent, contemporaneous accounts of the same historical event.",
+      "context_logic": "A capstone comparative point: the same historical episode is attested in two independent media (Assyrian visual/monumental art and Hebrew narrative), a paradigm case for the course's method.",
+      "source": "2 Kings 19; Lachish reliefs",
+      "source_snippet": "We have, of course, a parallel account from the Bible, exactly this episode",
+      "tags": ["Verse-Text_Relation", "Unit_01", "Lachish_reliefs", "Sennacherib", "comparative_method"]
+    },
+    {
+      "type": "Concept",
+      "front": "What was Ashurbanipal's library at Nineveh, and why is it described as marking a cultural 'Golden Age'?",
+      "back": "It was an enormous library housing more than 30,000 clay tablets covering a wide range of text types and periods, systematically organized by shape and content — an unprecedented concentration of textual culture that marks the era as a Mesopotamian cultural high point.",
+      "context_logic": "Introduces the single most important source base for reconstructing Mesopotamian literature and religion, relevant to virtually every other unit in the course that draws on cuneiform texts.",
+      "source": "",
+      "source_snippet": "Ashurbanipal's library included more than 30,000 clay tablets... organized by shape and content",
+      "tags": ["Concept", "Unit_01", "Ashurbanipal", "Library_of_Nineveh", "cuneiform_archives"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does Ashurbanipal's library still matter for scholars of Mesopotamian culture today?",
+      "back": "The texts recovered from this library remain, to this day, a primary source of information on Mesopotamian culture, literature, and religion.",
+      "context_logic": "Explains why so much of the material studied elsewhere in this course (myths, laws, rituals) ultimately derives from this single archive.",
+      "source": "",
+      "source_snippet": "serve as a primary source of information on Mesopotamian culture, literature and religion until today",
+      "tags": ["Context", "Unit_01", "Ashurbanipal", "Library_of_Nineveh", "cuneiform_archives"]
+    },
+    {
+      "type": "Concept",
+      "front": "What happened to the Assyrian Empire in the decades following Ashurbanipal's death?",
+      "back": "Following Ashurbanipal's death (somewhere between 639 and 620 BCE), Assyria began a decline whose exact causes are unclear but which proceeded so swiftly that by 605 BCE most of the empire's former territory was ruled by a rival Babylonian dynasty centered in southern Mesopotamia.",
+      "context_logic": "Closes the arc of the unit by showing how quickly the 'largest empire ever seen in the region' collapsed, setting up the transition to Neo-Babylonian history in later units.",
+      "source": "",
+      "source_snippet": "by 605 BCE most of the empire's territory was ruled by a rival Babylonian dynasty",
+      "tags": ["Concept", "Unit_01", "fall_of_Assyria", "Neo-Babylonian_Empire", "Ashurbanipal"]
+    }
+  ]
+}

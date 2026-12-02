@@ -1,0 +1,498 @@
+{
+  "meta": {
+    "book": "Psalms / Mesopotamian prayers",
+    "work": "Unit 16 — The Psalms in their Ancient Near Eastern Context 2: Law and Prayer",
+    "chapter": "16 Psalms 2 — Law and Prayer",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "16 Psalms 2 — Law and Prayer",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "On what basis do modern scholars classify Psalms 42, 43, and 44 as 'laments' or 'complaints'?",
+      "back": "Mainly on content and theme, not fixed language: despite variation in wording, the speakers find themselves in a distressing situation requiring God's help and bring their problems to God asking for assistance.",
+      "context_logic": "Establishes the genre classification the rest of the unit relies on before drawing ANE comparisons.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_16", "lament_genre", "complaint_psalms"]
+    },
+    {
+      "type": "Verse",
+      "front": "Why are Psalms 42 and 43 treated as a single combined psalm in this discussion?",
+      "back": "Because a nearly identical refrain verse ('Why so downcast, my soul? Why disquieted within me? Have hope in God...') recurs at Psalm 42:6, 42:12, and again at the end of Psalm 43.",
+      "context_logic": "The refrain is the textual evidence for treating 42-43 as one composition, which underlies all later structural analysis.",
+      "source": "Psalm 42:6; Psalm 42:12; Psalm 43",
+      "source_snippet": "Why so downcast, my soul? Why disquieted within me?",
+      "tags": ["Verse", "Unit_16", "Psalm_42_43", "refrain"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the refrain function structurally in the combined Psalm 42-43?",
+      "back": "It acts as an internal self-address that divides the poem into three units: intense longing for God's presence, complaint about troubles caused by God's perceived absence, and finally confidence that God will lead the speaker in joy to the temple.",
+      "context_logic": "Frames the psalm's emotional arc, which the lecture later maps onto a legal/petitionary structure.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_16", "Psalm_42_43", "refrain_structure"]
+    },
+    {
+      "type": "Context",
+      "front": "What does Luis Alonso Schökel suggest about how the refrain should be performed across the three units of Psalm 42-43?",
+      "back": "That its tone shifts along with the mood of each unit — as if a stage director instructed an actor to read it differently each time, so the actor's tone underscores that section's mood.",
+      "context_logic": "A performance-oriented reading that reinforces the refrain's role as a structural and emotional marker, not a static repetition.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_16", "Alonso_Schökel", "refrain_structure"]
+    },
+    {
+      "type": "Verse",
+      "front": "What image does Psalm 42:2-3 use to express the speaker's longing for God?",
+      "back": "The hind (deer) crying for water: 'Like a hind crying for water, my soul cries for you, O God. My soul thirsts for God, the living God. Oh, when will I come to appear before God?'",
+      "context_logic": "This simile becomes a key point of comparison with animal imagery in the Akkadian Great Prayer to Ishtar.",
+      "source": "Psalm 42:2-3",
+      "source_snippet": "Like a hind crying for water, my soul cries for you, O God",
+      "tags": ["Verse", "Unit_16", "Psalm_42", "animal_imagery"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "Where does the anonymous taunt 'Where is your God?' introduced in Psalm 42:4 get attributed to a specific source later in the psalm?",
+      "back": "In Psalm 42:10-11, where the speaker explicitly calls them 'my enemy' and 'my foes' and quotes them repeating the identical words from verse 4.",
+      "context_logic": "Shows the psalm's own internal cross-referencing, identifying who is behind the recurring taunt.",
+      "source": "Psalm 42:4; Psalm 42:10-11",
+      "source_snippet": "Where is your God?",
+      "tags": ["Verse-Text_Relation", "Unit_16", "Psalm_42", "enemies"]
+    },
+    {
+      "type": "Verse",
+      "front": "What question does the speaker address to God in Psalm 42:10, and where does it recur verbatim later in the combined psalm?",
+      "back": "'Why have you forgotten me? Why must I walk in gloom, oppressed by my enemy?' — the identical question recurs at Psalm 43:2.",
+      "context_logic": "This repeated 'why' question is later argued to carry legal, accusatory force, comparable to courtroom questioning.",
+      "source": "Psalm 42:10; Psalm 43:2",
+      "source_snippet": "Why must I walk in gloom, oppressed by my enemy?",
+      "tags": ["Verse", "Unit_16", "Psalm_42_43", "why_question"]
+    },
+    {
+      "type": "Verse",
+      "front": "What explicit request follows the repeated complaint in Psalm 43:3?",
+      "back": "'Send forth your light and your truth; they will lead me; they will bring me to your holy mountain, to your dwelling place' — a direct request for divine help.",
+      "context_logic": "Marks the shift from complaint to concrete petition within the combined psalm's progression.",
+      "source": "Psalm 43:3",
+      "source_snippet": "Send forth your light and your truth; they will lead me",
+      "tags": ["Verse", "Unit_16", "Psalm_43", "request"]
+    },
+    {
+      "type": "Verse",
+      "front": "How does the combined Psalm 42-43 conclude, according to Psalm 43:4?",
+      "back": "With the speaker imagining a joyful arrival at God's temple, praising God with a lyre: 'That I might come to the altar of God, my delight, my joy, that I may praise you with a lyre, O God, my God.'",
+      "context_logic": "This closing praise is later compared to the closing praise section of the Great Prayer to Ishtar.",
+      "source": "Psalm 43:4",
+      "source_snippet": "that I may praise you with a lyre, O God, my God",
+      "tags": ["Verse", "Unit_16", "Psalm_43", "praise"]
+    },
+    {
+      "type": "Concept",
+      "front": "What three-part progression structures Psalm 42-43, and why does the lecture highlight it?",
+      "back": "Complaint, then request, then imagined praise. This progression sets up the psalm's larger structural and theological argument, which the lecture develops through comparisons to ancient Near Eastern prayer and legal texts.",
+      "context_logic": "This progression becomes the template the lecture later maps onto both the Great Prayer to Ishtar and the prayer to the gods of the night.",
+      "source": "Psalm 42:10; Psalm 43:2-4",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_16", "Psalm_42_43", "progression"]
+    },
+    {
+      "type": "Context",
+      "front": "What Akkadian composition is introduced as a broad parallel to Psalms 42-43, and via which scholarly source?",
+      "back": "The Great Prayer to Ishtar, using the translation found in Alan Lenzi's anthology 'Reading Akkadian Prayers and Hymns: An Introduction,' which also contains essays comparing it to the Hebrew Bible.",
+      "context_logic": "Identifies the primary ANE comparative text and its scholarly mediation for the rest of the unit.",
+      "source": "The Great Prayer to Ishtar",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_16", "Great_Prayer_to_Ishtar", "Lenzi"]
+    },
+    {
+      "type": "Concept",
+      "front": "What basic situational parallel does the Great Prayer to Ishtar share with Psalm 42-43?",
+      "back": "In both, an individual speaker turns to a deity — Ishtar in the Akkadian prayer, God in the psalm — for help with a personal crisis.",
+      "context_logic": "Establishes the shared genre premise (individual petitionary prayer) before detailed textual comparison.",
+      "source": "The Great Prayer to Ishtar",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_16", "Great_Prayer_to_Ishtar", "individual_lament"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "What animal imagery appears in the Great Prayer to Ishtar, and how does it compare to Psalm 42:2?",
+      "back": "The speaker says 'my heart flies and flutters around like a bird of heaven; I moan like a dove day and night' — paralleling the hind simile in Psalm 42:2, though the specific animals differ (bird/dove vs. hind).",
+      "context_logic": "Shows a shared rhetorical strategy (animal similes for distress) between the two traditions, with difference in the animal chosen.",
+      "source": "The Great Prayer to Ishtar; Psalm 42:2",
+      "source_snippet": "I moan like a dove day and night",
+      "tags": ["Verse-Text_Relation", "Unit_16", "Great_Prayer_to_Ishtar", "animal_imagery"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How do the Great Prayer to Ishtar and Psalm 42-43 each frame their complaints as a rhetorical question to the deity?",
+      "back": "The Akkadian prayer asks 'How long, my lady, will my enemies look malevolently at me?'; the psalm asks 'why have you forgotten me?' — both frame complaint as an accusatory question addressed directly to the deity, though the wording differs.",
+      "context_logic": "Highlights a shared rhetorical form (accusatory question) across traditions, which the lecture later ties to legal 'why' questions.",
+      "source": "The Great Prayer to Ishtar; Psalm 42:10",
+      "source_snippet": "How long, my lady, will my enemies look malevolently at me",
+      "tags": ["Contrast", "Unit_16", "Great_Prayer_to_Ishtar", "why_question"]
+    },
+    {
+      "type": "Concept",
+      "front": "What shared elements of predicament link the speaker of the Great Prayer to Ishtar and the speaker of Psalm 42-43?",
+      "back": "Both speakers mention enemies as part of their problem, both hope for divine help, and both use animal imagery to express their distress.",
+      "context_logic": "Summarizes the overall comparative case for a shared complaint template between the two texts.",
+      "source": "The Great Prayer to Ishtar; Psalm 42:2",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_16", "Great_Prayer_to_Ishtar", "Psalm_42_43"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How explicitly does the Great Prayer to Ishtar ask for help against the speaker's enemies, compared to Psalm 42-43?",
+      "back": "The Ishtar prayer directly requests 'May I tread over those furious with me as over the ground; make submissive those angry with me and make them prostrate under me' — an explicit petition against enemies — whereas the biblical speaker in Psalm 42-43 only hints at this, though the psalm's mention of enemies suggests such help is implicitly part of its purpose too.",
+      "context_logic": "An example of the comparison surfacing a difference in explicitness rather than a straightforward parallel.",
+      "source": "The Great Prayer to Ishtar",
+      "source_snippet": "May I tread over those furious with me as over the ground",
+      "tags": ["Verse-Text_Relation", "Unit_16", "Great_Prayer_to_Ishtar", "enemies"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the ending of the Great Prayer to Ishtar parallel the ending of Psalm 43?",
+      "back": "Both end with the speaker's promise or hope to praise the deity publicly: the Ishtar prayer closes with 'may those who see me in the street magnify your name... Ishtar is exalted, Ishtar is queen,' recalling the psalm's closing image of praising God in song at the temple.",
+      "context_logic": "Completes the parallel narrative arc between the two prayers: crisis, complaint/request, and closing praise.",
+      "source": "The Great Prayer to Ishtar; Psalm 43",
+      "source_snippet": "Ishtar is exalted, Ishtar is queen",
+      "tags": ["Verse-Text_Relation", "Unit_16", "Great_Prayer_to_Ishtar", "praise"]
+    },
+    {
+      "type": "Concept",
+      "front": "What common narrative arc do Psalm 42-43 and the Great Prayer to Ishtar share as representatives of the broader complaint genre?",
+      "back": "Both begin with a crisis (often involving enemies) and move through complaint or prayer to praise of the deity.",
+      "context_logic": "Generalizes the specific comparison into a claim about the complaint genre as a whole across Hebrew and Akkadian literature.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_16", "complaint_genre", "narrative_arc"]
+    },
+    {
+      "type": "Argument",
+      "front": "What conclusion does the lecturer explicitly warn against when comparing Psalm 42-43 to the Great Prayer to Ishtar?",
+      "back": "That the biblical complaint psalm was directly borrowed from Akkadian sources, or that Hebrew authors only developed complaint poetry as a category after encountering it in another language.",
+      "context_logic": "A methodological caution central to comparative ANE study: shared form does not imply direct literary dependence.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_16", "methodology", "against_borrowing"]
+    },
+    {
+      "type": "Argument",
+      "front": "If not direct borrowing, what does the lecture propose explains the shared complaint pattern between Hebrew and Akkadian prayer?",
+      "back": "A common ancient Near Eastern heritage — a shared theology of prayer and a shared way of approaching deities for help — to which both Hebrew and Akkadian literature are equally indebted.",
+      "context_logic": "Positions the comparison as evidence of shared cultural inheritance rather than one-directional influence.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_16", "shared_heritage", "methodology"]
+    },
+    {
+      "type": "Concept",
+      "front": "What new theological connection does the lecture introduce beyond the shared genre of complaint?",
+      "back": "The legal encounter in court: law provides another connection between prayer in the Hebrew Bible and the ancient Near East, examined through the specific structure of Psalm 42-43.",
+      "context_logic": "Marks the pivot from a general genre comparison to a focused structural/legal argument for the rest of the unit.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_16", "prayer_as_trial", "transition"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "What grammatical shift occurs between Psalm 42 and the opening of Psalm 43?",
+      "back": "Throughout Psalm 42 the speaker avoids direct requests, only describing emotions and predicament; at the start of Psalm 43 the speaker for the first time uses imperative verbal forms — direct commands addressed to God.",
+      "context_logic": "This grammatical shift is the textual evidence the lecturer builds on to argue Psalm 43 opens a legal register.",
+      "source": "Psalm 43",
+      "source_snippet": "",
+      "tags": ["Verse-Text_Relation", "Unit_16", "Psalm_43", "imperative"]
+    },
+    {
+      "type": "Verse",
+      "front": "What is the opening Hebrew word of Psalm 43, and how does the JPS translation render it?",
+      "back": "'Shofteni,' which the JPS translation renders 'vindicate me.'",
+      "context_logic": "The precise wording of this opening word is the basis for the lecturer's alternative, legally-charged reading.",
+      "source": "Psalm 43:1",
+      "source_snippet": "shofteni",
+      "tags": ["Verse", "Unit_16", "Psalm_43", "shofteni"]
+    },
+    {
+      "type": "Concept",
+      "front": "What alternative translation does the lecturer prefer for Psalm 43's opening word 'shofteni,' instead of JPS's 'vindicate me'?",
+      "back": "'Judge me' or 'judge my case' — since the underlying Hebrew root also refers to the action of a judge or legal authority deciding a case.",
+      "context_logic": "This retranslation is the pivot that reframes the whole psalm as a legal petition rather than a general plea.",
+      "source": "Psalm 43:1",
+      "source_snippet": "shofteni",
+      "tags": ["Concept", "Unit_16", "Psalm_43", "shofteni"]
+    },
+    {
+      "type": "Argument",
+      "front": "What follows theologically once 'shofteni' in Psalm 43:1 is read as 'judge me' rather than 'vindicate me'?",
+      "back": "The opening word becomes a demand for judgment — a call for God to act as judge in the speaker's case — so the entire prayer can be understood as a petition before a judge, with the speaker cast as a plaintiff or appellant.",
+      "context_logic": "This is the interpretive move that licenses reading the rest of Psalm 43, and its ANE parallels, through a courtroom lens.",
+      "source": "Psalm 43:1",
+      "source_snippet": "shofteni",
+      "tags": ["Argument", "Unit_16", "prayer_as_trial", "Psalm_43"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the ritual context of the Akkadian 'prayer to the gods of the night,' the first comparison for the 'demand for judgment'?",
+      "back": "It is the opening incantation of a long ritual performed for people who believed themselves victims of witchcraft, aimed at dispelling the witchcraft and banishing the witch.",
+      "context_logic": "Establishes the setting of this text before its structure is compared to Psalm 43's legal petition.",
+      "source": "Prayer to the gods of the night",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_16", "prayer_to_gods_of_night", "witchcraft"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the speaker in the prayer to the gods of the night claim the witch has caused?",
+      "back": "That a witch, a 'deceitful woman,' has bewitched and falsely accused him, causing his god and goddess to become estranged from him, making him repulsive to others, unable to rest, and turning his song of joy into weeping.",
+      "context_logic": "Details the complaint section of the prayer, which precedes its climactic demand for judgment.",
+      "source": "Prayer to the gods of the night",
+      "source_snippet": "My song of joy has become weeping, and my rejoicing, mourning",
+      "tags": ["Concept", "Unit_16", "prayer_to_gods_of_night", "complaint"]
+    },
+    {
+      "type": "Context",
+      "front": "Whom does the speaker call upon in the opening lines of the prayer to the gods of the night?",
+      "back": "Night ('the veiled bride'), twilight, midnight, and dawn — personified as gods of the night invoked to hear the speaker's case.",
+      "context_logic": "Identifies the invocation section that opens the prayer's three-part structure (invocation, complaint, demand for judgment).",
+      "source": "Prayer to the gods of the night",
+      "source_snippet": "I call upon night, the veiled bride",
+      "tags": ["Context", "Unit_16", "prayer_to_gods_of_night", "invocation"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "What is the explicit demand for judgment in the Akkadian prayer to the gods of the night?",
+      "back": "'Stand by me, O great gods, and give heed to my suit. Judge my case, and grant me an oracular decision' — directly asking the gods to adjudicate.",
+      "context_logic": "This is the direct ANE parallel to the reinterpreted 'shofteni' ('judge me') opening Psalm 43.",
+      "source": "Prayer to the gods of the night",
+      "source_snippet": "Judge my case, and grant me an oracular decision",
+      "tags": ["Verse-Text_Relation", "Unit_16", "prayer_to_gods_of_night", "demand_for_judgment"]
+    },
+    {
+      "type": "Concept",
+      "front": "What ritual action accompanies the demand for judgment in the prayer to the gods of the night?",
+      "back": "The speaker makes a figurine representing the warlock, witch, sorcerer, and instigator of sorcery, sets it before the gods, and pleads the case against it, asking that the witchcraft be released back onto the witch while he lives.",
+      "context_logic": "Shows how the demand for judgment is paired with concrete legal-ritual evidence (the figurine as 'exhibit') before the gods.",
+      "source": "Prayer to the gods of the night",
+      "source_snippet": "I have made a figurine of my warlock and witch",
+      "tags": ["Concept", "Unit_16", "prayer_to_gods_of_night", "ritual_evidence"]
+    },
+    {
+      "type": "Concept",
+      "front": "What role do plants — tamarisk, date palm, soapwort, and cone — play near the end of the prayer to the gods of the night?",
+      "back": "They are invoked to clear, release, and cleanse the speaker, symbolically purifying him ('pure like grass, clean and innocent like nard') as the prayer moves toward its closing curse against the witch.",
+      "context_logic": "Illustrates the purification component that follows the demand for judgment, before the witchcraft is turned back onto the witch.",
+      "source": "Prayer to the gods of the night",
+      "source_snippet": "pure like grass, clean and innocent like nard",
+      "tags": ["Concept", "Unit_16", "prayer_to_gods_of_night", "purification"]
+    },
+    {
+      "type": "Concept",
+      "front": "What three-part structure does the prayer to the gods of the night follow?",
+      "back": "Invocation of the gods, then the complaint (estrangement from people, sickness caused by the witch), and at the climax, the demand for judgment — the pivot from stating the problem to telling the gods what action to take.",
+      "context_logic": "This structural template (invocation-complaint-demand for judgment) is what the lecturer maps onto Psalm 42-43.",
+      "source": "Prayer to the gods of the night",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_16", "prayer_to_gods_of_night", "structure"]
+    },
+    {
+      "type": "Context",
+      "front": "According to Assyriologist Tzvi Abusch, what is the purpose of the demand for judgment in the prayer to the gods of the night?",
+      "back": "To explain and justify the plaintiff's request that the divine court convene and hear the case.",
+      "context_logic": "Abusch's expert reading grounds the 'divine court' framework the lecturer applies to the biblical psalms.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_16", "Abusch", "divine_court"]
+    },
+    {
+      "type": "Context",
+      "front": "What term does ancient Near Eastern law scholar Raymond Westbrook use for the ending of the prayer to the gods of the night?",
+      "back": "A 'statement of remedy sought.'",
+      "context_logic": "Westbrook's legal-technical term is later applied by the lecturer to the endings of Psalm 42-43 and Psalm 44.",
+      "source": "",
+      "source_snippet": "statement of remedy sought",
+      "tags": ["Context", "Unit_16", "Westbrook", "remedy_sought"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the structural position of the 'demand for judgment' in Psalm 42-43 compare to its position in the prayer to the gods of the night?",
+      "back": "In both texts, the demand for judgment stands exactly at the transition point where the prayer moves from plea or complaint to a demand for action.",
+      "context_logic": "The core structural parallel the lecture draws between the biblical psalm and the Akkadian ritual prayer.",
+      "source": "Psalm 43; Prayer to the gods of the night",
+      "source_snippet": "",
+      "tags": ["Verse-Text_Relation", "Unit_16", "prayer_as_trial", "demand_for_judgment"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the second body of comparative material the lecture introduces after the prayer to the gods of the night?",
+      "back": "Actual legal texts — specifically how plaintiffs state their cases in trial records from the Neo-Babylonian period (6th-5th century BCE), illustrated by a land dispute between a family and a Babylonian temple.",
+      "context_logic": "Shifts the comparison from prayer literature to real courtroom documents, strengthening the 'prayer as trial' argument with non-religious legal parallels.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_16", "Neo_Babylonian_trial_records", "transition"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the underlying legal dispute in the cuneiform trial record involving the descendants of Egibi?",
+      "back": "Bel-Iddin, their grandfather, had lent silver and taken a house near the Eanna temple gate as pledge; the Eanna's shatammu officials have kept control of the house and not released it to the family, who now petition the provincial governor Nabu for a ruling.",
+      "context_logic": "Provides the factual background of the trial record before analyzing its rhetorical/legal structure.",
+      "source": "Neo-Babylonian trial record (Egibi family petition to the provincial governor Nabu)",
+      "source_snippet": "he took his house, which is at the great gate of the Eanna temple, as a pledge",
+      "tags": ["Concept", "Unit_16", "Neo_Babylonian_trial_records", "Egibi"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "In the Egibi family land-dispute trial record, what is the one point where the plaintiffs speak directly to the adjudicator?",
+      "back": "The climactic demand for judgment: 'Render our decision against the shatammu officials of the Eanna' — everything before it is background and complaint.",
+      "context_logic": "Directly parallels the structural pivot found in the prayer to the gods of the night and in Psalm 42-43.",
+      "source": "Neo-Babylonian trial record (Egibi family petition to the provincial governor Nabu)",
+      "source_snippet": "Render our decision against the shatammu officials of the Eanna",
+      "tags": ["Verse-Text_Relation", "Unit_16", "Neo_Babylonian_trial_records", "demand_for_judgment"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the demand for judgment mark structurally in the fuller Neo-Babylonian trial record?",
+      "back": "The transition point between the plaintiffs' complaint and the court's subsequent actions — summoning the opposing party, weighing evidence, and issuing a ruling.",
+      "context_logic": "Establishes that this structural pivot is a general feature of ANE legal petitions, not unique to prayer texts.",
+      "source": "Neo-Babylonian trial record (Egibi family petition to the provincial governor Nabu)",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_16", "Neo_Babylonian_trial_records", "demand_for_judgment"]
+    },
+    {
+      "type": "Argument",
+      "front": "What common function does the 'demand for judgment' serve across Neo-Babylonian legal records, the prayer to the gods of the night, and Psalm 42-43?",
+      "back": "In all three, it functions as the pivot that moves the court — whether divine or human — to action; grievances build toward it, and it signals that the judge should now act.",
+      "context_logic": "The synthesis statement that ties the three comparative texts together into one argument about prayer-as-trial.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_16", "prayer_as_trial", "demand_for_judgment"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why is the placement of the 'demand for judgment' theologically significant in these prayers, according to the lecture?",
+      "back": "Because it marks the turning point in the prayer: the anticipation of divine judgment occurs exactly where the speakers begin to see a path forward, having adopted the mindset of petitioners in court pinning their hopes on the adjudicatory process to bring about the remedy sought.",
+      "context_logic": "Draws out the theological upshot of the structural comparison: prayer imagined as courtroom petition.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_16", "prayer_as_trial", "theology"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does Psalm 44 differ from Psalm 42-43 in terms of speaker and genre classification?",
+      "back": "Psalm 44's speakers are a community using first-person plural pronouns ('we,' 'us,' 'our'), placing it in the category of 'communal lament/complaint,' as opposed to the 'individual lament' of Psalms 42-43.",
+      "context_logic": "Introduces the shift from individual to communal complaint that the rest of the unit explores.",
+      "source": "Psalm 44",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_16", "Psalm_44", "communal_lament"]
+    },
+    {
+      "type": "Verse",
+      "front": "What contrast structures the first 17 verses of Psalm 44?",
+      "back": "The nation contrasts God's past kindness toward their ancestors with their present troubles caused by enemies.",
+      "context_logic": "Sets up the innocence claim and accusation against God that follow later in the psalm.",
+      "source": "Psalm 44:1-17",
+      "source_snippet": "",
+      "tags": ["Verse", "Unit_16", "Psalm_44", "past_vs_present"]
+    },
+    {
+      "type": "Verse",
+      "front": "What claim of innocence does the nation make in Psalm 44, despite its suffering?",
+      "back": "'We have not forgotten you, or been false to your covenant. Our hearts have not gone astray, nor have our feet swerved from your path' — asserted even while 'cast crushed... covered with deepest darkness.'",
+      "context_logic": "This protestation of innocence is the textual basis for reading the psalm as containing a legal oath.",
+      "source": "Psalm 44",
+      "source_snippet": "Our hearts have not gone astray, nor have our feet swerved from your path",
+      "tags": ["Verse", "Unit_16", "Psalm_44", "innocence"]
+    },
+    {
+      "type": "Concept",
+      "front": "What legal feature does the lecturer identify beneath the nation's protestations of innocence in Psalm 44?",
+      "back": "An oath of innocence — the nation swears it has not been unfaithful, has not forgotten God's name, and has not prayed to a foreign god — supporting its general assertion that it has not broken the covenant.",
+      "context_logic": "Names the specific legal genre (oath of innocence) that the biblical text is drawing on.",
+      "source": "Psalm 44",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_16", "Psalm_44", "oath_of_innocence"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why does recognizing the 'oath of innocence' in Psalm 44 matter for reading the psalm as a legal text?",
+      "back": "It places the psalm back in a courtroom setting, since swearing an oath of innocence is itself a legal act used to establish one's case before a judge.",
+      "context_logic": "Connects the oath of innocence to the unit's larger prayer-as-trial argument.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_16", "Psalm_44", "prayer_as_trial"]
+    },
+    {
+      "type": "Verse",
+      "front": "How does Psalm 44 close its accusation against God, in verses 24-25?",
+      "back": "'Rouse yourself! Why do you sleep, O Lord? Awaken, do not reject us forever... Arise and help us; redeem us as befits your faithfulness' — an accusatory call for God to act, not a literal question expecting an answer.",
+      "context_logic": "The clearest instance in the unit of a psalm directly blaming God, phrased as a rhetorical 'why' question.",
+      "source": "Psalm 44:24-25",
+      "source_snippet": "Rouse yourself! Why do you sleep, O Lord?",
+      "tags": ["Verse", "Unit_16", "Psalm_44", "accusation"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "What parallel accusatory 'why' question links Psalm 44:24-25 to Psalm 42:10?",
+      "back": "Psalm 44 asks 'why do you sleep, O Lord?' and Psalm 42:10 asks 'why have you forgotten me? Why must I walk in gloom, oppressed by my enemy?' — both use rhetorical 'why' questions that accuse God rather than seek information.",
+      "context_logic": "Links the individual and communal laments through a shared rhetorical device before the courtroom parallel is introduced.",
+      "source": "Psalm 44:24-25; Psalm 42:10",
+      "source_snippet": "why do you sleep, O Lord",
+      "tags": ["Verse-Text_Relation", "Unit_16", "Psalm_44", "why_question"]
+    },
+    {
+      "type": "Context",
+      "front": "What Neo-Babylonian courtroom example does the lecturer cite to confirm that 'why' questions can carry legal, accusatory force?",
+      "back": "Proceedings from the Eanna temple in Uruk, where Iddin-Nabu had accused Anu-ah-ushabshi of embezzlement over ten years; the adjudicator asks Iddin-Nabu, 'Why did you not report this to the head priest or the royal official who was appointed before me? And after I was appointed, why did you not report it?'",
+      "context_logic": "Grounds the interpretation of the psalms' 'why' questions in an actual human courtroom precedent.",
+      "source": "Eanna temple proceedings (Uruk)",
+      "source_snippet": "why did you not report this to the head priest",
+      "tags": ["Context", "Unit_16", "Eanna_temple", "why_question"]
+    },
+    {
+      "type": "Argument",
+      "front": "What effect does the adjudicator's 'why did you not report this' question have on Iddin-Nabu's position in the Eanna temple case?",
+      "back": "It shifts him from accuser to accused — because he had ten years in which he could and should have reported the alleged embezzlement, the accusatory 'why' question casts suspicion back onto him.",
+      "context_logic": "Demonstrates concretely how an accusatory 'why' question functions in an ANE court, which the lecturer then applies to the psalms.",
+      "source": "Eanna temple proceedings (Uruk)",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_16", "Eanna_temple", "why_question"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the Eanna temple 'why' question help confirm the reading of the parallel 'why' questions in Psalms 42 and 44?",
+      "back": "It shows that in an actual ANE court, an accusatory 'why' question functions to shift suspicion onto its addressee — supporting the reading that the psalms' 'why' questions (Psalm 42:10; Psalm 44:24) function similarly as legal accusations, here directed at God.",
+      "context_logic": "The methodological payoff: a real courtroom example is used to validate a literary/legal reading of poetic biblical language.",
+      "source": "Eanna temple proceedings (Uruk); Psalm 42:10; Psalm 44:24",
+      "source_snippet": "",
+      "tags": ["Verse-Text_Relation", "Unit_16", "Eanna_temple", "why_question"]
+    },
+    {
+      "type": "Argument",
+      "front": "On the lecturer's legal reading, what roles do the psalmists and God play once their 'why' questions are read as courtroom language?",
+      "back": "The people or speaker are the petitioners (plaintiffs), and God is, in effect, the one under accusation — the people are 'suing God.'",
+      "context_logic": "The unit's culminating theological claim, synthesizing the individual (Psalm 42) and communal (Psalm 44) cases.",
+      "source": "Psalm 42:10; Psalm 44:24",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_16", "prayer_as_trial", "suing_God"]
+    },
+    {
+      "type": "Context",
+      "front": "What other biblical example does the lecturer mention as sharing this dynamic of humans effectively putting God on trial?",
+      "back": "The book of Job.",
+      "context_logic": "Briefly widens the 'prayer as trial' pattern beyond the Psalms to another biblical genre.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_16", "Job", "prayer_as_trial"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the broader theological point the lecture draws from reading psalms as courtroom petitions?",
+      "back": "In ancient Near Eastern literature, including the Hebrew Bible, humans imagine the courtroom as an arena for interaction with their deities: just as an earthly court ideally guarantees a fair outcome regardless of status or wealth, that same sense of fairness is imagined to transfer to the divine realm, so that through prayer humans get to speak their part to God and have their day in court.",
+      "context_logic": "The unit's closing synthesis, tying together the individual lament, communal lament, and both ANE legal/prayer comparisons.",
+      "source": "",
+      "source_snippet": "have their day in court",
+      "tags": ["Concept", "Unit_16", "prayer_as_trial", "theology"]
+    }
+  ]
+}

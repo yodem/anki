@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "book": "Prophets / Mari & Neo-Assyrian prophecy",
+    "work": "Unit 08 — ANE & Biblical Prophecy",
+    "chapter": "8.9 ANE & Biblical Prophecy: Affinities and Disparities, Part II",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "08 ANE & Biblical Prophecy",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What did scholar Avraham Malamat argue was the key difference between Mari and biblical prophecy?",
+      "back": "Mari prophecies were typically optimistic messages meant to placate the king, tinged with nationalism, in contrast to the Bible's prophecies of doom and admonition against king and people; Malamat likened the optimistic Mari prophets to the Bible's 'false prophets.'",
+      "context_logic": "Introduces the scholarly voice (Malamat) whose thesis structures the rest of this and the next lecture's argument about doom vs. reassurance prophecy.",
+      "source": "",
+      "source_snippet": "the messages at Mari were usually optimistic and sought to placate the king rather than rebuke or alert him",
+      "tags": ["Concept", "Unit_08", "Malamat", "false_prophets"]
+    },
+    {
+      "type": "Context",
+      "front": "Who was Avraham Malamat, and why is his comparative view significant?",
+      "back": "One of the first scholars to study Mari culture in depth; his work established the influential framework of contrasting biblical prophets of doom with Mari's typically placating, optimistic prophecies.",
+      "context_logic": "Grounds the argument in a specific, citable scholarly authority rather than an anonymous claim, which matters for academic precision.",
+      "source": "",
+      "source_snippet": "Avraham Malamat — one of the first students of Mari culture",
+      "tags": ["Context", "Unit_08", "Malamat", "Mari_scholarship"]
+    },
+    {
+      "type": "Concept",
+      "front": "In 1 Kings 22, how does the message of Ahab's 400 court prophets differ from that of Micaiah son of Imlah?",
+      "back": "The 400 court prophets unanimously promise Ahab victory at Ramoth-gilead, while Micaiah — summoned only reluctantly — insists on speaking only what the Lord tells him and predicts disaster, seeing Israel scattered like sheep without a shepherd.",
+      "context_logic": "Provides the classic biblical illustration of court prophets delivering pleasing 'peace' messages versus an independent prophet delivering doom, directly testing Malamat's Mari/Bible contrast within the Bible itself.",
+      "source": "1 Kings 22:5-17",
+      "source_snippet": "I saw all Israel scattered on the mountains, like sheep that have no shepherd",
+      "tags": ["Concept", "Unit_08", "1_Kings_22", "Micaiah"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does 1 Kings 22:5-17 reveal about the social pressure faced by a prophet who broke from consensus optimism?",
+      "back": "The royal messenger urges Micaiah to make his word match the favorable message the other prophets gave 'with one accord,' and King Ahab admits he hates Micaiah because he never prophesies anything favorable about him.",
+      "context_logic": "Shows concretely that predicting royal misfortune carried real social/political risk, which becomes central to the doom-prophets-persecuted theme later in the lecture.",
+      "source": "1 Kings 22:5-17",
+      "source_snippet": "I hate him, for he never prophesies anything favorable about me, but only misfortune",
+      "tags": ["Verse", "Unit_08", "1_Kings_22", "royal_hostility"]
+    },
+    {
+      "type": "Context",
+      "front": "What role does King Jehoshaphat play in 1 Kings 22, and what view of prophecy does he represent?",
+      "back": "Jehoshaphat, Ahab's ally, is suspicious of the court prophets' unanimous optimism and requests an independent prophet of the Lord — representing the view that genuine prophecy requires freedom from royal pressure to speak the truth even when unwelcome.",
+      "context_logic": "Identifies the counter-voice within the same narrative that resists the 'prophet must please the king' norm, sharpening the contrast the chapter dramatizes.",
+      "source": "1 Kings 22:5-17",
+      "source_snippet": "Is there no other prophet of the Lord here through whom we may inquire?",
+      "tags": ["Context", "Unit_08", "Jehoshaphat", "independent_prophecy"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What two models of the king-prophet relationship do Ahab and Jehoshaphat represent in 1 Kings 22?",
+      "back": "Ahab represents the prevalent ancient Near Eastern expectation that a prophet should side with and encourage the king before battle, punishing those who predict defeat; Jehoshaphat prefers an independent prophet free to speak the truth regardless of royal favor.",
+      "context_logic": "Draws out the interpretive point of the narrative: it dramatizes two competing models of prophecy, one closer to the general ANE norm and one distinctly biblical/independent.",
+      "source": "1 Kings 22",
+      "source_snippet": "Ahab represents here the prevalent ancient Near Eastern view of the relationship between king and prophet",
+      "tags": ["Contrast", "Unit_08", "Ahab", "Jehoshaphat"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to this section, what did the general ANE norm expect of court prophets before a military campaign?",
+      "back": "To encourage the king and predict victory; a prophet who instead forecast defeat was viewed as hostile toward the king and risked incurring his hatred.",
+      "context_logic": "Names the implicit ANE-wide social convention that 1 Kings 22 both illustrates and (through Micaiah) subverts.",
+      "source": "",
+      "source_snippet": "the prophet must side with the king and encourage him before battle, while the prophet who predicts a bad outcome antagonizes the king",
+      "tags": ["Concept", "Unit_08", "court_prophecy", "ANE_norm"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Malamat argue was the fate of biblical 'prophets of doom' who spoke against king and country?",
+      "back": "Unlike Mari's peace-serving prophets, biblical prophets of doom (the 'true' prophets) were constantly harassed by the authorities for their unfavorable messages, even though the Bible is replete with such prophecies.",
+      "context_logic": "Extends Malamat's Mari/Bible contrast with concrete historical consequence: doom-prophecy in Israel provoked persecution, unlike (as far as the evidence shows) Mari's court-pleasing prophecy.",
+      "source": "",
+      "source_snippet": "the so-called prophets of doom (or 'true' prophets) were constantly harassed by the authorities",
+      "tags": ["Concept", "Unit_08", "Malamat", "persecuted_prophets"]
+    },
+    {
+      "type": "Verse",
+      "front": "What happened to Amos after he prophesied King Jeroboam's death and the people's exile at the Bethel sanctuary?",
+      "back": "The priest Amaziah, acting by order of the king, expelled Amos from Bethel to Judah in disgrace.",
+      "context_logic": "First concrete case study Malamat cites for the persecution of a biblical doom-prophet, contrasting with the apparently unpunished, welcomed peace-prophets at Mari.",
+      "source": "Amos 7:10-13",
+      "source_snippet": "the priest Amaziah, by order of the king, expelled the prophet to Judah in disgrace",
+      "tags": ["Verse", "Unit_08", "Amos", "Bethel"]
+    },
+    {
+      "type": "Verse",
+      "front": "How was Jeremiah punished by Pashhur for his prophecies of doom?",
+      "back": "Pashhur, the priest in charge of the Jerusalem Temple, beat Jeremiah and put him in the stocks located in the house of the Lord.",
+      "context_logic": "Second, more violent case study Malamat cites, reinforcing that biblical doom-prophecy could provoke serious institutional retaliation.",
+      "source": "Jeremiah 20:2",
+      "source_snippet": "beat Jeremiah the prophet, and put him in the stocks that were in the house of the Lord",
+      "tags": ["Verse", "Unit_08", "Jeremiah_20", "Pashhur"]
+    }
+  ]
+}

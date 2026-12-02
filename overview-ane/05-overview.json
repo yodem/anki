@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "book": "Genesis 11:1-9",
+    "work": "Unit 05 — Tower of Babel",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "05 Tower of Babel::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "Why is the Tower of Babel unit methodologically different from the earlier creation and flood units in this course?",
+      "back": "Unlike creation and flood, Mesopotamia has no direct narrative parallel to Genesis 11:1-9. The comparative work here rests instead on Mesopotamian material culture and language — building technology, ziggurat archaeology, mythological texts like Enuma Elish, and Akkadian writing/etymology — rather than on a matching story.",
+      "context_logic": "This is the interpretive key for the whole unit: every subsequent comparison (bricks, ziggurats, Babylon's name) is material/linguistic evidence marshaled to read a story that has no literary twin in Mesopotamian literature.",
+      "source": "Genesis 11:1-9",
+      "tags": ["overview", "Unit_05", "method", "material_culture"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the core building-technology contrast between Israel and Mesopotamia, and how does Genesis 11:3 encode it?",
+      "back": "Israel's hill country built with stone bound by clay/lime; Mesopotamia's river valleys built with brick (sometimes kiln-baked) bound by bitumen. Genesis 11:3 — 'they had brick for stone, and bitumen for clay' — describes Mesopotamian practice explicitly from an Israelite point of view, framing the foreign technology as an inversion of the home norm, not as a neutral outside description.",
+      "context_logic": "This is the unit's central comparative datum: it shows the biblical author had accurate, first-hand knowledge of Mesopotamian construction (especially the otherwise-unknown-in-Israel technique of kiln-baking), and that this knowledge is deployed through a distinctly Israelite lens.",
+      "source": "Genesis 11:3",
+      "tags": ["overview", "Unit_05", "contrast", "building_technology", "brick_vs_stone"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does the mention of 'burned' (kiln-baked) bricks in Genesis 11:3 matter more than the mention of bricks in general?",
+      "back": "Kiln-baked brick was a costly, prestigious technology reserved in Mesopotamia for monumental public buildings (not ordinary houses), and it was entirely unknown in Israelite building practice until Roman times. Its precise mention signals both the author's genuine Mesopotamian expertise and that the builders are undertaking an unusually grand, resource-intensive project.",
+      "context_logic": "Bridges the building-technology material to the identification of the tower as a major monumental structure (a ziggurat) in the following lecture — the realism of the technical detail is what makes the identification plausible.",
+      "source": "Genesis 11:3",
+      "tags": ["overview", "Unit_05", "kiln_baked_brick", "prestige_construction"]
+    },
+    {
+      "type": "Concept",
+      "front": "What archaeological structure does the unit identify as the biblical 'tower with its top in the heavens,' and why?",
+      "back": "The ziggurat — a Mesopotamian stepped, pyramid-shaped temple tower, typically ~50m tall, built with a mud-brick core and fired-brick casing. Specifically, the story is best read against the ziggurat of Babylon itself, E-temen-an-ki ('House, foundation platform of heaven and underworld'), a seven-story structure whose name and mythological role match the biblical tower's description almost exactly.",
+      "context_logic": "This identification is the load-bearing archaeological claim of the unit: it turns an otherwise vague 'tower' into a specific, historically attested monument, and licenses reading Genesis 11 against real Mesopotamian textual and material evidence about that structure.",
+      "source": "Genesis 11:4",
+      "tags": ["overview", "Unit_05", "ziggurat", "e-temen-an-ki"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to Enuma Elish, what cosmic status did Babylonians themselves assign to Babylon's temple and ziggurat, and how does this illuminate Genesis 11:4?",
+      "back": "Enuma Elish presents Babylon, its temple (Esagila, 'House whose top is lofty'), and its ziggurat as divinely built at the dawn of history — a cosmic axis linking the subterranean Apsu to the heavens, and the very center of the universe. Read against this, the biblical phrase 'a tower with its top in the heavens' is not poetic exaggeration but a precise engagement with Babylon's own theological self-description.",
+      "context_logic": "Shows that Genesis 11 is not describing a generic ancient building but directly quoting and responding to Babylon's own mythological claims about itself — the comparative payoff of the Enuma Elish material.",
+      "source": "Genesis 11:4",
+      "tags": ["overview", "Unit_05", "enuma_elish", "cosmic_centrality"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the Bābili/Babel wordplay, and why is it the single most important comparative detail in this unit?",
+      "back": "In Akkadian, Babylon (Bābili) was written with logograms for 'gate' and 'god,' yielding 'Gate of the God(s)' — an etymology proclaiming Babylon's centrality as the meeting point of the divine and human realms. Genesis 11:9 instead derives the name from the Hebrew root balal, 'to confound,' deliberately overriding the real Akkadian etymology with a Hebrew pun that recasts Babylon's proud self-designation as a byword for chaos and dispersal.",
+      "context_logic": "This is the unit's central polemical mechanism: a single act of etymological wordplay is how the biblical author converts Babylonian self-glorification into a story of divine judgment — everything else in the unit (bricks, ziggurats, Enuma Elish) sets up the reader to feel the force of this pun.",
+      "source": "Genesis 11:9",
+      "tags": ["overview", "Unit_05", "babel_wordplay", "polemic", "etymology"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is Cassuto's interpretation of the Tower of Babel story's overall message?",
+      "back": "Cassuto reads the narrative as deliberate satire mocking Babylonian pride: the city represents political hubris (uniting all humanity under one power), the tower represents religious hubris (claiming to bridge heaven and earth); the 'inferior' building materials (brick/bitumen vs. stone/clay) mark the whole project as materially doomed to fail; and God's need to 'come down' (v.5) to see the supposedly heaven-reaching tower is itself a satirical jab at how puny the structure really is. The story is thus specifically anti-Babylonian polemic.",
+      "context_logic": "Represents one pole of the unit's central scholarly debate: a targeted, satirical reading in which every comparative detail (bricks, ziggurat, etymology) functions as mockery of Babylon in particular.",
+      "source": "",
+      "tags": ["overview", "Unit_05", "cassuto", "satire", "scholarly_debate"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is Westermann's (and others') alternative, universalist interpretation, and how does it differ from Cassuto's?",
+      "back": "Westermann argues Babylon is chosen not out of anti-Babylonian bias but because it was the era's paradigmatic symbol of advanced civilization — a fitting stage, not the target. Evidence: the story speaks of 'the whole earth' and 'the children of men' (not 'the Babylonians'), and it sits within Genesis 1-11's universal primeval history (creation, flood, Babel) rather than the later national narratives. On this reading, the building-technology and etymology details are not mockery but neutral, admiring reportage turned into a warning about the dangers of unchecked human ambition in general.",
+      "context_logic": "Represents the second pole of the scholarly debate: the same comparative data (bricks, ziggurat, etymology) is read as sober information-plus-warning about universal human hubris rather than as targeted ridicule of Babylon.",
+      "source": "Genesis 11",
+      "tags": ["overview", "Unit_05", "westermann", "universalist_reading", "scholarly_debate"]
+    },
+    {
+      "type": "Contrast",
+      "front": "On the Cassuto-vs-Westermann debate, what exactly is agreed upon versus disputed?",
+      "back": "Both scholars agree on the underlying comparative facts: the biblical author knew real Mesopotamian building technology and the Bābili/Babel etymological contrast, and the story targets human overreach. What is disputed is the story's scope and tone — Cassuto: a pointed satire aimed specifically at Babylonian pride, using 'inferior' materials and the etymology as mockery; Westermann: a universal warning about humanity as a whole, using Babylon merely as its best-known, most awe-inspiring illustration, with the same details narrated with 'wonder and warning' rather than scorn.",
+      "context_logic": "Clarifies for exam purposes that the debate is not about the facts of the comparison but about how to weigh their rhetorical function (mockery vs. neutral illustration) and the story's intended target (Babylon specifically vs. humanity generally).",
+      "source": "",
+      "tags": ["overview", "Unit_05", "scholarly_debate", "cassuto_contrast", "exam_focus"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does this unit teach, methodologically, about how comparative ANE study illuminates biblical polemic even without a direct literary parallel?",
+      "back": "Even where no matching Mesopotamian narrative exists, real-world material culture (brick/bitumen technology, ziggurat archaeology) and language (Akkadian logographic etymology) can still supply the decisive interpretive key: they let scholars show that a biblical author possessed detailed, accurate knowledge of a foreign civilization and then deliberately reshaped that knowledge (via selective framing and wordplay) into a theological argument, rather than passively reporting it.",
+      "context_logic": "States the unit's broader methodological lesson for the course: comparative study is not limited to parallel myths — architecture, technology, and etymology are equally valid and sometimes more decisive evidence for reconstructing a text's polemical intent.",
+      "source": "",
+      "tags": ["overview", "Unit_05", "method", "comparative_study"]
+    },
+    {
+      "type": "Concept",
+      "front": "In an exam, what single sentence best captures the Tower of Babel story's core rhetorical strategy?",
+      "back": "The story takes Mesopotamia's own proudest claims about Babylon — its greatness as 'Gate of the God(s),' its ziggurat's cosmic reach 'to the heavens,' its sophisticated brick-and-bitumen technology — and systematically reverses each one into its opposite: confusion instead of divine gateway, human smallness instead of cosmic height, and scattering instead of civilizational unity.",
+      "context_logic": "This is the highest-altitude synthesis a student should be able to state on demand: the story's polemical method is comprehensive reversal, deployed across every comparative axis covered in the unit (technology, ziggurat, mythology, etymology).",
+      "source": "Genesis 11:1-9",
+      "tags": ["overview", "Unit_05", "exam_focus", "reversal", "polemic"]
+    },
+    {
+      "type": "Concept",
+      "front": "What must a student be able to say about the relationship between the Enuma Elish/ziggurat material (5.4-5.5) and the Babel etymology (5.6) as building blocks of one argument?",
+      "back": "The ziggurat/Enuma Elish material establishes that Babylonians themselves believed their city and its tower were the divinely built center of the cosmos, the literal 'gate of the gods.' The etymology lecture then shows the Bible taking that very same name (Bābili/Babel) and re-deriving it from balal ('confusion') instead — meaning the wordplay only lands as polemic because the student first understands what claim about Babylon it is overturning.",
+      "context_logic": "Connects two lectures the granular cards treat separately (ziggurat/mythology vs. etymology) into a single argument chain, which is exactly the kind of cross-lecture synthesis an overview card should supply.",
+      "source": "",
+      "tags": ["overview", "Unit_05", "exam_focus", "synthesis", "babel_wordplay"]
+    }
+  ]
+}

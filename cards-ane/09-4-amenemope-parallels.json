@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "book": "Proverbs / Instruction of Amenemope",
+    "work": "Unit 09 — Biblical Wisdom in ANE Context",
+    "chapter": "9.4 The Biblical Words of the Wise and Egyptian Instructions of Amenemope — Parallels",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "09 Biblical Wisdom in ANE Context",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "What is the Egyptian Instructions/Proverbs of Amenemope, and what does it contain?",
+      "back": "A collection of sayings delivered by the Egyptian sage Amenemope to his young son to teach him the \"path of life.\" It contains thirty chapters, each on a specific topic, with themes and values (the ideal man as self-controlled and god-fearing) typical of Egyptian wisdom.",
+      "context_logic": "Introduces the Egyptian text whose parallels to the biblical \"Words of the Wise\" this lecture surveys in detail.",
+      "source": "Instruction of Amenemope",
+      "source_snippet": "the \"path of life\"",
+      "tags": ["Context", "Unit_09", "Amenemope", "Egyptian_Wisdom"]
+    },
+    {
+      "type": "Context",
+      "front": "How was the connection between the Instructions of Amenemope and the biblical \"Words of the Wise\" discovered?",
+      "back": "The Proverbs of Amenemope were first published in 1923; a year later, Egyptologist Adolf Erman noticed striking similarities with the biblical \"Words of the Wise.\" Every verse in the first part of \"Words of the Wise\" turns out to have an Egyptian parallel (translations here follow biblical scholar Michael Fox).",
+      "context_logic": "Establishes the modern discovery history that solved the centuries-old exegetical puzzle described in lecture 9.3.",
+      "source": "",
+      "source_snippet": "every single verse in the first part of \"Words of the Wise\" has an Egyptian parallel",
+      "tags": ["Context", "Unit_09", "Amenemope", "Discovery_History"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Proverbs 22:22–23 warn against, and what consequence does it threaten?",
+      "back": "\"Do not rob a lowly man, because he is lowly, and do not oppress the poor man in the gate. For Yahweh will contend on their behalf, and will steal away the life of those who steal from them\" — warns against exploiting the poor, backed by divine retribution.",
+      "context_logic": "The first specific parallel in the unit's case for a direct literary relationship between the two collections.",
+      "source": "Proverbs 22:22–23",
+      "source_snippet": "Do not rob a lowly man, because he is lowly",
+      "tags": ["Verse", "Unit_09", "Words_of_the_Wise", "Social_Justice"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Amenemope 4:4–5 parallel the warning in Proverbs 22:22–23 against exploiting the poor?",
+      "back": "Amenemope states: \"Beware of robbing the wretched, of oppressing the weak\" — closely matching both the content and the near-verbatim language of the biblical warning against robbing the lowly.",
+      "context_logic": "One of the closest verbal correspondences in the unit, central to the argument for direct literary dependence between the texts.",
+      "source": "Proverbs 22:22–23; Amenemope 4:4–5",
+      "source_snippet": "Beware of robbing the wretched, of oppressing the weak",
+      "tags": ["Verse-Text_Relation", "Unit_09", "Amenemope", "Social_Justice"]
+    },
+    {
+      "type": "Context",
+      "front": "What does the close correspondence between Proverbs 22:22–23 and Amenemope 4:4–5 suggest about the two texts?",
+      "back": "The near-identical wording and shared logic (divine punishment for exploiting the poor) is cited as evidence supporting a direct literary relationship between the biblical \"Words of the Wise\" and the Egyptian Instructions of Amenemope.",
+      "context_logic": "Draws out the interpretive significance of the parallel, feeding into the unit's broader argument (developed fully in lecture 9.6) for literary dependence.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_09", "Literary_Dependence", "Amenemope"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does the \"Words of the Wise\" say about moving ancient boundary markers (Prov 22:28, 23:10–11)?",
+      "back": "\"Do not encroach on the ancient boundary, which your ancestors made... Do not encroach on the ancient boundary, nor enter the fields of orphans, for their redeemer is strong. He will contend against you on their behalf.\"",
+      "context_logic": "A second specific parallel, also central to lecture 9.6's discussion of similarities and differences in framing.",
+      "source": "Proverbs 22:28; 23:10–11",
+      "source_snippet": "Do not encroach on the ancient boundary, which your ancestors made",
+      "tags": ["Verse", "Unit_09", "Words_of_the_Wise", "Boundary_Stones"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Amenemope 7:19, 8:9–17 parallel the biblical warning against moving boundary markers?",
+      "back": "Amenemope warns: \"Do not displace the marker on the boundaries of the fields... Beware of encroaching on the boundaries of the fields... Do not traverse another's furrow... (The encroacher) will be caught by the powers of the Moon\" — the same prohibition, backed by divine punishment.",
+      "context_logic": "Shows both collections share the specific legal/agricultural concern of boundary-stone protection, though with different divine agents of punishment (elaborated in lecture 9.6).",
+      "source": "Amenemope 7:19; 8:9–17",
+      "source_snippet": "caught by the powers of the Moon",
+      "tags": ["Verse-Text_Relation", "Unit_09", "Amenemope", "Boundary_Stones"]
+    },
+    {
+      "type": "Verse",
+      "front": "What table-etiquette advice does Proverbs 23:1–3 give for dining with an official?",
+      "back": "\"When you sit to dine with an official, look carefully at what is before you, and put a knife to your throat if you are a voracious man. Do not desire his delicacies, for they are deceitful bread\" — counsels self-restraint before a social superior.",
+      "context_logic": "A third specific parallel illustrating shared court-etiquette concerns between the two wisdom traditions.",
+      "source": "Proverbs 23:1–3",
+      "source_snippet": "put a knife to your throat if you are a voracious man",
+      "tags": ["Verse", "Unit_09", "Words_of_the_Wise", "Table_Etiquette"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Amenemope 23:13–18 parallel the dining advice in Proverbs 23:1–3?",
+      "back": "Amenemope instructs: \"Do not eat food before an official while eating at length before (him?). Look at the bowl that is before you, and let that serve your needs\" — the same counsel of restraint and attentiveness while dining with a superior.",
+      "context_logic": "Reinforces the pattern of specific, detailed correspondence (not just general thematic overlap) between the two collections.",
+      "source": "Amenemope 23:13–18",
+      "source_snippet": "Look at the bowl that is before you, and let that serve your needs",
+      "tags": ["Verse-Text_Relation", "Unit_09", "Amenemope", "Table_Etiquette"]
+    },
+    {
+      "type": "Context",
+      "front": "What shared social concern do the table-etiquette parallels in Proverbs 23:1–3 and Amenemope 23:13–18 reflect?",
+      "back": "Both traditions are concerned with training officials/courtiers in self-restraint and proper conduct before social superiors — part of the shared agenda of educating the young for success in royal/official life.",
+      "context_logic": "Connects this specific parallel back to the general shared values (court behavior, table etiquette) introduced in lecture 9.2.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_09", "Table_Etiquette", "Egyptian_Wisdom"]
+    },
+    {
+      "type": "Verse",
+      "front": "What image does Proverbs 23:4–5 use to describe the fleeting nature of wealth?",
+      "back": "\"Do not strain to get rich. Leave off your staring! If you but let your eye fly on it, it is no more, for it will surely make itself wings like an eagle's and fly off to the sky.\"",
+      "context_logic": "A fourth specific parallel; the choice of bird (eagle vs. the Egyptian goose) becomes a key example of adaptation, discussed in lecture 9.6.",
+      "source": "Proverbs 23:4–5",
+      "source_snippet": "it will surely make itself wings like an eagle's and fly off to the sky",
+      "tags": ["Verse", "Unit_09", "Words_of_the_Wise", "Wealth_Motif"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Amenemope 9:10–10:4 parallel the fleeting-wealth image of Proverbs 23:4–5?",
+      "back": "Amenemope: \"Do not cast your heart after wealth... Should their (ill-gotten gains') place be seen, they are (there) no longer. They have made themselves wings like a goose and have flown to the sky\" — the same bird-flight metaphor for vanishing wealth, using a goose rather than an eagle.",
+      "context_logic": "Same wealth-vanity image and structure as the biblical proverb, with only the specific bird differing between the two versions.",
+      "source": "Amenemope 9:10–10:4",
+      "source_snippet": "made themselves wings like a goose and have flown to the sky",
+      "tags": ["Verse-Text_Relation", "Unit_09", "Amenemope", "Wealth_Motif"]
+    },
+    {
+      "type": "Verse",
+      "front": "What warning does Proverbs 23:6–7 give about eating with a stingy man?",
+      "back": "\"Do not eat the bread of the stingy man, nor desire his delicacies. For it is like a gate in the throat: 'Eat and drink!' he says to you, but his heart is not with you. You eat your morsel, you vomit it up\" — the stingy host's hospitality is insincere.",
+      "context_logic": "A fifth specific parallel, whose Egyptian counterpart frames the same vomiting image with a somewhat different rationale (see contrast card).",
+      "source": "Proverbs 23:6–7",
+      "source_snippet": "You eat your morsel, you vomit it up",
+      "tags": ["Verse", "Unit_09", "Words_of_the_Wise", "Table_Etiquette"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Amenemope 14:15–17 parallel the vomiting image of Proverbs 23:6–7?",
+      "back": "Amenemope: \"The property of a poor man – it is a blockage in the throat, and it makes the gullet vomit. The big mouthful of bread you swallowed, you vomit it up\" — the same throat-blockage/vomiting image for improperly obtained food.",
+      "context_logic": "Confirms the shared imagery even where the surrounding rationale differs between the two texts (see contrast card).",
+      "source": "Amenemope 14:15–17",
+      "source_snippet": "it is a blockage in the throat, and it makes the gullet vomit",
+      "tags": ["Verse-Text_Relation", "Unit_09", "Amenemope", "Table_Etiquette"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the rationale in Proverbs 23:6–7 differ from that in Amenemope 14:15–17, despite the shared vomiting image?",
+      "back": "The Hebrew proverb frames the issue as the stingy host's hypocrisy — he only pretends to welcome the guest. The Egyptian version instead warns against coveting or greedily consuming a poor man's or a great man's property in the first place — a warning to the guest/taker, not an exposure of a host's insincerity.",
+      "context_logic": "Shows that even a shared, vivid image can carry different social framing in each tradition — a nuance the unit highlights before its fuller treatment of differences in lecture 9.6.",
+      "source": "Proverbs 23:6–7; Amenemope 14:15–17",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_09", "Table_Etiquette", "Amenemope"]
+    },
+    {
+      "type": "Concept",
+      "front": "What do the concentration and prominence of the Proverbs–Amenemope parallels suggest about the relationship between the two texts?",
+      "back": "They suggest a direct literary dependence between the biblical \"Words of the Wise\" and the Egyptian Instructions of Amenemope, rather than mere coincidental or generic thematic overlap.",
+      "context_logic": "The conclusion drawn from the cumulative weight of the specific parallels surveyed in this lecture, setting up lectures 9.5–9.6's discussion of exegetical implications and the direction of borrowing.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Literary_Dependence", "Amenemope"]
+    }
+  ]
+}

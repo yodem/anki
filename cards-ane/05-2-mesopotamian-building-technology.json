@@ -1,0 +1,147 @@
+{
+  "meta": {
+    "book": "Genesis 11 / Mesopotamian ziggurats",
+    "work": "Unit 05 — Tower of Babel",
+    "chapter": "5.2 Mesopotamian Building Technology",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "05 Tower of Babel",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What two interpretive possibilities does Genesis 11:3 leave open regarding brick-making technology?",
+      "back": "The verse ('let us make bricks, and burn them thoroughly') can be read either as the builders inventing brick-making, or as them adopting an already-existing Mesopotamian technology.",
+      "context_logic": "Frames the ambiguity scholars note about whether Genesis 11 depicts invention or adoption of a real technology.",
+      "source": "Genesis 11:3",
+      "source_snippet": "let us make bricks, and burn them thoroughly",
+      "tags": ["Concept", "Unit_05", "brick_making", "genesis_11"]
+    },
+    {
+      "type": "Concept",
+      "front": "What were the two main categories of Mesopotamian brick, and how did they differ?",
+      "back": "Sun-dried mud brick (clay mixed with straw, dried in the sun) was used for simple structures; kiln-baked brick was more durable but far costlier, since the firewood needed for firing was not widely available in Mesopotamia.",
+      "context_logic": "Establishes the technological baseline for interpreting why 'burning' bricks in Genesis 11:3 is a notable detail.",
+      "source": "",
+      "source_snippet": "kiln-baked bricks...more durable, but also more expensive to produce",
+      "tags": ["Concept", "Unit_05", "brick_technology", "mesopotamia"]
+    },
+    {
+      "type": "Verse",
+      "front": "What building technique does Genesis 11:3's phrase 'burn them thoroughly' specify?",
+      "back": "It specifies that the builders used kiln-baked (fired), not merely sun-dried, bricks — the more expensive and prestigious Mesopotamian technique.",
+      "context_logic": "Links the specific verb 'burn' in the verse to the real technological distinction between brick types.",
+      "source": "Genesis 11:3",
+      "source_snippet": "let us make bricks, and burn them thoroughly",
+      "tags": ["Verse", "Unit_05", "brick_making", "genesis_11"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "Why is the detail of firing bricks in Genesis 11:3 significant given Mesopotamia's fuel scarcity?",
+      "back": "Because firewood was scarce in Mesopotamia, producing kiln-baked bricks required real economic investment; the verse's specification signals that the builders undertook an especially costly, ambitious project.",
+      "context_logic": "Connects the biblical detail to the material reality of Mesopotamian construction economics.",
+      "source": "Genesis 11:3",
+      "source_snippet": "firewood was not widely available in Mesopotamia",
+      "tags": ["Verse-Text_Relation", "Unit_05", "brick_making", "economics"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why was brick construction an especially efficient technology for Mesopotamia?",
+      "back": "It made use of the abundant clay found in the rivers and canals of Mesopotamia, with brick preparation scheduled at the start of summer to exploit seasonal conditions.",
+      "context_logic": "Explains the regional logic behind Mesopotamia's reliance on brick, contrasted later with Israelite stone construction.",
+      "source": "",
+      "source_snippet": "made good use of the abundant quantities of clay available in the rivers and canals",
+      "tags": ["Concept", "Unit_05", "brick_making", "mesopotamia"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Nahum 3:4 depict, and in what narrative context?",
+      "back": "'Go into the clay, and tread the mortar, grasp the brick-mold!' — an imagined scene of the residents of Nineveh preparing bricks to fortify their city.",
+      "context_logic": "Provides a second biblical attestation of Mesopotamian brick-making, corroborating Genesis 11:3.",
+      "source": "Nahum 3:4",
+      "source_snippet": "Go into the clay, and tread the mortar, grasp the brick-mold",
+      "tags": ["Verse", "Unit_05", "brick_making", "nahum"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Nahum 3:4 corroborate the brick-making process implied by Genesis 11:3?",
+      "back": "Both texts assume the same practical process — treading clay, often with straw added for strength, shaping it in a mold, then drying it in the sun — showing shared biblical knowledge of Mesopotamian brick technology.",
+      "context_logic": "Shows how independent biblical verses converge on the same real-world technical process.",
+      "source": "Nahum 3:4; Genesis 11:3",
+      "source_snippet": "treading of the clay by foot, and the adding of straw",
+      "tags": ["Verse-Text_Relation", "Unit_05", "brick_making", "nahum"]
+    },
+    {
+      "type": "Verse",
+      "front": "What poetic image does Isaiah 41:25 employ?",
+      "back": "It likens the crushing of princes' bodies to a potter treading clay: 'he shall come upon princes as upon mortar, and as the potter treads clay.'",
+      "context_logic": "Provides a third biblical attestation of the clay-treading motif, used here metaphorically rather than descriptively.",
+      "source": "Isaiah 41:25",
+      "source_snippet": "as upon mortar, and as the potter treads clay",
+      "tags": ["Verse", "Unit_05", "brick_making", "isaiah"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "What shared real-world practice underlies Isaiah 41:25, Nahum 3:4, and Genesis 11:3?",
+      "back": "All three texts presuppose the same everyday Mesopotamian/Near Eastern practice of treading wet clay underfoot to prepare it for brick-molds.",
+      "context_logic": "Ties together the three biblical attestations of brick-making into a single comparative point.",
+      "source": "Isaiah 41:25; Nahum 3:4; Genesis 11:3",
+      "source_snippet": "everyday Mesopotamian and Near Eastern practice of treading wet clay underfoot",
+      "tags": ["Verse-Text_Relation", "Unit_05", "brick_making", "isaiah"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Isaiah's use of clay-treading as a poetic image imply about its audience?",
+      "back": "It implies the Israelite audience was familiar enough with everyday Mesopotamian brick-making that the metaphor of crushing/treading would resonate without further explanation.",
+      "context_logic": "Explains why a poetic metaphor depends on shared technical knowledge among its audience.",
+      "source": "Isaiah 41:25",
+      "source_snippet": "depends on the audience's familiarity",
+      "tags": ["Concept", "Unit_05", "brick_making", "isaiah"]
+    },
+    {
+      "type": "Concept",
+      "front": "What function did bitumen serve in Mesopotamian construction?",
+      "back": "Drawing on Mesopotamia's rich natural bitumen reserves, it was used to strengthen and seal buildings, boats, and other structures.",
+      "context_logic": "Introduces bitumen as the Mesopotamian counterpart to Israelite clay/lime adhesive, developed further in the next lecture.",
+      "source": "",
+      "source_snippet": "used for the strengthening and sealing of buildings, boats, and other structures",
+      "tags": ["Concept", "Unit_05", "bitumen", "mesopotamia"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the Hebrew term for bitumen, and why is it rare in the Bible?",
+      "back": "The term is ḥēmār; it is rare because bitumen was uncommon in the Land of Israel, so the word appears only in the Tower of Babel story and twice elsewhere, both times referencing areas outside Israel's heartland.",
+      "context_logic": "Sets up the geographic argument developed in the next paragraph about the two other biblical occurrences of ḥēmār.",
+      "source": "",
+      "source_snippet": "the term ḥēmār is rare in the Bible",
+      "tags": ["Concept", "Unit_05", "bitumen", "hemar"]
+    },
+    {
+      "type": "Context",
+      "front": "What does the geographic restriction of ḥēmār's biblical occurrences suggest?",
+      "back": "It suggests biblical authors recognized bitumen as characteristic of foreign regions (Mesopotamia, the Dead Sea area, Egypt) rather than of the Land of Israel itself.",
+      "context_logic": "Draws the interpretive conclusion from the rarity of the term, bridging to the next paragraph's two examples.",
+      "source": "",
+      "source_snippet": "occurring, outside the Tower of Babel story, only twice",
+      "tags": ["Context", "Unit_05", "bitumen", "hemar"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Genesis 14:10's description of the Dead Sea area as full of 'wells of bitumen' reflect?",
+      "back": "It reflects the actual geological reality of natural bitumen pits in the Dead Sea region, one of the few areas near Israel with bitumen deposits.",
+      "context_logic": "Shows a concrete biblical example supporting the claim that ḥēmār marks non-heartland, foreign-associated geography.",
+      "source": "Genesis 14:10",
+      "source_snippet": "wells of bitumen",
+      "tags": ["Verse", "Unit_05", "bitumen", "dead_sea"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Exodus 2:3's account of sealing Moses' cradle with bitumen and pitch parallel the Tower of Babel's use of ḥēmār?",
+      "back": "Both use ḥēmār for its sealing properties, but Exodus 2:3 situates it in Egypt, again outside the Land of Israel — reinforcing that bitumen use marks a foreign, non-Israelite material practice.",
+      "context_logic": "Completes the pattern: all three biblical uses of ḥēmār occur outside the Land of Israel's heartland.",
+      "source": "Exodus 2:3",
+      "source_snippet": "seal his small ark with bitumen and pitch",
+      "tags": ["Verse-Text_Relation", "Unit_05", "bitumen", "exodus"]
+    }
+  ]
+}

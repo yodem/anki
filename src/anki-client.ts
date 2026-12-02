@@ -7,15 +7,16 @@ import { logger } from './logger';
 import type { DocumentMeta } from './txt-processor';
 
 const ANKI_CONNECT_URL = process.env.ANKI_CONNECT_URL || 'http://127.0.0.1:8765';
-const MODEL_NAME = 'Academic Philosophy';
+const MODEL_NAME = process.env.ANKI_MODEL_NAME || 'Academic Philosophy';
 
 // ============== TYPES ==============
 
 export interface GeneratedFlashcard {
-  type: 'Concept' | 'Argument' | 'Context' | 'Contrast';
+  type: 'Concept' | 'Argument' | 'Context' | 'Contrast' | 'Verse' | 'Verse-Text Relation';
   front: string;
   back: string;
   context_logic: string;
+  source?: string;
   tags: string[];
 }
 
@@ -27,7 +28,8 @@ export interface AnkiNote {
     Back: string;
     Context_Logic: string;
     Source_Snippet: string;
-    Thinker_Work: string;
+    Thinker_Work?: string;
+    Source_Ref?: string;
   };
   tags: string[];
 }
@@ -151,22 +153,45 @@ export function flashcardToNote(
     : `(${meta.thinker}, ${meta.work})`;
   const formattedSource = `"${sourceParagraph}" ${sourceMetadata}`;
 
-  // Create subdeck name: "פילוסופיה פוליטית::thinker-work-chapter"
-  // If customSubDeck is provided, use it instead of the default
-  const fullDeckName = customSubDeck
-    ? `${parentDeck}::${customSubDeck}`
-    : getSubdeckName(meta, parentDeck);
+  // Create subdeck name:
+  // When parent-deck is specified in meta, customSubDeck is REQUIRED
+  // When parent-deck is not specified, fall back to thinker-work naming
+  let fullDeckName: string;
+  if (meta.parentDeck) {
+    if (!customSubDeck) {
+      throw new Error(`customSubDeck is required when parent-deck is specified in meta`);
+    }
+    fullDeckName = `${parentDeck}::${customSubDeck}`;
+  } else {
+    // Legacy mode: use thinker-work or custom subdeck
+    fullDeckName = customSubDeck
+      ? `${parentDeck}::${customSubDeck}`
+      : getSubdeckName(meta, parentDeck);
+  }
+
+  // The 5th field differs by note type: philosophy notes carry a
+  // Thinker_Work label; Bible notes carry a precise Source_Ref citation
+  // (unit/section label + the per-card primary-source references).
+  const isBibleModel = MODEL_NAME === 'Academic Bible' || meta.domain === 'bible';
+
+  const fields: AnkiNote['fields'] = {
+    Front: flashcard.front,
+    Back: flashcard.back,
+    Context_Logic: flashcard.context_logic,
+    Source_Snippet: formattedSource
+  };
+
+  if (isBibleModel) {
+    const unitLabel = `${meta.work}${meta.chapter ? ` §${meta.chapter}` : ''}`;
+    fields.Source_Ref = `${unitLabel}${flashcard.source ? ` · ${flashcard.source}` : ''}`;
+  } else {
+    fields.Thinker_Work = `${meta.thinker} - ${meta.work}${meta.chapter ? ` (${meta.chapter})` : ''}`;
+  }
 
   return {
     deckName: fullDeckName,
     modelName: MODEL_NAME,
-    fields: {
-      Front: flashcard.front,
-      Back: flashcard.back,
-      Context_Logic: flashcard.context_logic,
-      Source_Snippet: formattedSource,
-      Thinker_Work: `${meta.thinker} - ${meta.work}${meta.chapter ? ` (${meta.chapter})` : ''}`
-    },
+    fields,
     tags: flashcard.tags
   };
 }

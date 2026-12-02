@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "book": "Ancient Near East (Mesopotamian history)",
+    "work": "Unit 01 — Historical & Cultural Introduction",
+    "chapter": "1.7 Kassite and Middle Assyrian Periods",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "01 Historical & Cultural Introduction",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is unusual about the origin of the Kassites, the people who came to rule Babylon after the Hittite withdrawal?",
+      "back": "Almost nothing is known about the Kassites' origin or original language; despite this, they integrated swiftly into Babylonian society, writing their documents in Akkadian and adopting customs and beliefs indistinguishable from those of native Babylonians.",
+      "context_logic": "Illustrates the recurring Mesopotamian pattern in which newcomer dynasties are rapidly assimilated ('Babylonianized') rather than imposing their own culture.",
+      "source": "",
+      "source_snippet": "we know almost nothing of the origin or language of the Kassites",
+      "tags": ["Concept", "Unit_01", "Kassites", "Babylonia", "cultural_assimilation"]
+    },
+    {
+      "type": "Context",
+      "front": "How long did the Kassite dynasty rule Babylon, and why is a detailed political history of the period unavailable?",
+      "back": "The Kassite dynasty ruled Babylon and southern Mesopotamia for roughly 400 years (1595-1155 BCE) from its capital at Babylon, but only a limited number of relevant texts have survived, so a detailed political history cannot be reconstructed.",
+      "context_logic": "Explains why the Kassite period is known mainly through its literary/cultural legacy rather than political narrative.",
+      "source": "",
+      "source_snippet": "between the years 1595 and 1155 BCE",
+      "tags": ["Context", "Unit_01", "Kassites", "Babylonia", "chronology"]
+    },
+    {
+      "type": "Context",
+      "front": "What shift took place in Kassite-period scribal practice regarding Sumerian and Akkadian?",
+      "back": "Scribes stopped writing and reading Sumerian and instead concentrated on copying classical Akkadian texts and composing new Akkadian literary works.",
+      "context_logic": "Marks the Kassite period as a high point of Akkadian literary production, in contrast to its obscure political history.",
+      "source": "",
+      "source_snippet": "scribes ceased to write and read Sumerian",
+      "tags": ["Context", "Unit_01", "Kassites", "scribal_culture", "Akkadian"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is Ludlul bel nemeqi, and what does its title mean?",
+      "back": "An Akkadian poem composed in the Kassite period about a righteous sufferer who questions divine judgment; its title, taken from the poem's first line, means 'I will praise the lord of wisdom.'",
+      "context_logic": "A key Kassite-period literary composition central to the comparative discussion of the 'righteous sufferer' theme.",
+      "source": "Ludlul bel nemeqi",
+      "source_snippet": "Ludlul bēl nēmeqi... 'I will praise the lord of wisdom'",
+      "tags": ["Concept", "Unit_01", "Ludlul_bel_nemeqi", "Akkadian_literature", "wisdom_literature"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What comparative literary connection do scholars draw between Ludlul bel nemeqi and the biblical Book of Job?",
+      "back": "Both compositions center on a righteous individual who suffers and questions divine judgment; for this reason Ludlul bel nemeqi is sometimes considered a Mesopotamian parallel to the Book of Job's 'righteous sufferer' theme.",
+      "context_logic": "Core comparative-literature point of the unit: a Mesopotamian precedent/parallel for the biblical wisdom theme of unexplained suffering.",
+      "source": "",
+      "source_snippet": "sometimes considered a parallel to the biblical book of Job",
+      "tags": ["Contrast", "Unit_01", "Ludlul_bel_nemeqi", "Book_of_Job", "righteous_sufferer"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to the Ludlul bel nemeqi narrative, what turn of events initiates the protagonist's suffering?",
+      "back": "A once-favored, high-status courtier's life collapses when his enemies turn the king against him; he is dishonored and even attacked in the street by the lowliest of people, despite having done nothing to deserve it.",
+      "context_logic": "Sets up the 'suffering' half (tablets I-II) of the poem's two-part structure that parallels the trials of Job.",
+      "source": "",
+      "source_snippet": "his enemies turn the king against him, he is dishonored",
+      "tags": ["Concept", "Unit_01", "Ludlul_bel_nemeqi", "plot", "righteous_sufferer"]
+    },
+    {
+      "type": "Context",
+      "front": "In Ludlul bel nemeqi, why are the protagonist's afflictions in Tablet II especially distressing?",
+      "back": "He is struck with severe afflictions that neither physicians nor magicians can diagnose or cure, bringing him to the point of death.",
+      "context_logic": "Heightens the parallel with Job's unexplained suffering: human wisdom (medical and magical) is powerless to explain or fix the affliction.",
+      "source": "",
+      "source_snippet": "none of the doctors, the magicians... can work out why",
+      "tags": ["Context", "Unit_01", "Ludlul_bel_nemeqi", "illness_motif"]
+    },
+    {
+      "type": "Concept",
+      "front": "How do tablets 3-4 of Ludlul bel nemeqi resolve the protagonist's suffering, and who is the god responsible?",
+      "back": "Marduk, 'the lord of wisdom,' is the god at the center of the poem; his anger is appeased, he cures the man's afflictions, and publicly restores him to honor, so that when he walks the streets of Babylon again, people react as if he has returned from the dead.",
+      "context_logic": "Gives the poem's explicit resolution through divine intervention (Marduk), a concrete narrative detail from the paragraph relevant to comparing the poem's theology of suffering with the Book of Job.",
+      "source": "",
+      "source_snippet": "Marduk steps in, his anger is appeased, he cures the problems",
+      "tags": ["Concept", "Unit_01", "Ludlul_bel_nemeqi", "Marduk", "redemption"]
+    },
+    {
+      "type": "Context",
+      "front": "Where was the Middle Assyrian kingdom located relative to Kassite Babylon, and what was its capital?",
+      "back": "The Middle Assyrian kingdom lay to the north of the Kassite kingdom and was ruled by a long-lasting dynasty of Assyrian kings from its capital, Assur.",
+      "context_logic": "Establishes the Middle Assyrian kingdom as the northern Mesopotamian counterpart to Kassite Babylon in the same period.",
+      "source": "",
+      "source_snippet": "Its capital was, naturally, the city of Assur",
+      "tags": ["Context", "Unit_01", "Middle_Assyrian_period", "Assur"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is significant about the 'Middle Assyrian Laws' for comparative biblical study?",
+      "back": "They are a collection of laws produced by Middle Assyrian scribes that is important for comparative research (to be treated further in the course's unit on law).",
+      "context_logic": "Flags the Middle Assyrian Laws as a primary comparative legal corpus, developed later in the course's law unit.",
+      "source": "",
+      "source_snippet": "the 'Middle Assyrian Laws', which are important for comparative research",
+      "tags": ["Concept", "Unit_01", "Middle_Assyrian_Laws", "comparative_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "What innovation did Middle Assyrian scribes introduce into the genre of royal inscriptions?",
+      "back": "They enriched the traditional royal inscriptions—previously poetry glorifying the king—with annual reports detailing the king's military campaigns, building projects, and other achievements for each year of his reign.",
+      "context_logic": "Traces the development of the royal-inscription genre into the more historically precise Annals genre.",
+      "source": "",
+      "source_snippet": "began to enrich the traditional royal inscriptions with annual reports",
+      "tags": ["Concept", "Unit_01", "royal_inscriptions", "Middle_Assyrian_period"]
+    },
+    {
+      "type": "Context",
+      "front": "What are the 'Assyrian Annals,' and why are they valuable to historians?",
+      "back": "Royal inscriptions that present a king's deeds in precise, chronological, year-by-year documentation; they are considered a treasure trove for historians of Mesopotamia.",
+      "context_logic": "Names the genre that resulted from the Middle Assyrian elaboration of royal inscriptions and explains its historiographical value.",
+      "source": "",
+      "source_snippet": "These texts are called the 'Assyrian Annals'",
+      "tags": ["Context", "Unit_01", "Assyrian_Annals", "historiography"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How do the Assyrian Annals differ from earlier Mesopotamian royal inscriptions?",
+      "back": "Earlier royal inscriptions were largely poetic glorifications of the king, whereas the Annals add systematic, chronologically ordered annual reporting of specific military campaigns and building achievements.",
+      "context_logic": "Highlights the genre shift from purely celebratory royal poetry to documentary historiography.",
+      "source": "",
+      "source_snippet": "appearing in chronological order",
+      "tags": ["Contrast", "Unit_01", "royal_inscriptions", "Assyrian_Annals"]
+    }
+  ]
+}

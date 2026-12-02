@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "book": "Exodus (Covenant Code) / Laws of Hammurabi",
+    "work": "Unit 06 — Biblical Law I",
+    "chapter": "6.1 Ancient Near Eastern Law — Part I",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "06 Biblical Law I",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "Why is it difficult to find biblical parallels to most of the documentary legal source-genres known from the ancient Near East (verdicts, contracts, court protocols, receipts)?",
+      "back": "The Bible is essentially a literary text; it does not preserve documentary legal material such as written verdicts, court protocols, contracts, or receipts, even though such sources are common in other ancient Near Eastern societies.",
+      "context_logic": "Sets up why law collections (rather than documentary legal texts) are the natural point of comparison between the Bible and the ANE.",
+      "source": "",
+      "source_snippet": "The Bible is essentially a literary text; it does not preserve contracts, verdicts, or protocols.",
+      "tags": ["Concept", "Unit_06", "legal_genres", "Bible_as_literature"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What legal genre forms the one exception where the Bible does parallel ancient Near Eastern legal sources?",
+      "back": "Law collections: the Bible, as a religious text, includes numerous laws organized into large collections, and similar legal collections are known from across the ancient Near East, especially Mesopotamia.",
+      "context_logic": "Establishes law collections as the comparative genre the unit will focus on.",
+      "source": "",
+      "source_snippet": "there is, however, one legal genre that forms an exception, namely: law collections",
+      "tags": ["Contrast", "Unit_06", "law_collections", "Mesopotamia"]
+    },
+    {
+      "type": "Concept",
+      "front": "What role does the king typically play in ancient Near Eastern law collections, and why are many of them named after kings?",
+      "back": "The king appears as royal legislator and, more importantly, as the source of law and the defender of justice; because of this ideological role, many collections are named after the king credited with their composition.",
+      "context_logic": "Frames the royal ideology behind ANE law collections, contrasted later with collections not attributed to any king (Eshnunna, Neo-Babylonian Laws).",
+      "source": "",
+      "source_snippet": "The king in these collections appears as royal legislator—and, more importantly, the source of law and the defender of justice.",
+      "tags": ["Concept", "Unit_06", "kingship", "law_collections"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the Laws of Ur-Nammu, and why does it hold a special place among ANE law collections?",
+      "back": "It is the oldest known law code, written in Sumerian and composed by the scribes of King Ur-Nammu, founder of the Ur-III dynasty, around 2100 BCE.",
+      "context_logic": "Anchors the chronological survey of ANE law collections with the earliest known example.",
+      "source": "Laws of Ur-Nammu",
+      "source_snippet": "the oldest known law code... composed by the scribes of King Ur-Nammu",
+      "tags": ["Concept", "Unit_06", "Ur-Nammu", "Sumerian_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the Laws of Lipit-Ishtar, and who commissioned it?",
+      "back": "A Sumerian law code composed around 1900 BCE by the scribes of King Lipit-Ishtar, who ruled the kingdom of Isin.",
+      "context_logic": "Second in the chronological sequence of Sumerian-language law collections before the shift to Akkadian.",
+      "source": "Laws of Lipit-Ishtar",
+      "source_snippet": "written in Sumerian, around 1900 BCE, by the scribes of King Lipit-Ishtar",
+      "tags": ["Concept", "Unit_06", "Lipit-Ishtar", "Sumerian_law"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the Laws of Eshnunna differ from the Ur-Nammu and Lipit-Ishtar codes in language and attribution?",
+      "back": "It was composed around 1770 BCE in Akkadian rather than Sumerian, and unlike the earlier two codes it is not attributed to a specific king — it is named after the city of Eshnunna where it was written.",
+      "context_logic": "Marks the transition from Sumerian royal law codes to Akkadian, city-associated collections.",
+      "source": "Laws of Eshnunna",
+      "source_snippet": "composed around 1770 in Akkadian. The code is not attributed to a specific king.",
+      "tags": ["Concept", "Unit_06", "Eshnunna", "Akkadian_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the basic facts about the composition of the Code of Hammurabi?",
+      "back": "It is the best-known ANE law code: a long, neatly organized collection of roughly 300 laws, written in Akkadian at the court of the Babylonian king Hammurabi, probably dating to around 1750 BCE.",
+      "context_logic": "Establishes Hammurabi's code as the central, most extensive ANE law collection for later comparison with biblical law (e.g., the goring-ox laws).",
+      "source": "Laws of Hammurabi",
+      "source_snippet": "It was written in Akkadian at the court of the great Babylonian king Hammurabi... around 300 laws",
+      "tags": ["Concept", "Unit_06", "Hammurabi", "law_collections"]
+    },
+    {
+      "type": "Concept",
+      "front": "How is the Code of Hammurabi physically preserved, and what does its stele depict?",
+      "back": "Unlike earlier codes known mainly from school tablets, the Code of Hammurabi is mainly known from a large royal stele showing Hammurabi standing before Shamash, the Mesopotamian sun-god and god of justice, with the laws inscribed beneath the relief.",
+      "context_logic": "The stele's imagery embodies the ANE ideology linking the sun-god of justice to royal law-giving, relevant to later comparison with biblical revelation of law.",
+      "source": "Laws of Hammurabi",
+      "source_snippet": "The stele shows the king standing before Shamash, the Mesopotamian Sun-god, who also served as the god of justice",
+      "tags": ["Concept", "Unit_06", "Hammurabi", "Shamash", "stele"]
+    },
+    {
+      "type": "Concept",
+      "front": "What literary framing surrounds the laws inscribed on the Hammurabi stele?",
+      "back": "A prologue and an epilogue describe Hammurabi as the king of justice, framing the roughly 300 laws as an expression of his royal duty to establish and defend justice.",
+      "context_logic": "Shows that ANE law collections combine legal content with royal ideological framing, a structural feature worth comparing to biblical law's narrative framing.",
+      "source": "Laws of Hammurabi",
+      "source_snippet": "with a prologue and an epilogue describing Hammurabi as the king of justice",
+      "tags": ["Concept", "Unit_06", "Hammurabi", "prologue_epilogue"]
+    },
+    {
+      "type": "Context",
+      "front": "Why was the Code of Hammurabi still being copied on clay tablets in Babylonian schools centuries after its composition?",
+      "back": "It was considered a literary classic, so parts of it continued to be copied in scribal schools across Babylon for centuries after Hammurabi's time, giving it an unusually long transmission history compared to other ANE codes.",
+      "context_logic": "Explains why the Code of Hammurabi is so well attested archaeologically compared to codes known mainly from single monuments or few tablets.",
+      "source": "Laws of Hammurabi",
+      "source_snippet": "This code was considered a classic. It thus continued to be copied for centuries after the time of its composition.",
+      "tags": ["Concept", "Unit_06", "Hammurabi", "scribal_transmission"]
+    },
+    {
+      "type": "Concept",
+      "front": "What do the 'rod and ring' symbolize in Mesopotamian royal ideology, and how does the king receive them?",
+      "back": "They are symbols of justice; Shamash, the god of justice, hands the rod and ring to the king, who then enacts on earth what Shamash ordains from heaven — legitimating the king's judicial authority as reflected on law-code steles.",
+      "context_logic": "Elaborates the Shamash-king relationship depicted on the Hammurabi stele, showing how divine sanction of justice was visually and ideologically expressed.",
+      "source": "",
+      "source_snippet": "Shamash – the god of justice, thus hands the road and the ring, the symbols of justice, to the king",
+      "tags": ["Concept", "Unit_06", "Shamash", "royal_ideology", "justice_symbols"]
+    },
+    {
+      "type": "Context",
+      "front": "Beyond issuing law collections, in what practical judicial role did the Mesopotamian king function?",
+      "back": "He served as the highest court of appeal in the land, personally involved even in detailed disputes (e.g., over ownership of a sheep or property), ensuring rulings were correct and that no one abused their position.",
+      "context_logic": "Shows that the king's justice-function operated in concrete legal practice, not only in the ideological framing of law collections.",
+      "source": "",
+      "source_snippet": "He is the highest appeal court in the land... he would make sure everything is correct, nobody is abusing their position",
+      "tags": ["Context", "Unit_06", "kingship", "court_of_appeal"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the Middle Assyrian Laws?",
+      "back": "An Akkadian-language ANE law collection probably composed during the fourteenth century BCE.",
+      "context_logic": "Continues the chronological survey of Akkadian law collections after Hammurabi.",
+      "source": "Middle Assyrian Laws",
+      "source_snippet": "This collection is written in Akkadian and was probably composed during the fourteenth century BCE.",
+      "tags": ["Concept", "Unit_06", "Middle_Assyrian_Laws"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How do the Neo-Babylonian Laws resemble the Laws of Eshnunna in terms of royal attribution?",
+      "back": "Like the Laws of Eshnunna, the Neo-Babylonian Laws (Akkadian, composed around 700 BCE) do not appear to be attributed to a specific king, unlike collections such as Hammurabi's that bear a named royal legislator.",
+      "context_logic": "Highlights that not all ANE law collections follow the royal-legislator pattern, an important nuance for the unit's typology.",
+      "source": "Neo-Babylonian Laws",
+      "source_snippet": "do not appear to be attributed to a specific king. They date to around 700 BCE.",
+      "tags": ["Concept", "Unit_06", "Neo-Babylonian_Laws"]
+    },
+    {
+      "type": "Context",
+      "front": "Where was the Hittite kingdom (Hatti) located, and when was its political and cultural peak?",
+      "back": "Hatti was located in Anatolia; its political and cultural peak occurred between the seventeenth and twelfth centuries BCE.",
+      "context_logic": "Introduces Hatti as the non-Mesopotamian source of ANE law for comparison with biblical law, since it had not been covered in earlier units.",
+      "source": "",
+      "source_snippet": "Hatti was located in Anatolia. Its political and cultural peak occurred between the seventeenth and twelfth centuries BCE.",
+      "tags": ["Context", "Unit_06", "Hatti", "Anatolia"]
+    },
+    {
+      "type": "Concept",
+      "front": "What language did the Hittites speak and write, and how does this set their law collection apart from the Mesopotamian ones?",
+      "back": "Hittite, an Indo-European language written in cuneiform script — unlike the Sumerian and Akkadian law collections from Mesopotamia, making Hittite Laws linguistically distinct within the ANE legal corpus.",
+      "context_logic": "Marks Hatti as culturally and linguistically separate from the Mesopotamian sphere, making its parallels to biblical law noteworthy despite no direct contact.",
+      "source": "",
+      "source_snippet": "they spoke and wrote Hittite, an Indo-European language written in cuneiform script",
+      "tags": ["Concept", "Unit_06", "Hittite_language", "Indo-European"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Did the Hittites have direct contact with Israel, and how does this bear on the affinities found between Hittite and biblical culture?",
+      "back": "No direct contact existed between Hatti and Israel during the biblical period, yet striking affinities exist between Hittite and biblical culture — most relevant to this course in the field of legislation (cultic and contract-literature parallels also exist but fall outside the course's scope).",
+      "context_logic": "Explains why Hittite law is a valid comparative source for biblical law despite the absence of documented historical contact.",
+      "source": "",
+      "source_snippet": "The Hittites had no direct contact with Israel during the biblical period. Yet several striking affinities exist",
+      "tags": ["Contrast", "Unit_06", "Hittite_biblical_parallels"]
+    },
+    {
+      "type": "Concept",
+      "front": "When were the Hittite Laws composed, and over what period were they copied?",
+      "back": "Probably composed during the sixteenth century BCE and then copied repeatedly through to the twelfth century BCE.",
+      "context_logic": "Completes the chronological profile of the Hittite Laws among the seven ANE law collections surveyed.",
+      "source": "Hittite Laws",
+      "source_snippet": "probably composed during the sixteenth century BCE and then copied repeatedly through to the twelfth century BCE",
+      "tags": ["Concept", "Unit_06", "Hittite_Laws", "transmission"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the seven major ancient Near Eastern law collections introduced as background for the comparative study of biblical law?",
+      "back": "Laws of Ur-Nammu, Laws of Lipit-Ishtar, Laws of Eshnunna, Code of Hammurabi, Middle Assyrian Laws, Neo-Babylonian Laws, and Hittite Laws — from Mesopotamia and Hatti.",
+      "context_logic": "Provides the full inventory of collections the unit will draw on for comparison with biblical law in subsequent lectures.",
+      "source": "",
+      "source_snippet": "We have briefly introduced seven important law collections from Mesopotamia and Hatti.",
+      "tags": ["Concept", "Unit_06", "law_collections_overview"]
+    }
+  ]
+}

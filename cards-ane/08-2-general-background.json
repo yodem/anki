@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "book": "Prophets / Mari & Neo-Assyrian prophecy",
+    "work": "Unit 08 — ANE & Biblical Prophecy",
+    "chapter": "8.2 Prophets and Prophecy in the ANE: A General Background",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "08 ANE & Biblical Prophecy",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What methods of divination were practiced in the ancient Near East, and which was most common?",
+      "back": "Diviners read stars, meteorological phenomena, land formations, oil poured on water, incense smoke, flowing water, and bird flight — but the most common method was extispicy, reading the internal organs (especially the liver) of a sacrificed lamb.",
+      "context_logic": "Establishes divination as the dominant, well-attested form of ANE 'future-knowledge' practice against which prophecy will be contrasted.",
+      "source": "",
+      "source_snippet": "the most common method was reading the internal organs of animals, primarily a lamb's liver",
+      "tags": ["Concept", "Unit_08", "divination", "extispicy", "ANE_religion"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why was divination regarded as a 'science' in Mesopotamia rather than a mystical gift?",
+      "back": "Divination was practiced by skilled professionals trained with detailed technical manuals; it followed learnable, systematic rules rather than spontaneous inspiration.",
+      "context_logic": "Sets up the key contrast developed later in the lecture: divination as a learned craft versus prophecy as an unlearned, spontaneous phenomenon.",
+      "source": "",
+      "source_snippet": "Divination was regarded as a science, and its practitioners were skillful professionals using detailed manuals",
+      "tags": ["Concept", "Unit_08", "divination", "profession", "manuals"]
+    },
+    {
+      "type": "Context",
+      "front": "What technical term did Babylonian liver-omen manuals use, and what does a sample entry predict from the liver's 'Paths'?",
+      "back": "The manuals use 'Paths' as a technical term for specific parts of the liver. One entry states that two parallel Paths signify 'a stable foundation, living in peace,' while a bent second Path signifies that unbrought weapons will attack the prince.",
+      "context_logic": "Illustrates the technical, manual-based precision of divination described in the paragraph — the model against which prophecy's spontaneity is later contrasted.",
+      "source": "",
+      "source_snippet": "If there are two Paths and they are drawn parallel: A stable foundation, living in peace",
+      "tags": ["Context", "Unit_08", "liver_omens", "Babylonian_divination"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Ezekiel 21:26 describe the king of Babylon doing at a crossroads before marching to war?",
+      "back": "The king performs divination to decide which road to take: he shakes arrows, consults teraphim (images), and inspects a liver.",
+      "context_logic": "Shows a biblical prophet, writing from within Babylon, accurately reporting Mesopotamian military divination practice from firsthand observation.",
+      "source": "Ezekiel 21:26",
+      "source_snippet": "He has shaken arrows, he consulted with images, he inspected the liver",
+      "tags": ["Verse", "Unit_08", "divination", "Ezekiel", "liver_reading"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How is Ezekiel 21:26's description of Babylonian liver-divination corroborated by archaeological evidence?",
+      "back": "Three-dimensional, inscribed clay liver-models used to train diviners have been found at several Mesopotamian sites, confirming that the liver-reading (extispicy) Ezekiel describes was a real, attested practice.",
+      "context_logic": "Demonstrates how ANE material culture can independently verify the accuracy of a biblical prophet's description of a foreign religious practice.",
+      "source": "Ezekiel 21:26",
+      "source_snippet": "attested also by three-dimensional inscribed liver-models found at several Mesopotamian sites",
+      "tags": ["Verse-Text Relation", "Unit_08", "Ezekiel", "liver_models", "archaeology"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Leviticus 19:26 legislate regarding divination, and what does this imply about Israelite awareness of the practice?",
+      "back": "Leviticus 19:26 forbids Israelites from practicing divination or soothsaying — the prohibition itself shows the Bible recognized divination as a real, known practice while rejecting it for Israel.",
+      "context_logic": "Shows that the Bible does not deny divination's reality but legislates against Israelite participation in it, distinguishing acknowledgment from endorsement.",
+      "source": "Leviticus 19:26",
+      "source_snippet": "You shall not practice divination or soothsaying",
+      "tags": ["Concept", "Unit_08", "Leviticus", "divination_prohibition"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How did ANE diviners differ from ANE prophets in training, social status, and manner of delivering their message?",
+      "back": "Diviners were trained professionals using manuals, often intimate with kings and serving in the royal court. Prophets had no comparable intellectual training, came from varied social classes, and delivered the god's words directly and spontaneously — typically in an ecstatic experience — often far from the palace, with their words then relayed to the king by officials.",
+      "context_logic": "This is the central definitional contrast of the lecture: it explains why prophecy and divination, though both 'predictive,' are fundamentally different institutions.",
+      "source": "",
+      "source_snippet": "The prophets of the ancient Near East did not consult manuals: they delivered the god's words directly and spontaneously",
+      "tags": ["Contrast", "Unit_08", "prophecy_vs_divination", "ecstatic_experience"]
+    },
+    {
+      "type": "Concept",
+      "front": "What two main Mesopotamian sites provide the most important textual evidence for ANE prophecy, and to which periods do they date?",
+      "back": "Mari (eighteenth century BCE) and Nineveh (largely seventh century BCE) supply the key texts that record actual prophecies, as distinct from administrative texts that merely mention a 'prophet' title.",
+      "context_logic": "Identifies the two textual corpora — Mari and Nineveh — that the rest of the unit will draw on for comparison with biblical prophecy.",
+      "source": "",
+      "source_snippet": "The prophecies from Mari date to the eighteenth century BCE, while those from Nineveh are much later, largely from the seventh century BCE",
+      "tags": ["Concept", "Unit_08", "Mari", "Nineveh", "sources"]
+    },
+    {
+      "type": "Context",
+      "front": "Why is the limited attestation of ANE prophecy (essentially Mari and Nineveh) significant when compared to divination?",
+      "back": "Divination is documented broadly across many regions and periods, whereas prophecy is attested only in a few sites and eras — suggesting prophecy was a more localized, less institutionally widespread phenomenon in Mesopotamia than divination.",
+      "context_logic": "Frames the scale/scope contrast between the two institutions, which becomes important later when comparing the centrality of prophecy in Israel versus Mesopotamia.",
+      "source": "",
+      "source_snippet": "The limited scope of prophecy's attestation is significant, especially compared to divination, which is known across many areas and periods",
+      "tags": ["Context", "Unit_08", "scope_of_prophecy", "divination_comparison"]
+    }
+  ]
+}

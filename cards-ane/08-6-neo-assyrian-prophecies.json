@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "book": "Prophets / Mari & Neo-Assyrian prophecy",
+    "work": "Unit 08 — ANE & Biblical Prophecy",
+    "chapter": "8.6 Neo-Assyrian Prophecies and the Bible",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "08 ANE & Biblical Prophecy",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "Why is Nineveh important for the study of Neo-Assyrian prophecy?",
+      "back": "Nineveh is the site of King Ashurbanipal's library — roughly 24,000 cuneiform tablets and the richest source of Akkadian literature — among which scholars identified seventh-century-BCE prophetic texts, alongside a few additional prophetic texts found elsewhere near Nineveh.",
+      "context_logic": "Establishes Nineveh, alongside Mari, as the second major textual source for ANE prophecy, several centuries later and from a different empire.",
+      "source": "",
+      "source_snippet": "the famous library of King Ashurbanipal was discovered — about twenty-four thousand cuneiform tablets",
+      "tags": ["Concept", "Unit_08", "Nineveh", "Ashurbanipal", "sources"]
+    },
+    {
+      "type": "Context",
+      "front": "How did Assyriologist Jon Taylor describe the nature of Neo-Assyrian prophetic communication?",
+      "back": "As two-way communication with the gods: a goddess sends messages to prophetesses, who put them into human words, write them on tablets, and send them to the Assyrian king — often as dramatic encouragement or warning about his reign.",
+      "context_logic": "Frames the basic mechanism of Neo-Assyrian prophecy (goddess to prophetess to king) that the following cards' examples illustrate.",
+      "source": "",
+      "source_snippet": "a goddess sends messages to prophetesses, who put them into human words, write them on tablets, and send them to the Assyrian king",
+      "tags": ["Context", "Unit_08", "Jon_Taylor", "prophetic_mechanism"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the general theme and tone of the Esarhaddon / Ishtar of Arbela Neo-Assyrian oracle?",
+      "back": "Ishtar of Arbela reassures King Esarhaddon not to fear, promising that his enemies will fall before him 'like ripe apples' and that she will go before and behind him in battle.",
+      "context_logic": "Provides the paradigmatic example of a Neo-Assyrian royal-welfare oracle, used throughout the unit to characterize this genre.",
+      "source": "",
+      "source_snippet": "Like ripe apples your enemies will continually roll before your feet",
+      "tags": ["Concept", "Unit_08", "Esarhaddon", "Ishtar_of_Arbela"]
+    },
+    {
+      "type": "Context",
+      "front": "Who is Ishtar of Arbela, and what does her role in this oracle reveal about local cult practice?",
+      "back": "She is a local embodiment of Ishtar, the major Mesopotamian goddess of fertility, love, and war; the oracle shows a local city-goddess cult delivering direct royal prophecy through female prophetic intermediaries.",
+      "context_logic": "Clarifies the theological/cultic identity behind the oracle's speaking voice, important for understanding Neo-Assyrian religion's structure.",
+      "source": "",
+      "source_snippet": "I am the great Lady, I am Ishtar of Arbela who casts your enemies before your feet",
+      "tags": ["Context", "Unit_08", "Ishtar", "Arbela"]
+    },
+    {
+      "type": "Context",
+      "front": "Who is named as the human speaker delivering the Ishtar of Arbela oracle to Esarhaddon?",
+      "back": "Issar-la-tashiyat, described as 'a woman from Arbela,' is explicitly named at the end of the oracle text as its human mouthpiece.",
+      "context_logic": "Shows that, unlike some anonymous prophetic reports, Neo-Assyrian oracle tablets often name the individual prophetess and her hometown.",
+      "source": "",
+      "source_snippet": "By the mouth of Issar-la-tashiyat, a woman from Arbela",
+      "tags": ["Context", "Unit_08", "Issar-la-tashiyat", "prophetess"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the literary form of the Neo-Assyrian prophecies differ from the Mari material, and why might this matter?",
+      "back": "Neo-Assyrian prophecies are prophetic texts in their own right — not officials' letters merely reporting a prophecy, as at Mari — which may mean they preserve wording closer to the original spoken prophecy than the paraphrased Mari letters do.",
+      "context_logic": "A key methodological point: the two corpora differ not only in date but in genre, affecting how directly each can be compared to biblical prophetic texts.",
+      "source": "",
+      "source_snippet": "this is not a letter reporting a prophecy but a prophetic text per se... the Assyrian prophecies are closer to their original formulation",
+      "tags": ["Contrast", "Unit_08", "Mari_vs_Nineveh", "textual_genre"]
+    },
+    {
+      "type": "Context",
+      "front": "What does the Arbela prophetess tablet (containing Esarhaddon's oracle) reveal about how these prophecies were archived?",
+      "back": "It belongs to a larger collection gathered on a single tablet recording several prophetesses' messages together with each one's name and hometown — a compendium of oracles sent to the king, evidently taken very seriously.",
+      "context_logic": "Shows a deliberate curatorial/archival practice around royal oracles, relevant to the later point about the canonical-like status of Neo-Assyrian prophecy.",
+      "source": "",
+      "source_snippet": "all gathered on a single tablet that records each prophetess's message together with her name and hometown",
+      "tags": ["Context", "Unit_08", "Arbela_compendium", "archiving"]
+    },
+    {
+      "type": "Concept",
+      "front": "What two types of tablets carried Neo-Assyrian prophecies, and what does this suggest about the tradition's status?",
+      "back": "Large tablets collecting several prophecies, and smaller tablets bearing a single prophecy each (likely drafts recording the prophet's spoken words). Only prophecies deemed important were then copied onto the larger, archived tablets — indicating the prophecies were treated as a valued religious legacy with a canonical-like status.",
+      "context_logic": "Sets up the direct comparison with the rabbinic principle about selective preservation of biblical prophecy.",
+      "source": "",
+      "source_snippet": "only those prophecies deemed important were then copied onto larger tablets and archived",
+      "tags": ["Concept", "Unit_08", "tablet_types", "canonical_status"]
+    },
+    {
+      "type": "Context",
+      "front": "What rabbinic tradition parallels the Neo-Assyrian practice of selectively archiving only certain prophecies?",
+      "back": "Babylonian Talmud Megillah 14a states that many prophets arose for Israel — double the number who left Egypt — but only a prophecy relevant for future generations was written down, while others were not.",
+      "context_logic": "Draws a direct rabbinic parallel to the Mesopotamian selective-archiving practice, showing both traditions distinguished 'lasting' from 'occasional' prophecy.",
+      "source": "Babylonian Talmud, Megillah 14a",
+      "source_snippet": "a prophecy which was relevant for future generations was written down, and that which was not relevant for future generations was not written down",
+      "tags": ["Context", "Unit_08", "Megillah_14a", "canon_formation"]
+    },
+    {
+      "type": "Concept",
+      "front": "What makes the 'Listen carefully, O Assyrians!' oracle unusual among Neo-Assyrian prophecies?",
+      "back": "It is addressed to the Assyrian people as a whole rather than only to the king — closer in address-form to biblical prophecy — though its content still concerns the king's victory and status.",
+      "context_logic": "Marks a partial convergence with biblical prophecy's frequent address to 'the people,' distinguishing this oracle from the typically king-directed Neo-Assyrian norm.",
+      "source": "",
+      "source_snippet": "[Lis]ten carefully, O Assyrians! [The king] has vanquished his [e]nemy!",
+      "tags": ["Concept", "Unit_08", "shulmu_oracle", "address_to_people"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is a shulmu oracle, and what is its Hebrew cognate?",
+      "back": "Shulmu is an Akkadian genre of Neo-Assyrian 'peace' oracle; the word shulmu is cognate with the Hebrew shalom.",
+      "context_logic": "Introduces the key linguistic/genre link (shulmu/shalom) that the unit will use extensively when comparing Mesopotamian and biblical 'peace prophecies.'",
+      "source": "",
+      "source_snippet": "This prophecy is classified as a peace oracle — in Akkadian, shulmu, a cognate of the Hebrew shalom",
+      "tags": ["Concept", "Unit_08", "shulmu", "shalom_cognate"]
+    },
+    {
+      "type": "Context",
+      "front": "What recurring themes appear across Neo-Assyrian shulmu and related unlabeled prophecies?",
+      "back": "Presenting the king as Ishtar's chosen son, promising the kingdom's stability, and sometimes depicting future cosmic harmony between heaven and earth — a motif also found in some biblical prophecies.",
+      "context_logic": "Summarizes the thematic range of the royal-welfare oracle genre, setting up later comparison with biblical cosmic-harmony imagery.",
+      "source": "",
+      "source_snippet": "presenting the king as Ishtar's elect son, promising the kingdom's stability, and sometimes depicting future cosmic harmony between heaven and earth",
+      "tags": ["Context", "Unit_08", "cosmic_harmony", "royal_ideology"]
+    }
+  ]
+}

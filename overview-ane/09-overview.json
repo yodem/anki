@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "book": "Proverbs / Instruction of Amenemope",
+    "work": "Unit 09 — Biblical Wisdom in ANE Context",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "09 Biblical Wisdom in ANE Context::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is the central thesis of this unit on biblical wisdom and its Ancient Near Eastern context?",
+      "back": "Because wisdom literature is addressed to individuals rather than to Israel as a collective and deals with pan-human concerns, it is structurally the most 'international' biblical genre — and the biblical collection 'Words of the Wise' (Prov 22:17-24:22) is a documented case of direct literary borrowing from a specific Egyptian text, the Instructions of Amenemope, not merely a shared cultural mood.",
+      "context_logic": "This is the unit's organizing claim: unlike law or prophecy (which are Israel-centered), wisdom's universalizing outlook is precisely what opens it to cross-cultural dependence, and this unit proves that with a single sustained case study.",
+      "source": "1 Kgs 4:9-12",
+      "tags": ["overview", "Unit_09", "thesis", "wisdom-literature"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does biblical wisdom literature differ from law, narrative, and prophecy in its openness to foreign influence?",
+      "back": "Wisdom addresses the individual, not the covenant community, and treats pan-human topics (proper conduct, theodicy, meaning of life) rather than Israel's unique relationship with God. This 'cosmopolitan' orientation is why the Bible itself associates wisdom with foreigners (non-Israelite sages in Prov 30:1, Job's foreign friends) and places even Solomon's wisdom in explicit competition with 'all the wisdom of Egypt' (1 Kgs 4:9-12).",
+      "context_logic": "Sets up why this unit, unlike others in the course, can identify a specific, traceable borrowing rather than a vaguer 'shared milieu' — students need this genre-level reasoning to explain why wisdom is the best test case for comparative method.",
+      "source": "Prov 30:1; 1 Kgs 4:9-12",
+      "tags": ["overview", "Unit_09", "genre", "comparative-method"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the two basic types of biblical wisdom, and which biblical books represent each?",
+      "back": "Practical wisdom gives concrete advice for daily conduct (Proverbs: diligence, social behavior, use of wealth). Contemplative wisdom grapples with philosophical problems like theodicy and the meaning of life (Job, Qohelet). The unit's comparative case study focuses on practical wisdom, since that is where the clearest Egyptian parallels lie.",
+      "context_logic": "Orients the whole unit: students must know which wisdom sub-genre is being compared to Egypt before diving into 'Words of the Wise' specifics.",
+      "source": "",
+      "tags": ["overview", "Unit_09", "genre", "practical-vs-contemplative"]
+    },
+    {
+      "type": "Contrast",
+      "front": "For biblical practical wisdom, why does the decisive comparative parallel come from Egypt rather than Mesopotamia, and why is that surprising?",
+      "back": "It is surprising because Egypt, as a non-Semitic culture, is generally far more removed from Israel linguistically and culturally than the Semitic-speaking Mesopotamian world — yet Egyptian instruction literature (royal advice from father to son on court behavior, table etiquette, and self-control) shows the closest thematic, structural, and even linguistic overlap with Proverbs, culminating in the direct dependence of 'Words of the Wise' on the Instructions of Amenemope.",
+      "context_logic": "A key 'so what': comparative closeness does not track linguistic/cultural proximity — genre and content can override that expectation, which is itself an important methodological lesson of the unit.",
+      "source": "",
+      "tags": ["overview", "Unit_09", "egypt", "comparative-method"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the 'Words of the Wise' and why was it exegetically enigmatic before 1923?",
+      "back": "It is a self-contained anthology in Proverbs 22:17-24:22, introduced by 'Incline your ear and hear the words of the wise' but never naming these wise men. For centuries several of its verses resisted explanation: the word šālîšîm in 22:20 (normally 'officers'/a measurement, meaningless here), the vague 'give answer to those who sent you' (22:21), and the unclear profession of the 'diligent man' who 'stands before kings' (22:29).",
+      "context_logic": "Establishes the puzzle the rest of the unit solves — students should be able to name these three cruxes as the motivating evidence for the Amenemope connection.",
+      "source": "Prov 22:17, 22:20-21, 22:29",
+      "tags": ["overview", "Unit_09", "words-of-the-wise", "exegetical-crux"]
+    },
+    {
+      "type": "Argument",
+      "front": "How did the 1923 discovery of the Instructions of Amenemope resolve the 'thirty' (šālîšîm) crux in Proverbs 22:20?",
+      "back": "Amenemope 27:7-9 explicitly says 'look to these thirty chapters' and the Egyptian work indeed has thirty chapters. This showed the Hebrew consonants should be revocalized from šālîšîm ('officers') to šĕlōšîm ('thirty'), meaning the biblical collection was itself organized as (or modeled on) a set of thirty sayings — even though the Hebrew collection is much shorter than its Egyptian model, so the parallel is about the number of units, not their length.",
+      "context_logic": "The single clearest proof-of-concept for how comparative ANE material solves a real textual/philological crux — a favorite exam example because it shows method, not just content.",
+      "source": "Prov 22:20; Amenemope 27:7-9",
+      "tags": ["overview", "Unit_09", "amenemope", "exegesis", "shelishim"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the strongest single piece of evidence for the direction of borrowing between Proverbs and Amenemope, and why does it matter?",
+      "back": "Scholarly consensus holds the Hebrew scribe borrowed from the Egyptian text, not vice versa, chiefly because (1) the Hebrew wording is obscure/enigmatic on its own and only makes sense in light of the Egyptian source, and (2) the biblical passage contains distinctly Egyptian motifs — most strikingly, wisdom 'resting in the belly' (Prov 22:18b) rather than the heart, matching Amenemope's belly-as-seat-of-wisdom idiom but foreign to normal Hebrew phraseology.",
+      "context_logic": "This is the unit's central methodological/scholarly claim about direction of influence — a near-guaranteed exam question, since it requires citing concrete internal evidence rather than asserting borrowing by fiat.",
+      "source": "Prov 22:18b; Amenemope 3:13",
+      "tags": ["overview", "Unit_09", "direction-of-borrowing", "belly-metaphor"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the main documented parallels between 'Words of the Wise' and Amenemope, and what do they show collectively?",
+      "back": "Parallel passages include: warnings against robbing the poor (Prov 22:22-23 / Amenemope 4:4-5); against moving boundary markers (Prov 22:28, 23:10-11 / Amenemope 7:19, 8:9-17); table etiquette with officials (Prov 23:1-3 / Amenemope 23:13-18); wealth 'flying away' on wings (Prov 23:4-5 / Amenemope 9:10-10:4); and the vomiting image for eating a stingy man's food (Prov 23:6-7 / Amenemope 14:15-17). Collectively, nearly every verse in the collection's opening section has an Egyptian counterpart — a density and specificity of correspondence that scholars agree indicates direct literary dependence, not coincidental cultural overlap.",
+      "context_logic": "Students need the parallel set as a whole (not memorized individually — that's covered by granular cards) to grasp why 'coincidence' is not a live alternative explanation.",
+      "source": "Prov 22:22-23, 22:28, 23:1-3, 23:4-5, 23:6-7, 23:10-11; Amenemope 4:4-5, 7:19, 8:9-17, 9:10-10:4, 14:15-17, 23:13-18",
+      "tags": ["overview", "Unit_09", "parallels", "amenemope"]
+    },
+    {
+      "type": "Argument",
+      "front": "How does the Amenemope parallel clarify the professional setting behind Proverbs 22:21 and 22:29?",
+      "back": "Amenemope 1:5-6 ('to bring back a message to the one who sends it') identifies the addressee of the Hebrew instruction as a royal envoy/messenger being trained for loyal reporting, explaining 'to give answer to those who sent you' (Prov 22:21). Amenemope 27:16-17 ('the scribe adept in his office... worthy to be a courtier') similarly identifies the 'diligent man' who 'stands before kings' (Prov 22:29) as a well-trained scribe attaining palace position — both cruxes resolved by locating the sayings in ANE scribal/diplomatic training culture.",
+      "context_logic": "Shows the exegetical payoff of comparative work concretely: obscure verses become sociologically legible once situated in the shared ANE institution of scribal/envoy training.",
+      "source": "Prov 22:21, 22:29; Amenemope 1:5-6, 27:16-17",
+      "tags": ["overview", "Unit_09", "exegesis", "scribal-training"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Despite heavy borrowing, what deliberate changes did the Israelite editor make to the Amenemope material, and what do they reveal?",
+      "back": "The editor replaced Egyptian deities with God, swapped the Nile-associated goose for the native eagle in the fleeting-wealth image (Prov 23:4-5 vs. Amenemope 9:10-10:4), and — most theologically significant — reframed the boundary-stone warning's rationale using the distinctively biblical concept of the go'el ('redeemer'): God personally acts as the strong kinsman-redeemer defending orphans' land rights (Prov 22:28, 23:10-11), reflecting Levitical land-tenure theology absent from the more generic Egyptian original (Amenemope 7:19, 8:9-17).",
+      "context_logic": "This is the required 'similarity AND key difference' card: it shows borrowing was real but selective, and that the differences are where distinctive Israelite theology surfaces — essential for any exam question asking 'what's uniquely biblical here.'",
+      "source": "Prov 22:28, 23:4-5, 23:10-11; Amenemope 7:19, 8:9-17, 9:10-10:4",
+      "tags": ["overview", "Unit_09", "adaptation", "goel", "theology"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the biblical editor's attitude toward the borrowed Egyptian wisdom material differ from other cases of biblical adaptation of ANE sources seen in this course?",
+      "back": "Unlike other cases in the course where biblical writers critically rework or polemically 'correct' foreign material (e.g., creation or flood traditions), here the editor shows no critical or censuring stance toward Amenemope. He treats borrowing as a natural, acceptable convention of the wisdom genre, making only minor adaptations (divine names, local fauna, theological rationale) while leaving the great majority of content untouched.",
+      "context_logic": "A comparative-method takeaway that spans the whole course: wisdom literature's mode of engaging foreign material (uncritical adoption) contrasts with other genres' more polemical stance, and students are expected to be able to state this course-level contrast.",
+      "source": "",
+      "tags": ["overview", "Unit_09", "method", "editorial-attitude", "comparative-method"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is the exegetical significance of identifying at least one of the anonymous 'wise men' of Proverbs 22:17 as Amenemope himself?",
+      "back": "It converts the collection's authorship from an unsolvable mystery into a documented literary-historical fact: the Hebrew 'words of the wise' are, in substantial part, a translated and theologically adapted version of a known Egyptian didactic text, transforming 'Words of the Wise' from an isolated puzzle into the paradigm case for how ANE comparative philology directly repairs biblical exegesis.",
+      "context_logic": "Ties together the unit's exegetical payoff with its broader methodological lesson — the 'so what' that a student should be able to articulate in one sentence for an exam.",
+      "source": "Prov 22:17",
+      "tags": ["overview", "Unit_09", "exam-focus", "authorship"]
+    },
+    {
+      "type": "Concept",
+      "front": "What should a student remember as the exam-level takeaway of Unit 9 as a whole?",
+      "back": "Wisdom literature's universal, individual-oriented character makes it uniquely receptive to foreign influence; the 'Words of the Wise' (Prov 22:17-24:22) is a proven case of direct literary dependence on the Egyptian Instructions of Amenemope (not mere typological resemblance); the Hebrew scribe borrowed from Egypt (shown by obscure Hebrew phrasing and Egyptian motifs like the 'belly'); and this borrowing was adapted, not censured — the editor freely Israelitized details (God, the eagle, the go'el rationale) while treating cross-cultural wisdom-sharing itself as legitimate.",
+      "context_logic": "Consolidated exam-ready summary tying thesis, evidence, direction-of-borrowing, and editorial attitude into one memorizable statement.",
+      "source": "",
+      "tags": ["overview", "Unit_09", "exam-focus", "summary"]
+    }
+  ]
+}

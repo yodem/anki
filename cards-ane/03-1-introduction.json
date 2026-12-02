@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "book": "Genesis 6–9 / Atrahasis, Gilgamesh XI",
+    "work": "Unit 03 — Biblical Flood Story",
+    "chapter": "3.1 Introduction",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "03 Biblical Flood Story",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Contrast",
+      "front": "How does the nature of the parallel between the biblical flood story and Mesopotamian literature differ from the parallels seen earlier for the biblical creation story?",
+      "back": "The creation-story parallels were mainly indirect — pointing to a shared ancient Near Eastern background or similar ideas, not direct literary dependence. The flood story is different: it is one of the classic cases of a direct, close, and clear literary parallel between the Bible and Mesopotamian literature.",
+      "context_logic": "Sets up the whole unit: the flood story is treated as a stronger case for literary contact than creation, raising the question of direction and timing of borrowing addressed later in the unit.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_03", "flood-story", "comparative-method"]
+    },
+    {
+      "type": "Context",
+      "front": "Who discovered the first Mesopotamian flood parallel, and how?",
+      "back": "George Smith, a British Museum employee (originally a printing-house worker who studied cuneiform in his lunch breaks), reassembled tablets in 1872 and found a flood narrative attached to a figure he first knew as 'Izdua' — later identified as Gilgamesh — bearing striking similarity to the biblical flood story.",
+      "context_logic": "Establishes the discovery that first proved a cuneiform parallel to the biblical flood existed, launching the field's comparative study of the flood tradition.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_03", "George_Smith", "Gilgamesh"]
+    },
+    {
+      "type": "Context",
+      "front": "What made Smith's 1872 announcement of the Mesopotamian flood story historically unique?",
+      "back": "He unveiled it in a London lecture to the Society for Biblical Archeology attended by both the Archbishop of Canterbury and the sitting Prime Minister — the only time a sitting British PM has attended an Assyriological lecture — and it made front pages worldwide.",
+      "context_logic": "Illustrates how sensational the discovery of a direct Mesopotamian/biblical literary parallel was to 19th-century audiences, underscoring the significance of the flood story as a test case for biblical-ANE contact.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_03", "George_Smith", "history-of-scholarship"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the two most important Mesopotamian sources for the flood story, and what does each cover?",
+      "back": "Atrahasis, which narrates from the creation of humankind through the flood, and the Epic of Gilgamesh, whose hero Gilgamesh meets Ut-napishtim — the flood's sole survivor — who narrates the flood story to him as part of Gilgamesh's quest for eternal life.",
+      "context_logic": "These are the two central texts the rest of the unit will draw on for detailed comparison with Genesis 6–9.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_03", "Atrahasis", "Gilgamesh"]
+    },
+    {
+      "type": "Concept",
+      "front": "In the Epic of Gilgamesh, why does Ut-napishtim tell Gilgamesh the flood story?",
+      "back": "Ut-napishtim is the only human who survived the primeval flood; Gilgamesh, searching for eternal life, meets him, and Ut-napishtim narrates the flood and his own survival as the explanation for how he alone became immortal.",
+      "context_logic": "Frames the flood narrative as embedded within the larger quest-for-immortality plot of Gilgamesh, distinct from its more direct presentation in Atrahasis.",
+      "source": "Gilgamesh XI",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_03", "Gilgamesh", "Utnapishtim"]
+    },
+    {
+      "type": "Concept",
+      "front": "Besides Atrahasis and Gilgamesh, what other Mesopotamian sources mention the flood?",
+      "back": "Two recently discovered texts — the 'Ark Tablet' and a flood fragment from Ugarit — plus brief allusions elsewhere, such as the Sumerian King List, which divides royal dynasties into those ruling 'before the flood' and 'after the flood.'",
+      "context_logic": "Shows the flood tradition was widespread across Mesopotamian literature, not confined to the two canonical epics, strengthening the case that it was a deeply rooted Mesopotamian tradition.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_03", "Sumerian_King_List", "Ark_Tablet"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the Sumerian King List's 'before the flood / after the flood' division of dynasties compare to Genesis's genealogies?",
+      "back": "It parallels Genesis's structure of two genealogical lists framing the flood: ten generations before the flood (Genesis 5) and ten generations after it (Genesis 11).",
+      "context_logic": "A structural rather than narrative parallel — shows the flood functioning as a chronological hinge-point in both literary traditions' accounts of early humanity.",
+      "source": "Genesis 5; Genesis 11",
+      "source_snippet": "before the flood... after the flood",
+      "tags": ["Contrast", "Unit_03", "Sumerian_King_List", "genealogies"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why is the Sumerian King List not discussed further in this course despite mentioning the flood?",
+      "back": "It only mentions the flood in passing while listing royal dynasties; it does not describe or narrate the flood event itself, so it offers no narrative content for detailed comparison.",
+      "context_logic": "Clarifies the course's methodological criterion for source selection — narrative detail, not mere allusion — which is why Atrahasis and Gilgamesh receive the bulk of attention.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_03", "Sumerian_King_List", "methodology"]
+    }
+  ]
+}

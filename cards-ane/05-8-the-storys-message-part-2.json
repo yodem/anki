@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "book": "Genesis 11 / Mesopotamian ziggurats",
+    "work": "Unit 05 — Tower of Babel",
+    "chapter": "5.8 The Story's Message Part 2",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "05 Tower of Babel",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Contrast",
+      "front": "What alternative to Cassuto's satirical reading do some scholars propose for the choice of Babylon as the story's setting?",
+      "back": "That Babylon's role is not a specific anti-Babylonian bias but reflects its status as the archetypal symbol of civilization, so the story critiques human arrogance in general rather than the Babylonians specifically.",
+      "context_logic": "Directly contrasts this lecture's universalist reading with Cassuto's satirical reading from the previous lecture.",
+      "source": "",
+      "source_snippet": "the choice of Babylon...does not indicate any specific bias against Babylon",
+      "tags": ["Contrast", "Unit_05", "universalist_reading", "cassuto_contrast"]
+    },
+    {
+      "type": "Context",
+      "front": "How does the universalist reading connect the Tower of Babel story to its literary context in Genesis 1-11?",
+      "back": "The tower episode concludes a series of primeval stories (including creation and flood) whose focus is universal rather than national, supporting a reading of the tower story as a critique of humanity at large rather than of Babylon specifically.",
+      "context_logic": "Grounds the universalist reading in the story's placement within the broader primeval history unit introduced in lecture 5.1.",
+      "source": "",
+      "source_snippet": "the tower episode is the conclusion of a series of primeval stories...The focus of this prehistory...is universal, not national",
+      "tags": ["Context", "Unit_05", "universalist_reading", "genesis_1-11"]
+    },
+    {
+      "type": "Verse",
+      "front": "What phrases in Genesis 11 signal a universal rather than national scope for the story, according to the universalist reading?",
+      "back": "The narrative refers to 'the whole earth,' and describes the builders as 'the children of men' (not 'the Babylonians'), with language confusion and scattering affecting 'the whole earth.'",
+      "context_logic": "Cites the specific textual evidence used to argue the story targets humanity, not one nation.",
+      "source": "Genesis 11",
+      "source_snippet": "which the children of men had built",
+      "tags": ["Verse", "Unit_05", "universalist_reading", "genesis_11"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does the phrase 'which the children of men had built' (rather than 'the Babylonians') matter for interpreting the story's target?",
+      "back": "It indicates the narrative's critique is aimed at humanity as a whole, not at a specific nation, reinforcing a universalist rather than anti-Babylonian reading.",
+      "context_logic": "Draws out the interpretive significance of a specific word choice in the narrative.",
+      "source": "Genesis 11",
+      "source_snippet": "not that 'which the Babylonians had built'",
+      "tags": ["Concept", "Unit_05", "universalist_reading", "genesis_11"]
+    },
+    {
+      "type": "Context",
+      "front": "According to the universalist reading, why is Babylon nonetheless the 'best setting' for this story even though it is not the specific target of criticism?",
+      "back": "Babylon was the legendary seat of one of the most powerful ancient civilizations, making it the fitting stage for a story warning against the dangers of unbounded human ambition.",
+      "context_logic": "Explains why Babylon is chosen as setting under this reading despite not being singled out for polemic.",
+      "source": "",
+      "source_snippet": "the legendary seat of one of the most powerful cultures of the ancient world",
+      "tags": ["Context", "Unit_05", "universalist_reading", "babylon"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Claus Westermann argue about why the Tower of Babel story is set specifically in Babylon/Shinar?",
+      "back": "Westermann argues the localization in one of the great empires was necessary because the gigantic buildings there — the huge towers of Mesopotamia, especially Babylon — were well known to Israel.",
+      "context_logic": "Presents a leading modern Genesis scholar's version of the universalist/neutral-setting argument.",
+      "source": "C. Westermann, Genesis 1-11: A Commentary, trans. J.J. Scullion, London 1984, pp. 541-542",
+      "source_snippet": "Such a localization in one of the great empires was necessary because the gigantic buildings there were well known",
+      "tags": ["Concept", "Unit_05", "westermann", "universalist_reading"]
+    },
+    {
+      "type": "Concept",
+      "front": "Who does Westermann identify as the true subject of the Tower of Babel narrative?",
+      "back": "'The sons of man,' i.e., humankind in general — Westermann calls it 'the story of a primeval event,' not a story targeting one nation.",
+      "context_logic": "Identifies Westermann's precise claim about the narrative's universal subject matter.",
+      "source": "C. Westermann, Genesis 1-11: A Commentary, pp. 541-542",
+      "source_snippet": "the subject of this narrative is 'the sons of man,' i.e., humankind",
+      "tags": ["Concept", "Unit_05", "westermann", "universalist_reading"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does Westermann's reading diverge from Cassuto's satirical interpretation?",
+      "back": "Where Cassuto reads the story as mocking Babylonian pride specifically, Westermann treats Babylon merely as the well-known, fitting setting for a universal story about humankind, without specific anti-Babylonian animus.",
+      "context_logic": "Directly contrasts the two named scholarly positions discussed across lectures 5.7 and 5.8.",
+      "source": "",
+      "source_snippet": "Such a localization in one of the great empires was necessary because the gigantic buildings there were well known",
+      "tags": ["Contrast", "Unit_05", "westermann", "cassuto_contrast"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the 'neutral' universalist reading interpret the Mesopotamian building-technology details, in contrast to Cassuto's mocking reading?",
+      "back": "It treats them as casual, informative narration about real Mesopotamian achievements, told with 'tones of wonder and warning' about human technology and ambition, rather than scorn for Babylonian inferiority.",
+      "context_logic": "Applies the universalist/neutral reading specifically to the building-technology material covered in lectures 5.2-5.3.",
+      "source": "",
+      "source_snippet": "the story rings with tones of wonder and warning",
+      "tags": ["Contrast", "Unit_05", "universalist_reading", "building_technology"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the universalist reading reinterpret the Babylon name-etymology differently from Cassuto's mocking interpretation?",
+      "back": "It sees the etymology not as mockery but as describing how Babylon was reduced from a symbol of power to a symbol of God's triumph over human arrogance — a religious protest against hubris rather than ridicule of Babylonian technology.",
+      "context_logic": "Applies the universalist/neutral reading to the name-etymology material from lecture 5.6, completing the contrast with Cassuto across both major comparative threads.",
+      "source": "",
+      "source_snippet": "reduced from a symbol of power to a symbol of God's triumph over human arrogance",
+      "tags": ["Contrast", "Unit_05", "universalist_reading", "babel_wordplay"]
+    }
+  ]
+}

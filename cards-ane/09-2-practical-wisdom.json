@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "book": "Proverbs / Instruction of Amenemope",
+    "work": "Unit 09 — Biblical Wisdom in ANE Context",
+    "chapter": "9.2 Biblical and Egyptian Practical Wisdom",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "09 Biblical Wisdom in ANE Context",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "In which ancient Near Eastern languages/cultures are proverb collections similar to the biblical Book of Proverbs known?",
+      "back": "Sumerian, Akkadian, Egyptian, and Aramaic — and contemplative wisdom compositions resembling Job and Qohelet have also been found among these traditions.",
+      "context_logic": "Surveys the broader comparative landscape before the lecture narrows to Egyptian proverb collections specifically.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Comparative_Method", "Wisdom_Literature"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why is it notable that the most significant parallels to biblical practical wisdom come from Egypt rather than Mesopotamia?",
+      "back": "Egypt is a non-Semitic culture whose literary and cultural legacy is generally far removed from Israel's, making the closeness of the Egyptian parallels an exceptional case rather than the expected pattern (which would favor Israel's fellow Semitic neighbors, e.g. Mesopotamia).",
+      "context_logic": "Highlights why the Egyptian connection is scholarly noteworthy and sets up the unit's focus on Egyptian rather than Mesopotamian wisdom.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Egyptian_Wisdom", "Comparative_Method"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the typical literary framing of Egyptian wisdom instructions?",
+      "back": "They are usually presented as the good advice of a king to his son, composed and transmitted as sapiential instruction collections throughout Egyptian history.",
+      "context_logic": "Establishes the genre convention of Egyptian instruction literature, directly relevant to how Amenemope (studied in later lectures) is framed.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Egyptian_Wisdom"]
+    },
+    {
+      "type": "Context",
+      "front": "What specific topics do Egyptian wisdom instructions share with biblical Proverbs?",
+      "back": "How to behave in the royal court, proper table etiquette, and keeping distance from one's enemies.",
+      "context_logic": "Identifies the concrete topical overlap that grounds the comparative study, previewing themes (table etiquette, etc.) explored in detail in lecture 9.4.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_09", "Egyptian_Wisdom", "Practical_Wisdom"]
+    },
+    {
+      "type": "Concept",
+      "front": "What shared underlying agenda and values do the Egyptian and biblical wisdom traditions have in common?",
+      "back": "Both seek to educate the younger generation toward success in life, and both recommend integrity and decency on utilitarian (practical-benefit) grounds rather than purely religious grounds.",
+      "context_logic": "Explains the functional/ideological similarity beneath the topical parallels, part of the case for a genuine historical-literary connection.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Egyptian_Wisdom", "Practical_Wisdom"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the Hebrew idiom ḥadrei beten (\"chambers of the belly\") mean, and why is it unusual in biblical phraseology?",
+      "back": "It refers to the seat of thought and consciousness, but it is foreign to typical biblical usage, which normally assigns consciousness to the heart rather than the belly.",
+      "context_logic": "A linguistic case study used as evidence of Egyptian influence on Proverbs, since Egyptian tradition located wisdom in the belly.",
+      "source": "",
+      "source_snippet": "chambers of the belly",
+      "tags": ["Concept", "Unit_09", "Belly_Metaphor", "Egyptian_Wisdom"]
+    },
+    {
+      "type": "Verse",
+      "front": "How does 1 Kings 4:10 reinforce the Bible's own view of Egypt as a center of wisdom?",
+      "back": "\"Solomon's wisdom surpassed the wisdom of all the people of the east and all the wisdom of Egypt\" — the Bible explicitly names Egypt as a benchmark for wisdom.",
+      "context_logic": "Biblical self-testimony cited alongside the ḥadrei beten idiom as support for genuine Egyptian influence on Israelite wisdom.",
+      "source": "1 Kings 4:10",
+      "source_snippet": "the wisdom of all the people of the east and all the wisdom of Egypt",
+      "tags": ["Verse", "Unit_09", "Egyptian_Wisdom", "Solomon"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the Egyptian belief that wisdom arises from the belly (rather than the heart) explain the ḥadrei beten idiom in Proverbs?",
+      "back": "Because Egyptian tradition located the seat of wisdom in the belly, the otherwise anomalous \"chambers of the belly\" phrase in Proverbs probably reflects direct Egyptian wisdom influence on Hebrew idiom.",
+      "context_logic": "Connects a specific linguistic anomaly in the biblical text to Egyptian conceptual background, modeling the kind of evidence used throughout the unit to argue for Egyptian influence.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Verse-Text_Relation", "Unit_09", "Belly_Metaphor", "Egyptian_Wisdom"]
+    }
+  ]
+}

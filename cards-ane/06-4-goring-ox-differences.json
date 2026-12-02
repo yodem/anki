@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "book": "Exodus (Covenant Code) / Laws of Hammurabi",
+    "work": "Unit 06 — Biblical Law I",
+    "chapter": "6.4 Mesopotamian and Biblical Goring Ox Laws — Differences",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "06 Biblical Law I",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "Given that the biblical goring-ox law (Exod 21:28-32, 35-36) closely parallels the Code of Hammurabi (LH §250-252) and the Laws of Eshnunna in structure, style, and legal principle, what question does this parallel raise for comparative study?",
+      "back": "Whether the Bible, in adopting shared ancient Near Eastern legal material, also adapted it to reflect its own distinct worldview — i.e., that close correspondence in form does not preclude meaningful differences in content and underlying values.",
+      "context_logic": "Frames the analytic move of the lecture: having established similarity in 6.3, the comparison now turns to divergence, which is where a legal system's distinctive theology/ideology becomes visible.",
+      "source": "Exodus 21:28-32; Exodus 21:35-36; Laws of Hammurabi §250-252",
+      "source_snippet": "does it also adjust this material to its particular worldview?",
+      "tags": ["Context", "Unit_06", "goring_ox", "comparative_method", "Covenant_Code"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the Code of Hammurabi's punishment for the owner of a 'warned' (habitually goring) ox that kills a person (LH §251) differ from the Bible's punishment for the same case (Exod 21:29-30)?",
+      "back": "LH §251 imposes a fixed monetary payment: the owner must give 30 shekels of silver. Exodus 21:29-30 instead sentences the owner to death, though this may be mitigated in practice if a ransom (kofer) is 'laid upon him,' in which case he pays that amount to redeem his life instead of being executed.",
+      "context_logic": "Illustrates that while both legal systems agree the negligent owner bears responsibility, the Bible frames the liability as a capital offense commutable to payment, whereas Hammurabi's law treats it as a straightforward monetary fine — reflecting a different conception of human life's legal value.",
+      "source": "Laws of Hammurabi §251; Exodus 21:29-30",
+      "source_snippet": "The ox shall be stoned and its owner, too, shall be put to death",
+      "tags": ["Contrast", "Unit_06", "goring_ox", "Laws_of_Hammurabi", "capital_punishment"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Exodus 21:29-30 state about the punishment of the owner of a warned ox that gores someone to death?",
+      "back": "The ox is to be stoned, and its owner is also to be put to death; however, if a ransom (kofer) is imposed on him, he may pay it to redeem his life instead of being executed.",
+      "context_logic": "Establishes the primary biblical text underlying the first difference discussed — the death penalty for the negligent owner, mitigated by ransom.",
+      "source": "Exodus 21:29-30",
+      "source_snippet": "If ransom is laid upon him, he must pay for the redemption of his life",
+      "tags": ["Verse", "Unit_06", "goring_ox", "Covenant_Code", "ransom"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the ransom (kofer) clause in Exodus 21:30 relate the biblical law's practical outcome to the Code of Hammurabi's monetary penalty in LH §251, despite their differing legal frameworks?",
+      "back": "Although the Bible formally sentences the negligent owner to death rather than imposing a fine as Hammurabi's code does, the ransom option allows the death sentence to be commuted to a monetary payment in practice — so the real-world result can converge with Hammurabi's fixed-fine approach even though the two legal systems frame the owner's liability in fundamentally different terms (capital vs. civil/monetary).",
+      "context_logic": "Shows how a close reading of the verse against the Mesopotamian parallel reveals that the difference is as much about legal ideology (life as inherently forfeit vs. a price schedule) as about actual practice.",
+      "source": "Exodus 21:29-30; Laws of Hammurabi §251",
+      "source_snippet": "he must pay for the redemption of his life whatever is laid upon him",
+      "tags": ["Verse-Text_Relation", "Unit_06", "goring_ox", "ransom", "Laws_of_Hammurabi"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the Bible's treatment of the ox itself in a fatal goring case differ from that of the Code of Hammurabi?",
+      "back": "The Bible (Exod 21:28-29) requires that the ox be stoned in every case of a fatal goring — whether the ox was previously 'innocent' (no history of goring) or 'warned' — regardless of the owner's degree of culpability. The Code of Hammurabi, by contrast, holds only the human owner liable and does not treat the ox as a legal 'party' to the case at all.",
+      "context_logic": "Highlights a distinctly biblical legal concept — that the animal itself bears a form of culpability and must be executed — which has no counterpart in the Mesopotamian sources' purely owner-centered liability scheme.",
+      "source": "Exodus 21:28-29; Laws of Hammurabi §250-252",
+      "source_snippet": "the ox itself is not treated as a 'party' in the dispute at all",
+      "tags": ["Contrast", "Unit_06", "goring_ox", "Laws_of_Hammurabi", "animal_liability"]
+    },
+    {
+      "type": "Concept",
+      "front": "Beyond stoning the ox, what additional biblical requirement in Exodus 21:28 has no parallel in the Mesopotamian goring-ox laws?",
+      "back": "The Bible explicitly prohibits eating the meat of the stoned ox — a stipulation absent from the Code of Hammurabi, which does not treat the ox as culpable at all and therefore has no comparable rule.",
+      "context_logic": "Reinforces that in biblical law the ox itself is invested with a kind of legal/moral status (subject to execution and to a consumption taboo), a concept foreign to the Mesopotamian legal logic where only the human owner is liable.",
+      "source": "Exodus 21:28",
+      "source_snippet": "the stoned ox must not be eaten",
+      "tags": ["Concept", "Unit_06", "goring_ox", "Covenant_Code", "animal_liability"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the Code of Hammurabi's identification of the victim in the warned-ox case (LH §251) differ from the Bible's treatment of the same issue (Exod 21:31)?",
+      "back": "LH §251 defines the victim only as 'a member of the awīlu-class' (a term for a free/full legal-status person) without further clarification of who qualifies. Exodus 21:31 adds an explicit specification absent from Hammurabi: the same rule applies even if the victim is a minor, male or female.",
+      "context_logic": "Identifies a clear biblical addition to the shared legal material — the Bible makes explicit what Hammurabi leaves undefined, extending protection unambiguously to minors of either sex.",
+      "source": "Laws of Hammurabi §251; Exodus 21:31",
+      "source_snippet": "if it gores a minor, male or female, [the owner] shall be dealt with according to the same rule",
+      "tags": ["Contrast", "Unit_06", "goring_ox", "Laws_of_Hammurabi", "legal_status"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Exodus 21:31 add to the warned-ox law regarding the victim's identity?",
+      "back": "It specifies that if the warned ox gores a minor — whether male or female — the owner is dealt with according to the same rule as in the case of an adult victim.",
+      "context_logic": "Provides the exact biblical addition being analyzed as the third difference from the Mesopotamian parallels; its wording is the basis for the scholarly question of why such clarification was deemed necessary.",
+      "source": "Exodus 21:31",
+      "source_snippet": "if it gores a minor, male or female, [the owner] shall be dealt with according to the same rule",
+      "tags": ["Verse", "Unit_06", "goring_ox", "Covenant_Code", "minors"]
+    },
+    {
+      "type": "Concept",
+      "front": "What open interpretive question does the biblical addition specifying minors as victims (Exod 21:31) raise, which the lecture leaves for further discussion?",
+      "back": "Since it might seem self-evident that the same rule would apply to a minor victim, the question is why the Bible found it necessary to state this explicitly at all, and what this addition contributes beyond what is already implied by the general law — a question to be addressed together with the other two differences in a subsequent lecture.",
+      "context_logic": "Marks the transition point in the source material: the third difference is presented but its full significance is deliberately left unresolved, flagged as an unanswered interpretive problem rather than asserted as settled.",
+      "source": "Exodus 21:31",
+      "source_snippet": "what does the addition contribute to what has already been stated?",
+      "tags": ["Concept", "Unit_06", "goring_ox", "minors", "open_question"]
+    }
+  ]
+}

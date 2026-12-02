@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "book": "Exodus (Covenant Code) / Laws of Hammurabi",
+    "work": "Unit 06 — Biblical Law I",
+    "chapter": "6.5 The Goring Ox Laws and Greenberg's Theory (Part 1)",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "06 Biblical Law I",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What did Moshe Greenberg argue, in his 1980s articles, about the source of differences between Israelite and Mesopotamian law?",
+      "back": "Greenberg argued that the divergences are not incidental but stem from a fundamentally different conception of law itself: its source (human king vs. God) and the value placed on human life.",
+      "context_logic": "Sets up Greenberg's overarching thesis, which the rest of the lecture uses to explain specific differences in the goring-ox laws.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_06", "Greenberg", "biblical_law_theory"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to Greenberg, who holds legislative authority in Mesopotamian law versus biblical law?",
+      "back": "In Mesopotamia, the king is the legislative authority; in the Bible, God alone is the legislator — no Israelite king is said to have authored a law code.",
+      "context_logic": "This is the structural premise from which Greenberg derives all the other differences between the two legal systems.",
+      "source": "",
+      "source_snippet": "The only legislator the Bible knows of is God",
+      "tags": ["Concept", "Unit_06", "Greenberg", "divine_legislation"]
+    },
+    {
+      "type": "Concept",
+      "front": "Per Greenberg, what effect does the exclusively divine authorship of biblical law have on how offenses are classified?",
+      "back": "It turns crimes into sins — violations of God's will — because the entire normative realm, in both law and morality, belongs to God alone, who is directly involved as legislator and sovereign.",
+      "context_logic": "Explains why biblical law fuses legal and religious/moral categories, unlike Mesopotamian law where the king's code exists alongside separate religious norms.",
+      "source": "",
+      "source_snippet": "The effect of this divine authorship of all law is to make crimes sins",
+      "tags": ["Concept", "Unit_06", "Greenberg", "crime_as_sin"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the key structural contrast Greenberg draws between the legislative authority of Mesopotamian kings and the Israelite legal system?",
+      "back": "Mesopotamian kings function as human legislators promulgating law codes in their own name, while in Israel no human legislative authority exists at all — God is the sole source of law.",
+      "context_logic": "Highlights that the difference is not merely who is credited, but a total absence of a human legislative category in biblical law.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_06", "Greenberg", "divine_legislation"]
+    },
+    {
+      "type": "Concept",
+      "front": "How, according to Greenberg, does the divine source of biblical law affect the stringency of its punishments?",
+      "back": "Because God alone legislates, offenses become absolute wrongs that transcend human power to pardon or expunge — this underlies biblical law's refusal to permit pardon or mitigation in certain cases where cuneiform law allows it.",
+      "context_logic": "Links the abstract claim about divine authorship to a concrete legal consequence: harsher, less negotiable penalties.",
+      "source": "",
+      "source_snippet": "regard offenses as absolute wrongs, transcending the power of men to pardon",
+      "tags": ["Concept", "Unit_06", "Greenberg", "absolute_wrong"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What contrast does Greenberg draw between biblical law and cuneiform law regarding the possibility of pardoning an offense?",
+      "back": "Biblical law refuses to admit pardon or mitigation of punishment in certain cases, whereas cuneiform (Mesopotamian) law allows it.",
+      "context_logic": "This becomes Greenberg's explanation for why biblical penalties are harsher and less negotiable than their Mesopotamian counterparts.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_06", "Greenberg", "pardon_and_mitigation"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Greenberg explain the death sentence imposed on the owner of a 'warned ox' in biblical law?",
+      "back": "It reflects the biblical view of taking a life as an 'absolute wrong'; the only fitting punishment is the death of the person who took another's life.",
+      "context_logic": "Applies Greenberg's general thesis (life as sacred/invaluable) to the specific goring-ox case at the center of the unit.",
+      "source": "Exodus (Covenant Code)",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_06", "Greenberg", "warned_ox"]
+    },
+    {
+      "type": "Concept",
+      "front": "Under the Covenant Code, when — according to Greenberg — is a ransom permitted in place of the death penalty for a fatal goring by a warned ox?",
+      "back": "Only because the owner did not kill personally and his fault was mere negligence; a ransom may be accepted only for homicide not committed personally and without intent to harm — for actual murder there is only the death penalty.",
+      "context_logic": "Shows that even the one biblical case allowing ransom is narrowly limited to negligence, not intentional killing, preserving the 'no compensation for life' principle.",
+      "source": "Exodus (Covenant Code)",
+      "source_snippet": "A ransom may be accepted only for homicide not committed personally and with intent to harm",
+      "tags": ["Concept", "Unit_06", "Greenberg", "ransom_exception"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does Greenberg contrast the Bible's treatment of homicide with 'other Near Eastern laws on homicide'?",
+      "back": "All Near Eastern law recognizes the right of the slain person's family to accept a settlement in lieu of the slayer's death, and at times fixes a value on lives; biblical law's sense of the invaluableness of human life diverges from this.",
+      "context_logic": "This is the comparative payoff of Greenberg's argument: ANE law can monetize a life, but biblical law generally cannot.",
+      "source": "",
+      "source_snippet": "The sense of the invaluableness of human life underlies the divergence",
+      "tags": ["Contrast", "Unit_06", "Greenberg", "invaluableness_of_life"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does Greenberg treat the ransom-for-death-sentence conversion (warned ox owner) as a one-time exception rather than a general rule of biblical law?",
+      "back": "As a rule, the Bible treats murder as an offense against God and therefore does not recognize payment for a life; the ransom option is exceptional, arising only because the owner did not personally kill and was merely negligent.",
+      "context_logic": "Prevents the ransom provision from being misread as evidence that biblical law puts a price on life — Greenberg insists it is the narrow exception that proves the rule.",
+      "source": "Exodus (Covenant Code)",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_06", "Greenberg", "ransom_exception"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What specific penalty does biblical law set for a warned ox's owner, compared to Mesopotamian law?",
+      "back": "Biblical law requires that 'its owner, too, shall be put to death'; Mesopotamian law instead imposes a fine of 30 shekels on the owner.",
+      "context_logic": "Concrete numeric/legal contrast that anchors Greenberg's abstract claim about the differing valuation of human life.",
+      "source": "Exodus (Covenant Code)",
+      "source_snippet": "its owner, too, shall be put to death",
+      "tags": ["Contrast", "Unit_06", "Greenberg", "warned_ox"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does Greenberg conclude that, taken as a whole, biblical law 'basically allows no ransom' for killing?",
+      "back": "Because it regards killing as an 'absolute wrong' directed against God, the source of law — so even though one narrow ransom exception exists, the system as a whole treats life as non-negotiable.",
+      "context_logic": "Ties the ransom exception back to the earlier principle (absolute wrong, no pardon), showing the theory's internal consistency.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_06", "Greenberg", "absolute_wrong"]
+    },
+    {
+      "type": "Concept",
+      "front": "What did Jacob Finkelstein observe about the biblical phrase describing the warned-ox owner's ransom as 'the redemption of his life'?",
+      "back": "The ransom redeems the owner — from being sentenced to death — rather than serving as financial compensation for the victim's death.",
+      "context_logic": "Finkelstein's philological point supports Greenberg's claim that biblical law never puts a price on the victim's life, only on the culpable owner's exemption from execution.",
+      "source": "Exodus (Covenant Code)",
+      "source_snippet": "the redemption of his life",
+      "tags": ["Concept", "Unit_06", "Finkelstein", "ransom_exception"]
+    },
+    {
+      "type": "Context",
+      "front": "How does Finkelstein's reading of 'redemption of his life' reinforce Greenberg's broader thesis about biblical law?",
+      "back": "It reinforces that biblical law recognizes no compensation for lost human life: even in the exceptional ransom case, the payment redeems the owner, not the victim — unlike Mesopotamian law, which permits a settlement in lieu of the slayer's death.",
+      "context_logic": "Shows two scholars converging on the same underlying principle from different angles (legal-philosophical vs. philological), strengthening Greenberg's theory.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_06", "Greenberg", "Finkelstein", "invaluableness_of_life"]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "book": "Exodus (Covenant Code) / Laws of Hammurabi / Laws of Eshnunna",
+    "work": "Unit 06 — Biblical Law I",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "06 Biblical Law I::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is the central thesis of this unit regarding biblical law and the ancient Near Eastern (ANE) legal collections?",
+      "back": "Biblical law belongs to a common ANE legal heritage rather than standing apart from it: it shares the casuistic ('If... then') form, the same eclectic mix of civil/criminal topics, and — crucially — specific point-for-point parallels (above all the goring-ox laws) with Mesopotamian and Hittite collections. At the same time, within this shared framework the Bible embeds a distinctive theological outlook (God, not the king, as sole legislator) that reshapes how several of these shared laws function.",
+      "context_logic": "This is the unit's organizing frame: every subsequent comparison (goring ox, Greenberg, Westbrook) is really an argument about how much of this shared heritage is genuine sameness versus theologically-driven divergence.",
+      "source": "",
+      "tags": ["overview", "Unit_06", "ANE_law", "comparative_method"]
+    },
+    {
+      "type": "Context",
+      "front": "Why do scholars doubt that ANE and biblical law collections were actually used as binding statute books in court?",
+      "back": "Court verdicts and contracts from the ANE never cite the law collections as authorities, and their rulings sometimes contradict what the collections prescribe. This has led scholars to view codes like Hammurabi's not as enforceable law but as royal propaganda/ideology (legitimizing the king as Shamash's appointed dispenser of justice), collected court precedents, or scribal-school literary exercises — 'mission statements' rather than operative legislation.",
+      "context_logic": "Reframes what a 'law collection' even is before any comparison is meaningful — without this, students misread the goring-ox parallels as evidence of shared courtroom practice rather than shared literary/legal tradition.",
+      "source": "",
+      "tags": ["overview", "Unit_06", "ANE_law", "royal_propaganda"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What makes the goring-ox laws (Exodus 21:28-32, 35-36) such a strong case for a direct connection to Mesopotamian law, and where exactly is the parallel located?",
+      "back": "Both Exodus and the Code of Hammurabi (§250-252) distinguish an 'innocent' ox (unpredictable first goring, no liability) from a 'warned' ox (owner notified of its habit, fails to restrain it, then it kills — owner is liable), and both further separate the case of a warned ox killing a free person from one killing a slave. The Laws of Eshnunna (§53) match Exodus 21:35's ox-gores-ox rule almost verbatim (sell the live ox, split its price and the carcass). This precise multi-part structural match — not just a shared theme — is what makes this a 'specific parallel' rather than a general resemblance.",
+      "context_logic": "This is the unit's paradigm case of similarity; the exam-relevant point is the criteria (innocent/warned distinction, matching case order, ox-gores-ox rule) that upgrade a comparison from vague resemblance to probable direct connection.",
+      "source": "Exod 21:28-32, 35-36; Laws of Hammurabi §250-252; Laws of Eshnunna §53",
+      "tags": ["overview", "Unit_06", "goring_ox", "ANE_law"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Given the close structural match between the biblical and Mesopotamian goring-ox laws, what are the three key differences between them?",
+      "back": "(1) Penalty for the warned ox's owner: Hammurabi fixes a flat 30-shekel fine, while Exodus imposes a death sentence on the owner (commutable to a ransom the family sets). (2) The ox itself: biblical law treats the ox as a legal party — it must be stoned and its meat may not be eaten — while in Hammurabi the ox has no legal standing; only the human owner is addressed. (3) The minor clause: Exodus 21:31 explicitly extends the warned-ox rule to a gored minor (owner punished, not the owner's child), whereas Mesopotamian law in analogous cases could apply vicarious punishment.",
+      "context_logic": "These three divergences are exactly the data Greenberg builds his theory on — students need this triad memorized as the bridge between the similarity case and the Greenberg argument.",
+      "source": "Exod 21:28-32; Laws of Hammurabi §251-252",
+      "tags": ["overview", "Unit_06", "goring_ox", "contrast"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is Greenberg's 'invaluableness of life' theory, and how does it explain the Bible's near-total ban on ransom for homicide?",
+      "back": "Greenberg argues that because God alone is Israel's legislator, crimes become sins against God, making offenses 'absolute wrongs' beyond human power to pardon or price. All other ANE law permits the slain person's family to accept monetary compensation instead of the killer's death; biblical law bars this for actual murder — human life cannot be assigned a value. The warned-ox owner's ransom is the sole exception, and Greenberg treats it as proving the rule: it applies only because the owner did not personally kill (mere negligence), not because life has a price.",
+      "context_logic": "This is the unit's central scholarly claim — the exam must connect 'God as legislator' -> 'crime as sin' -> 'no ransom for murder' as one causal chain, not three separate facts.",
+      "source": "Greenberg, \"Some Postulates of Biblical Criminal Law\" (1960)",
+      "tags": ["overview", "Unit_06", "Greenberg", "value_of_life"]
+    },
+    {
+      "type": "Argument",
+      "front": "How does Greenberg explain the biblical requirement to stone the goring ox and not eat its meat?",
+      "back": "Greenberg ties this to the Genesis 1 doctrine that humans alone bear the 'image of God.' A beast that kills a human destroys that divine image and must 'give a reckoning' for it — hence the animal itself is guilty and becomes an object of horror, stoned and forbidden as food. In Hammurabi's law, by contrast, the ox is never a legal actor at all, so no comparable ritual exists.",
+      "context_logic": "Shows how Greenberg grounds a specific legal detail (killing/not-eating the ox) in a theological premise (imago Dei) rather than treating it as an isolated ritual quirk — a model of his method.",
+      "source": "Exod 21:28; Genesis 1",
+      "tags": ["overview", "Unit_06", "Greenberg", "image_of_god"]
+    },
+    {
+      "type": "Concept",
+      "front": "What broader principle of biblical criminal law does Greenberg extract from the goring-ox 'minor' clause?",
+      "back": "Greenberg reads Exodus 21:31 (a gored minor is treated exactly like a gored adult, i.e., the owner alone is punished) as a deliberate polemic against Mesopotamian 'vicarious punishment' — e.g., where a negligent builder's own son is executed for the death of a homeowner's son. Greenberg generalizes this into a rule for all biblical law: punishment always falls on the actual culprit alone, never collectively or vicariously on family members.",
+      "context_logic": "Connects one textual detail to a unit-wide principle (individual culpability), which is a recurring 'so what' point across biblical law more broadly, not just this one case.",
+      "source": "Exod 21:31",
+      "tags": ["overview", "Unit_06", "Greenberg", "vicarious_punishment"]
+    },
+    {
+      "type": "Context",
+      "front": "How does the identity of the legislator differ between ANE law collections and the Bible, and why does Greenberg treat this as the most significant distinction?",
+      "back": "In Mesopotamia the king is legislator and guardian of justice, receiving the 'rod and ring' symbols from the sun-god Shamash, and law collections are named after and attributed to specific kings. In the Bible, God alone legislates ('And God spoke to Moses, saying...'); no Israelite king is ever credited with authoring law, and per Weinfeld the king is instead subject to the law like any other Israelite. Greenberg singles this out as biblical law's most striking distinctive feature, since it recasts every legal violation as a sin against God.",
+      "context_logic": "This is the one distinctive feature that survives Westbrook's critique largely intact — students should be able to state it as Greenberg's most defensible point even after the broader theory is challenged.",
+      "source": "Weinfeld, \"Israelite and Non-Israelite Concepts of Law\" (1964)",
+      "tags": ["overview", "Unit_06", "divine_legislator", "Greenberg"]
+    },
+    {
+      "type": "Argument",
+      "front": "How does the biblical institution of the 'blood avenger' (go'el ha-dam) challenge Greenberg's claim that murder is purely a sin against God?",
+      "back": "The blood avenger is the victim's family representative, who in some biblical passages is authorized to execute the murderer's death sentence himself. Critics argue this shows biblical homicide law still retains a private, family-based dimension — a matter between the killer and the victim's kin — which is hard to square with Greenberg's claim that murder is exclusively an offense against God with no room for family involvement.",
+      "context_logic": "The first of two standard critiques of Greenberg the student must be able to state independently of the theory itself — it targets the 'crime = sin against God alone' half of his argument.",
+      "source": "",
+      "tags": ["overview", "Unit_06", "critique_of_Greenberg", "blood_avenger"]
+    },
+    {
+      "type": "Argument",
+      "front": "How does looking beyond ANE law collections to Mesopotamian religious texts undermine Greenberg's argument about murder-as-sin being distinctively biblical?",
+      "back": "Greenberg's claim rests only on comparing biblical law to Mesopotamian law collections, which indeed do not frame murder as an offense against the gods. But Mesopotamian religious literature (e.g., hymns praising the gods) does treat crimes like murder, robbery, and adultery as transgressions against deity. Once this wider religious corpus is included, the idea that 'crime as sin' is uniquely biblical loses much of its force — Mesopotamia had its own religious framing of crime, just not within its law codes.",
+      "context_logic": "The second standard critique of Greenberg — a methodological one about the scope of evidence used, distinct from the blood-avenger critique which is textual/legal.",
+      "source": "",
+      "tags": ["overview", "Unit_06", "critique_of_Greenberg", "methodology"]
+    },
+    {
+      "type": "Argument",
+      "front": "How does Raymond Westbrook's research reframe the Greenberg debate, and what is the unit's final, balanced assessment?",
+      "back": "Westbrook demonstrated that Israel shared a genuine common legal legacy with the wider ANE: e.g., a right to medical compensation for injury (Bible, Hammurabi, Hittite laws), miscarriage-from-assault laws (Bible, Lipit-Ishtar, Hammurabi, Middle Assyrian, Hittite laws), and differentiated rape-of-a-betrothed-girl laws by location (Bible and Hittite laws). His conclusion: similarities between Israelite and ANE law outweigh the differences, so it would be a mistake to portray biblical law as fundamentally unique. The unit's final assessment is that Greenberg's distinctive features (especially divine legislation) are real but should be understood as exceptions within a largely shared ANE legal culture, not proof that biblical law is a wholly separate system.",
+      "context_logic": "This is the unit's synthesizing 'so what': it resolves the tension between the similarity lecture (06.3) and the difference/Greenberg lectures (06.4-06.7) into a single balanced conclusion, which is exactly what an exam question is likely to ask for.",
+      "source": "Westbrook, comparative ANE legal studies",
+      "tags": ["overview", "Unit_06", "Westbrook", "synthesis"]
+    },
+    {
+      "type": "Contrast",
+      "front": "In comparative ANE-biblical legal study, what is the difference between a 'general resemblance' and a 'specific parallel,' and why can neither of the two explanations for a specific parallel be proven?",
+      "back": "A general resemblance is a shared form or theme across many collections (casuistic phrasing, eclectic topic range) that reflects a broad shared culture without implying direct contact. A specific parallel is a precise, multi-part structural match between one biblical law and one ANE law (e.g., the innocent/warned ox distinction) that suggests either direct literary dependence (the Bible drew on Mesopotamian legal tradition) or a common ancestral tradition independently preserved in both. Because we cannot date or locate the exact moment of cultural contact, neither hypothesis can be confirmed with hard data.",
+      "context_logic": "This is the unit's core methodological lesson about comparative study generally — how to grade the strength of a parallel and why some questions about ANE-Israel contact remain permanently open.",
+      "source": "",
+      "tags": ["overview", "Unit_06", "comparative_method"]
+    },
+    {
+      "type": "Concept",
+      "front": "For an exam on this unit, what is the minimum chain of facts a student must be able to reconstruct from the goring-ox case to Greenberg's theory to its critique?",
+      "back": "(1) Goring-ox laws in Exodus, Hammurabi, and Eshnunna share a precise structural parallel (innocent/warned ox; ox-gores-ox rule) — strong evidence of connection, cause undetermined. (2) Despite this parallel, the Bible diverges on three points: near-total ban on ransom for the warned-ox owner (reflecting a broader ban on ransom for murder), stoning/not-eating the ox (imago Dei), and the minor clause (anti-vicarious-punishment). (3) Greenberg explains all three via God as sole legislator making crime = sin against God = 'absolute wrong.' (4) Critics counter with the blood avenger (a private/family dimension to homicide) and Mesopotamian religious texts (which also frame crime as sin against the gods). (5) Westbrook's broader comparative data show shared ANE legal legacy generally outweighs the differences, so Greenberg's points should be read as real exceptions within — not proof against — that shared legacy.",
+      "context_logic": "Condenses the entire unit into a single traceable argument chain, which is the highest-value exam-preparation artifact for a unit built around one sustained debate.",
+      "source": "",
+      "tags": ["overview", "Unit_06", "exam_focus", "Greenberg", "Westbrook"]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "book": "Genesis / Kaufmann",
+    "work": "Unit 04 — The Creating God — Theology",
+    "chapter": "4.3 Kaufmann's Theological Model, Part 2",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "04 The Creating God — Theology",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "How does Kaufmann define myth, and why does he consider it a fundamental component of idolatry?",
+      "back": "Myth, for Kaufmann, is 'the story of the history of the gods' — a life-story not subject to the gods' own will but governed by fate and the forces of nature: they are born, mature, age, die, are resurrected, eat, drink, fight, and are victorious or defeated. Because idolatrous gods are embedded in nature rather than external to it, this life-story (myth) is unavoidable — 'every idolatrous religion is mythological.'",
+      "context_logic": "This is Kaufmann's technical definition of myth, which he will use to argue (Unit 4.7) that the Bible, lacking such a divine life-story, contains no true mythology.",
+      "source": "",
+      "source_snippet": "The story of the history of the gods is the myth... Every idolatrous religion is mythological",
+      "tags": ["Concept", "Unit_04", "Kaufmann", "myth_definition"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why are polytheistic creation stories typically also theogonies (stories of the gods' own birth)?",
+      "back": "Because in idolatry the gods are subordinate to nature rather than standing outside it, so an account of the world's origins is inseparable from an account of the gods' own origins — creation and divine birth are told together, often via imagery of sexual mating.",
+      "context_logic": "Sets up the sharp contrast (developed in the next paragraph) with Genesis 1, where God's act of creation has no accompanying theogony because God has no life-story at all.",
+      "source": "",
+      "source_snippet": "polytheistic creation stories are also theogonies",
+      "tags": ["Contrast", "Unit_04", "Kaufmann", "theogony", "creation_myth"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Kaufmann mean when he says 'God is one' expresses 'absolute supremacy' rather than a mere numerical claim?",
+      "back": "For Kaufmann, 'God is one' is not primarily a statement about counting deities but about God's total, unconditioned supremacy — a status that frees God entirely from any mythological-magical or idolatrous subservience to a prior, super-divine order of existence.",
+      "context_logic": "Directly parallels the qualitative-vs-quantitative distinction from 4.2, now applied to the Shema-like slogan of Israelite religion.",
+      "source": "",
+      "source_snippet": "God is one because he is absolute-supreme",
+      "tags": ["Concept", "Unit_04", "Kaufmann", "divine_oneness"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "According to Kaufmann, why is Genesis 1 'not a story of the history of God but rather, the beginning of the history of the world'?",
+      "back": "Because the Israelite God has no theogony and no life-story of his own — he was not born, does not mature, has no desires, does not father offspring, and does not die or rise again. Genesis 1 therefore recounts only the origin of the world through God's utterance, not any development or history of God himself, and consequently the Bible contains no myth of conflict or battle between divine beings.",
+      "context_logic": "This is Kaufmann's key application of his myth-definition (4.3 opening) to the biblical creation account, grounding his broader claim that Israelite religion is non-mythological.",
+      "source": "Genesis 1",
+      "source_snippet": "not a story of the history of God but rather, the beginning of the history of the world",
+      "tags": ["Verse-Text_Relation", "Unit_04", "Kaufmann", "Genesis_1", "no_myth"]
+    }
+  ]
+}

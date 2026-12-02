@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "book": "Proverbs / Instruction of Amenemope",
+    "work": "Unit 09 — Biblical Wisdom in ANE Context",
+    "chapter": "9.3 The Biblical Collection Words of the Wise",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "09 Biblical Wisdom in ANE Context",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is the \"Words of the Wise,\" and where in Proverbs is it located?",
+      "back": "A biblical passage, Proverbs 22:17–24:22, named after its opening line, \"Incline your ear, and hear the words of the wise\" (Prov 22:17).",
+      "context_logic": "Identifies the specific biblical unit this and the following lectures analyze in comparison with the Egyptian Instructions of Amenemope.",
+      "source": "Proverbs 22:17–24:22; Proverbs 22:17",
+      "source_snippet": "Incline your ear, and hear the words of the wise",
+      "tags": ["Concept", "Unit_09", "Words_of_the_Wise", "Proverbs"]
+    },
+    {
+      "type": "Context",
+      "front": "What exegetical enigma surrounded the \"Words of the Wise\" before the modern discovery of its Egyptian parallel?",
+      "back": "The Book of Proverbs gives no hint of the identity of these \"wise\" men, and the sayings contain exceptional terms and exegetical problems that remained unsolved for centuries — until the modern discovery of an Egyptian parallel.",
+      "context_logic": "Frames the interpretive puzzle that the comparison with Amenemope (lectures 9.4–9.5) will resolve.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_09", "Words_of_the_Wise", "Comparative_Method"]
+    },
+    {
+      "type": "Verse",
+      "front": "What is the textual crux in Proverbs 22:20 involving the word šālı̂šı̂m?",
+      "back": "\"Have I not written for you šālı̂šı̂m of admonition and knowledge?\" — the word šālı̂šı̂m is used in a way that does not fit its known meanings.",
+      "context_logic": "Sets up the first of three major exegetical problems in the \"Words of the Wise\" resolved via the Amenemope parallel in lecture 9.5.",
+      "source": "Proverbs 22:20",
+      "source_snippet": "Have I not written for you šālı̂šı̂m of admonition and knowledge?",
+      "tags": ["Verse", "Unit_09", "Words_of_the_Wise", "Textual_Crux"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why is the word šālı̂šı̂m anomalous in Proverbs 22:20?",
+      "back": "šālı̂šı̂m normally means something like \"military officials,\" or in other contexts a form of measurement or a musical instrument — none of which relates to wisdom sayings.",
+      "context_logic": "Explains precisely why this word puzzled interpreters for centuries, the problem later solved by the Amenemope parallel (lecture 9.5).",
+      "source": "Proverbs 22:20",
+      "source_snippet": "šālı̂šı̂m",
+      "tags": ["Concept", "Unit_09", "Words_of_the_Wise", "Textual_Crux"]
+    },
+    {
+      "type": "Verse",
+      "front": "What is the interpretive problem in Proverbs 22:21's phrase \"to give answer to those who sent you\"?",
+      "back": "\"...to teach you what is right and true, to give answer to those who sent you\" — it is unclear to whom the student should give an answer, and who sent him and why.",
+      "context_logic": "Second major crux in the \"Words of the Wise,\" later clarified by the envoy motif in Amenemope (lecture 9.5).",
+      "source": "Proverbs 22:21",
+      "source_snippet": "to give answer to those who sent you",
+      "tags": ["Verse", "Unit_09", "Words_of_the_Wise", "Textual_Crux"]
+    },
+    {
+      "type": "Verse",
+      "front": "What is unclear about the figure described in Proverbs 22:29?",
+      "back": "\"Have you seen a man diligent in his work? He will stand before kings. He will not stand before obscure men\" — the verse does not clarify what profession this person holds, or why diligence leads him to stand before kings.",
+      "context_logic": "The third major exegetical crux in the \"Words of the Wise,\" resolved by the scribe/courtier parallel in Amenemope (lecture 9.5).",
+      "source": "Proverbs 22:29",
+      "source_snippet": "He will stand before kings. He will not stand before obscure men",
+      "tags": ["Verse", "Unit_09", "Words_of_the_Wise", "Textual_Crux"]
+    },
+    {
+      "type": "Concept",
+      "front": "What comparative method does the course use to resolve the exegetical problems of the \"Words of the Wise\"?",
+      "back": "Comparative study with the Egyptian Instructions of Amenemope, which the following lectures show provides solutions to the šālı̂šı̂m crux, the \"give answer\" crux, and the identity of the diligent man before kings.",
+      "context_logic": "Bridges to lecture 9.4/9.5, previewing how the Amenemope parallel will resolve the specific textual problems just outlined.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Comparative_Method", "Egyptian_Wisdom"]
+    }
+  ]
+}

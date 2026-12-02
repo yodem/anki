@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "book": "Psalms / Mesopotamian prayers",
+    "work": "Unit 16 — The Psalms in their Ancient Near Eastern Context 2: Law and Prayer",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "16 Psalms 2 — Law and Prayer::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Argument",
+      "front": "What is the central thesis of this unit about the relationship between prayer and law in the Hebrew Bible and the ancient Near East?",
+      "back": "Beyond sharing the general genre of lament/complaint, biblical prayer and Mesopotamian prayer both draw on a shared courtroom model: the worshipper functions as a plaintiff bringing a legal case, and God (or a deity) functions as judge. The 'demand for judgment' is the structural pivot in both traditions that moves the divine court from hearing a complaint to taking action.",
+      "context_logic": "This is the unit's overarching argument that ties together the two Akkadian comparisons, the Neo-Babylonian trial records, and both psalms; every other card in the unit serves this thesis.",
+      "source": "",
+      "tags": ["overview", "Unit_16", "prayer_as_trial", "thesis"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the unit build its argument in two stages, moving from a general to an increasingly specific comparison?",
+      "back": "Stage one is a broad genre comparison: Psalms 42-43 and the Akkadian Great Prayer to Ishtar share the same lament arc (crisis, complaint with animal imagery, hope of praise), pointing to a shared ancient Near Eastern prayer heritage. Stage two narrows to structure and law: the psalm's grammatical shift to imperatives at 'shofteni' is compared to the 'demand for judgment' climax in the Akkadian prayer to the gods of the night and in real Neo-Babylonian trial records, arguing that prayer itself borrows courtroom form.",
+      "context_logic": "Recognizing this two-stage move (genre parallel, then structural/legal parallel) is essential for seeing how the unit's evidence builds cumulatively rather than being a list of disconnected comparisons.",
+      "source": "",
+      "tags": ["overview", "Unit_16", "method", "argument_structure"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the key similarity and the key difference between Psalm 42-43 and the Great Prayer to Ishtar?",
+      "back": "Similarity: both are individual petitions to a deity for help with a personal crisis, sharing a narrative arc (crisis with enemies, complaint using animal imagery, closing hope of praise) and rhetorical form (an accusatory question addressed to the deity: 'How long, my lady' vs. 'why have you forgotten me'). Difference: the Ishtar prayer explicitly and vividly petitions for the enemies' downfall ('make them prostrate under me'), while the biblical psalm only hints at hostility toward enemies without an explicit request for their defeat.",
+      "context_logic": "The core biblical-vs-ANE comparison for the first half of the unit; a card must hold both the parallel and the point of divergence, not just the parallel, to be exam-ready.",
+      "source": "Psalm 42:2, 42:10; Psalm 43:4",
+      "tags": ["overview", "Unit_16", "Great_Prayer_to_Ishtar", "comparison"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why does the lecturer resist concluding that Psalm 42-43 directly borrowed from the Akkadian Great Prayer to Ishtar, despite the strong parallels?",
+      "back": "Shared genre and narrative arc do not prove literary dependence or that Hebrew authors invented complaint poetry only after contact with Akkadian models. Instead, the parallels point to a common ancient Near Eastern theological heritage — a shared way of approaching deities for help — to which both Hebrew and Akkadian literature are equally indebted.",
+      "context_logic": "This is the unit's key methodological caution about comparative study: parallels argue for shared cultural inheritance, not one-directional borrowing. Central for exam-level reasoning about how to use ANE comparisons responsibly.",
+      "source": "",
+      "tags": ["overview", "Unit_16", "methodology", "against_borrowing"]
+    },
+    {
+      "type": "Concept",
+      "front": "What single word marks the pivot from lament to legal petition in Psalm 43, and why does its translation matter?",
+      "back": "The opening word 'shofteni' (Psalm 43:1), rendered 'vindicate me' by JPS but preferred by the lecturer as 'judge me'/'judge my case,' since its Hebrew root denotes a judge's legal action. This retranslation reframes the entire psalm as a petition before a judge, with the speaker as plaintiff — the interpretive key that unlocks the unit's legal reading.",
+      "context_logic": "The single most exam-critical philological point in the unit: one word's translation determines whether the whole psalm is read as emotional plea or formal legal petition.",
+      "source": "Psalm 43:1",
+      "tags": ["overview", "Unit_16", "shofteni", "Psalm_43"]
+    },
+    {
+      "type": "Concept",
+      "front": "What three-part structure do the Akkadian prayer to the gods of the night and Neo-Babylonian legal petitions share, and how does Psalm 42-43 map onto it?",
+      "back": "Both non-biblical texts move: invocation/background → complaint (stating the wrong suffered) → demand for judgment (the literary climax, marking the shift from grievance to a call for the judge to act). Psalm 42-43 follows the same shape: complaint throughout Psalm 42, then the imperative-laden demand for judgment ('shofteni... rescue me... send forth your light') opening Psalm 43.",
+      "context_logic": "The structural template is the unit's key analytic tool — recognizing 'invocation/complaint/demand for judgment' lets a student identify the same pattern across genres (ritual prayer, court record, psalm).",
+      "source": "Psalm 43:1-3",
+      "tags": ["overview", "Unit_16", "demand_for_judgment", "structure"]
+    },
+    {
+      "type": "Context",
+      "front": "How do Tzvi Abusch and Raymond Westbrook each characterize the function of the 'demand for judgment' in the prayer to the gods of the night?",
+      "back": "Abusch (the leading expert on this ritual) argues its purpose is to explain and justify the plaintiff's request that the divine court convene and hear the case. Westbrook, an ancient Near Eastern law specialist, labels the prayer's closing appeal a 'statement of remedy sought' — a technical legal term the lecturer then applies to the psalms as well.",
+      "context_logic": "Names the two scholars whose technical-legal vocabulary (justification for court convening; statement of remedy sought) the lecturer imports directly into the biblical reading — a likely exam-recall point.",
+      "source": "Prayer to the gods of the night",
+      "tags": ["overview", "Unit_16", "Abusch", "Westbrook"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why do the Neo-Babylonian trial records (e.g., the Egibi family land dispute) matter as a THIRD leg of evidence, beyond the two prayer texts?",
+      "back": "They show that the 'demand for judgment' pivot ('Render our decision against the officials of the Eanna') is not a feature unique to religious/ritual prayer language, but a general convention of how real ancient Near Eastern plaintiffs addressed human adjudicators. This strengthens the claim that biblical and Akkadian prayers are borrowing an actual legal-rhetorical convention, not just a poetic motif.",
+      "context_logic": "Distinguishes the unit's argument from a purely literary/poetic comparison — the addition of real (non-prayer) court records is what makes the 'prayer as trial' thesis a claim about shared legal culture, not just shared poetics.",
+      "source": "Neo-Babylonian trial record (Egibi family petition to the provincial governor Nabu)",
+      "tags": ["overview", "Unit_16", "Neo_Babylonian_trial_records", "evidence"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does Psalm 44 extend the 'prayer as trial' thesis from Psalm 42-43, and what genre distinction does it introduce?",
+      "back": "Psalm 44 is a communal lament (first-person plural 'we/us/our') rather than an individual lament like Psalm 42-43. It adds a distinct legal element — an oath of innocence (the nation swearing it has not broken the covenant) — and radically extends the courtroom logic by having the community directly accuse God of causing their suffering, rather than only petitioning God to judge against enemies.",
+      "context_logic": "A student must be able to distinguish individual vs. communal lament AND see that Psalm 44 pushes the legal metaphor further (God as defendant, not just judge) than Psalm 42-43 does.",
+      "source": "Psalm 44",
+      "tags": ["overview", "Unit_16", "Psalm_44", "communal_lament"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is the most theologically radical claim the unit draws from reading the psalms' 'why' questions as courtroom language?",
+      "back": "That the worshippers are, in effect, suing God: 'why have you forgotten me?' (Psalm 42:10) and 'why do you sleep, O Lord?' (Psalm 44:24) are not requests for information but accusatory legal questions that put God in the position of the accused, confirmed by the parallel accusatory 'why' used against a suspect accuser in the Eanna temple court records (the Iddin-Nabu case).",
+      "context_logic": "The unit's culminating and most striking claim — the reversal in which the deity, normally the judge, becomes the one under accusation. High-yield for exam essay questions on prayer-as-trial.",
+      "source": "Psalm 42:10; Psalm 44:24-25",
+      "tags": ["overview", "Unit_16", "suing_God", "why_question"]
+    },
+    {
+      "type": "Concept",
+      "front": "What broader theological point about fairness does the unit draw from the human institution of law being applied to prayer?",
+      "back": "Just as an earthly court of law ideally guarantees that the party in the right prevails regardless of status or wealth, ancient Near Eastern peoples (including biblical Israel) transferred that same expectation of fairness to the divine realm: prayer becomes the means by which humans get to state their case and have their 'day in court' before God.",
+      "context_logic": "This is the unit's closing synthesis statement and the most abstract, exam-relevant takeaway about why the legal metaphor for prayer mattered theologically, not just literarily.",
+      "source": "",
+      "tags": ["overview", "Unit_16", "prayer_as_trial", "theology"]
+    },
+    {
+      "type": "Context",
+      "front": "What does this unit teach, methodologically, about doing comparative biblical/ANE study using shared literary forms?",
+      "back": "A shared narrative arc or rhetorical device (e.g., the lament genre, animal imagery, accusatory questions) does not by itself prove direct textual borrowing between Hebrew and Akkadian literature. It can instead reflect a common ancient Near Eastern cultural and theological heritage — and structural parallels are strongest when corroborated across multiple, independent genres (ritual prayer AND real court records), as with the 'demand for judgment.'",
+      "context_logic": "Distills the comparative-method lesson of the unit as a transferable principle for evaluating any biblical-ANE parallel raised elsewhere in the course.",
+      "source": "",
+      "tags": ["overview", "Unit_16", "methodology", "comparative_study"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the exam-level takeaway connecting the individual lament (Psalm 42-43) and the communal lament (Psalm 44) under one unifying legal reading?",
+      "back": "Both individual and communal laments can be read as court petitions: Psalm 42-43's 'shofteni' ('judge me') casts an individual as plaintiff seeking judgment against enemies, while Psalm 44's oath of innocence and 'why do you sleep' cast the whole nation as plaintiff accusing God directly. Together they show the prayer-as-trial framework operating at both the individual and national scale in biblical poetry.",
+      "context_logic": "Ties the unit's two main textual case studies together as complementary instances of one legal-theological pattern, which is the kind of synthesis question likely to appear on an exam.",
+      "source": "Psalm 43:1; Psalm 44:24-25",
+      "tags": ["overview", "Unit_16", "prayer_as_trial", "synthesis"]
+    }
+  ]
+}

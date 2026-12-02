@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "book": "Whole course",
+    "work": "Course Capstone",
+    "chapter": "Timeline",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "00 Course Overview::Timeline",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "When does Mesopotamian writing begin, and what is the 'Early Dynastic Period' that follows it?",
+      "back": "Cuneiform writing first appears c. 3200 BCE in Sumerian, initially pictorial and used for economic records. The Early Dynastic Period (c. 2800-2350 BCE) follows: script becomes wedge-shaped ('cuneiform'), and literary genres emerge for the first time, including the wisdom collection Instructions of Shuruppak and royal inscriptions. This is the opening frame for the entire course's Mesopotamian backbone.",
+      "context_logic": "Sets the earliest fixed point on the course's chronological spine (Unit 1), before any of the literary/legal/prophetic genres compared to the Bible in later units had emerged.",
+      "source": "",
+      "tags": ["capstone", "timeline", "sumer", "unit1"]
+    },
+    {
+      "type": "Context",
+      "front": "Who founded the Akkadian Empire, and what changed administratively under it?",
+      "back": "Sargon of Akkad (Sargon the Great) founded the Akkadian Empire, which flourished in the 24th-23rd centuries BCE (Sargon himself traditionally placed c. 2334 BCE). For the first time Mesopotamia had uniform weights/measures, fixed year-names, and Akkadian (rather than Sumerian) became the empire's official written language, later split into Assyrian and Babylonian dialects.",
+      "context_logic": "First of the two great third-millennium empires (Akkad, then Ur III) that the course uses to frame all of Mesopotamian history before the law-code and literary material discussed in later units.",
+      "source": "",
+      "tags": ["capstone", "timeline", "akkad", "unit1"]
+    },
+    {
+      "type": "Concept",
+      "front": "What kingdom followed the Akkadian Empire, and what is its most important legal legacy?",
+      "back": "The Ur III kingdom (c. 2112-2004 BCE), founded by Ur-Nammu ('King of Sumer and Akkad'), ruled from the city of Ur in Sumerian. Ur-Nammu's scribes produced the Laws of Ur-Nammu (c. 2100 BCE), the oldest known law code in the world, written in Sumerian - centuries before Hammurabi's more famous code.",
+      "context_logic": "Places the origin of the ANE law-code genre (Unit 6) at the very start of the timeline, showing that 'law collections attributed to kings' is a tradition running the length of Mesopotamian history, not a Hammurabi-era innovation.",
+      "source": "",
+      "tags": ["capstone", "timeline", "ur3", "law", "unit1", "unit6"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Ur was destroyed in 2004 BCE and mourned in Sumerian city laments - so why can't these laments be a direct literary source for the biblical book of Lamentations (composed after 586 BCE)?",
+      "back": "The transmission of classical Sumerian literature, including the city laments, ended around the 16th century BCE - roughly a thousand years before Jerusalem's destruction in 586 BCE. By the time Lamentations was written, the Sumerian genre had already been forgotten throughout the ancient Near East, ruling out direct dependence despite striking shared images (no rest, silenced music, fox-haunted ruins).",
+      "context_logic": "A purely chronological argument (Unit 12) that only works once the fall of Ur (2004 BCE) and the fall of Jerusalem (586 BCE) are placed on the same timeline with the intervening thousand-year transmission gap.",
+      "source": "",
+      "tags": ["capstone", "timeline", "lamentations", "unit1", "unit12"]
+    },
+    {
+      "type": "Context",
+      "front": "Where do the Laws of Lipit-Ishtar fall in the sequence of Mesopotamian law codes?",
+      "back": "The Laws of Lipit-Ishtar (Sumerian, c. 1934-1924 BCE, king of Isin) are the second-oldest known Mesopotamian law code, composed after the Laws of Ur-Nammu (c. 2100 BCE) and roughly 150-180 years before the Code of Hammurabi (c. 1750 BCE).",
+      "context_logic": "Fills in the middle term of the law-code chronology (Ur-Nammu -> Lipit-Ishtar -> Eshnunna -> Hammurabi) that Unit 6 uses to frame biblical law as part of a shared, centuries-long ANE legal tradition.",
+      "source": "",
+      "tags": ["capstone", "timeline", "law", "unit6"]
+    },
+    {
+      "type": "Context",
+      "front": "When did Mari flourish, and how does its date matter for comparing biblical and Mesopotamian prophecy?",
+      "back": "Mari was a major Amorite kingdom on the Middle Euphrates during the Old Babylonian period, destroyed by Hammurabi in 1760 BCE; its prophecy letters date to the 18th century BCE. This is roughly a millennium earlier than the second body of Mesopotamian prophetic texts used in the course, the Neo-Assyrian prophecies from Nineveh (largely 7th century BCE) - the two together bracket over a thousand years of attested ANE prophecy against which biblical prophecy is compared.",
+      "context_logic": "Unit 8's entire comparative argument rests on there being two chronologically distant Mesopotamian prophecy corpora (Mari, 18th c. BCE, and Nineveh, 7th c. BCE); the gap itself is part of the argument for why the phenomena differ.",
+      "source": "",
+      "tags": ["capstone", "timeline", "mari", "prophecy", "unit8"]
+    },
+    {
+      "type": "Context",
+      "front": "When did Hammurabi rule and issue his law code, and where does this fall in the Old Babylonian Period?",
+      "back": "Hammurabi began conquering Mesopotamian territory from 1763 BCE and issued the Code of Hammurabi c. 1750 BCE, near the end of the Old Babylonian Period (2000-1600 BCE). This places Hammurabi's code roughly two and a half centuries after the Laws of Ur-Nammu and gives the same broad era in which the Sarah-Hagar legal parallels (Old Assyrian marriage contracts, Hammurabi Law 146 on the nadītu) are set.",
+      "context_logic": "Anchors the course's single most-used comparative source (Hammurabi's code, used for the goring-ox laws in Unit 6/7) within both Mesopotamian political history and the patriarchal-narrative background material of Unit 7.",
+      "source": "",
+      "tags": ["capstone", "timeline", "hammurabi", "law", "unit1", "unit6", "unit7"]
+    },
+    {
+      "type": "Context",
+      "front": "What event ends the Old Babylonian Period, and what begins immediately after?",
+      "back": "Babylon's destruction at the hands of the Hittite king Mursili I in 1595 BCE ends the Old Babylonian Period. The power vacuum this created allowed the Kassites to take over southern Mesopotamia, ruling Babylon for roughly 400 years (1595-1155 BCE) while the Middle Assyrian kingdom, centered at Assur, developed in the north during the same span.",
+      "context_logic": "Marks the hinge between the Hammurabi-era Old Babylonian world of Units 1/6/7 and the Kassite/Middle Assyrian world that produces Ludlul bel nemeqi and the Middle Assyrian Laws.",
+      "source": "",
+      "tags": ["capstone", "timeline", "unit1"]
+    },
+    {
+      "type": "Concept",
+      "front": "In which period was Ludlul bel nemeqi (the closest Mesopotamian parallel to Job) composed?",
+      "back": "Ludlul bel nemeqi ('I will praise the lord of wisdom'), the Akkadian poem about a righteous sufferer often compared to Job, was composed during the Kassite period (1595-1155 BCE) - many centuries before Qohelet, whose own closest comparanda come not from Mesopotamia but from 3rd-century-BCE Hellenistic Greek philosophy.",
+      "context_logic": "Places the two wisdom books' comparative material at opposite ends of the course timeline: Job's Mesopotamian parallel is mid-2nd-millennium BCE, while Qohelet's Greek parallel is 3rd century BCE - illustrating how the course's comparative method shifts target culture as biblical books get later.",
+      "source": "",
+      "tags": ["capstone", "timeline", "wisdom", "unit1", "unit10"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Why did scholars debate whether Nuzi contracts (15th-14th c. BCE) or a 7th-century Neo-Assyrian marriage contract better dates the patriarchal narratives?",
+      "back": "Cyrus Gordon used 15th-14th-century BCE Nuzi adoption and inheritance customs to argue the patriarchal stories reflect 2nd-millennium-BCE reality. John Van Seters countered by showing the same 'barren wife gives husband a slave-girl' custom also appears in a 7th-century BCE Neo-Assyrian marriage contract, meaning the custom persisted for over half a millennium and cannot pin down when Genesis was composed.",
+      "context_logic": "A methodological case (Unit 7) where the chronological spread of a single legal custom - from the 15th to the 7th century BCE - is itself the argument against using comparative law to date biblical narratives.",
+      "source": "",
+      "tags": ["capstone", "timeline", "unit7"]
+    },
+    {
+      "type": "Context",
+      "front": "How far apart in time are the Old Babylonian Atrahasis epic and the canonical Gilgamesh flood account?",
+      "back": "The Atrahasis tablets date to the Old Babylonian period, 17th century BCE. The canonical twelve-tablet Epic of Gilgamesh, compiled later by Sin-leqi-unninni and containing the flood story on Tablet XI, shows the same flood narrative surviving in essentially the same form for well over a thousand years within Mesopotamian scribal tradition.",
+      "context_logic": "Demonstrates the deep chronological stability of the Mesopotamian flood tradition (Unit 3) before it could have reached Israelite scribes, setting up the later question of when and how it crossed into Canaan.",
+      "source": "",
+      "tags": ["capstone", "timeline", "flood", "unit3"]
+    },
+    {
+      "type": "Context",
+      "front": "What 14th-century BCE archaeological find at Megiddo (in Canaan) bears on how the Mesopotamian flood story could have reached Israel?",
+      "back": "A fragment of the Epic of Gilgamesh was found at Megiddo, dated to the 14th century BCE, when Canaan was under Mesopotamian cultural influence and Akkadian served as an international language. This supports the hypothesis that the flood story reached Canaan in the 14th century BCE and was inherited by the Israelites via Canaanite mediation, rather than through direct Israelite contact with Mesopotamia.",
+      "context_logic": "Connects Unit 1's account of Akkadian as a lingua franca to Unit 3's flood-story transmission question, using a single dated archaeological find as the historical bridge between Mesopotamia and Canaan.",
+      "source": "",
+      "tags": ["capstone", "timeline", "flood", "unit1", "unit3"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the earliest of the three treaty texts used to illuminate Deuteronomy's covenant language, and when was it written?",
+      "back": "The earliest of the three ANE treaty comparanda for Deuteronomy is the Hittite treaty between Suppiluliuma, king of Hatti, and his vassal Huqqana of Hayasa, written in Hittite in the 14th century BCE - centuries before the mid-8th-century BCE Aramaic Sefire inscriptions and the 672 BCE Vassal Treaties of Esarhaddon (VTE).",
+      "context_logic": "Opens the three-point timeline (14th c. BCE Hittite -> mid-8th c. BCE Sefire -> 672 BCE VTE) that Unit 14 uses to show 'covenant' language recurring across thirteen centuries of ANE treaty tradition, before it appears in Deuteronomy.",
+      "source": "",
+      "tags": ["capstone", "timeline", "deuteronomy", "treaty", "unit14"]
+    },
+    {
+      "type": "Context",
+      "front": "When were the Middle Assyrian Laws composed, relative to the Hittite treaty and the Nuzi contracts?",
+      "back": "The Middle Assyrian Laws were probably composed in the 14th century BCE - the same century as the Suppiluliuma-Huqqana Hittite treaty and the classic Nuzi contracts, all falling within the Kassite/Middle Assyrian era that follows the collapse of the Old Babylonian Period in 1595 BCE.",
+      "context_logic": "Groups several 14th-century BCE comparanda used in different units (law in Unit 6, patriarchal customs in Unit 7, treaty in Unit 14) into a single moment on the course's timeline.",
+      "source": "",
+      "tags": ["capstone", "timeline", "law", "unit6"]
+    },
+    {
+      "type": "Context",
+      "front": "Which two Neo-Assyrian kings does the course link directly to Israelite history through their own royal inscriptions, and for what?",
+      "back": "Shalmaneser III (859-824 BCE) is named on the Black Obelisk campaigning against, and receiving tribute from, Kings Ahab and Jehu of Israel. Tiglath-Pileser III (744-727 BCE) conquered large parts of Israel and exiled its inhabitants, decisively weakening the northern kingdom and accepting Ahaz of Judah's surrender.",
+      "context_logic": "Marks the point on the timeline (Unit 1) where Mesopotamian and biblical history become directly cross-referenced through named kings on both sides, rather than only through shared literary or legal traditions.",
+      "source": "",
+      "tags": ["capstone", "timeline", "assyria", "unit1"]
+    },
+    {
+      "type": "Context",
+      "front": "How does the mid-8th-century BCE Sefire treaty relate chronologically to Tiglath-Pileser III's conquest of Israel?",
+      "back": "The Aramaic Sefire inscriptions, documenting a treaty between Bar-Ga'yah and his vassal Mati'el, date to the mid-8th century BCE - the same general period as Tiglath-Pileser III's reign (744-727 BCE) and conquest of Israel, making Sefire the middle term (after the 14th-century BCE Hittite treaty, before the 672 BCE VTE) in Deuteronomy's three-part treaty comparison.",
+      "context_logic": "Synchronizes Unit 14's second treaty comparandum with the political history given in Unit 1, so the covenant/treaty parallel is read against the same historical moment as Israel's decline under Assyrian pressure.",
+      "source": "",
+      "tags": ["capstone", "timeline", "deuteronomy", "treaty", "unit1", "unit14"]
+    },
+    {
+      "type": "Context",
+      "front": "What two-stage Assyrian conquest ends the northern kingdom of Israel in 722 BCE?",
+      "back": "Shalmaneser V (727-722 BCE) imposed the final siege on Israel (2 Kings 18:9); his successor Sargon II (722-705 BCE) completed the conquest, destroying the kingdom and exiling its population - the definitive end of the northern kingdom, about two decades after Tiglath-Pileser III's earlier conquests and exiles.",
+      "context_logic": "Fixes 722 BCE as the terminal point for the northern kingdom on the course's chronological spine (Unit 1), the reference point against which Judah's later, longer decline (701, 605, 586 BCE) is measured.",
+      "source": "",
+      "tags": ["capstone", "timeline", "unit1"]
+    },
+    {
+      "type": "Context",
+      "front": "What happened in Sennacherib's 701 BCE campaign, and how do we know the date so precisely?",
+      "back": "In 701 BCE, Sennacherib (705-681 BCE) campaigned against Judah: Lachish was destroyed (depicted in detail on a relief from his Nineveh palace) while Jerusalem was spared at the last minute (2 Kings 19). Assyrian royal inscriptions/annals, which record a king's yearly deeds in chronological order, allow this precise dating.",
+      "context_logic": "Illustrates, on the timeline, why Assyrian annals (Unit 1) make Assyrian-period biblical history far more precisely datable than earlier periods, a method later paralleled by the Babylonian Chronicles used for Jeremiah's dated prophecies (Unit 13).",
+      "source": "",
+      "tags": ["capstone", "timeline", "unit1"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does 672 BCE mark, and how does Ashurbanipal's library (also 7th century BCE) connect to material from several other units?",
+      "back": "672 BCE is the precise date of Esarhaddon's Vassal Treaties (VTE), the latest and closest treaty comparandum for Deuteronomy's covenant language (Unit 14). In the same general era, Esarhaddon's son Ashurbanipal built a library at Nineveh (30,000+ tablets) that preserved most surviving copies of Enuma Elish (Unit 2), the canonical Gilgamesh flood account (Unit 3), and the Neo-Assyrian prophecies addressed to Esarhaddon himself (Unit 8).",
+      "context_logic": "A major cross-unit nexus: the single 7th-century-BCE Assyrian royal-court context (Esarhaddon/Ashurbanipal, Nineveh) supplies the primary source base for four separate units of the course (2, 3, 8, 14).",
+      "source": "",
+      "tags": ["capstone", "timeline", "assyria", "unit1", "unit2", "unit3", "unit8", "unit14"]
+    },
+    {
+      "type": "Context",
+      "front": "What happened at the Battle of Carchemish in 605 BCE, and which biblical prophecies does the course date to that same year?",
+      "back": "In 605 BCE, Crown Prince Nebuchadnezzar led Babylon's army to a decisive victory over Egypt's forces at Carchemish, reshaping the balance of power in the Fertile Crescent (confirmed by the Babylonian Chronicles). The course dates several Jeremiah prophecies (Jer 25, 36, 45, 46) to this same year - the fourth year of King Jehoiakim of Judah - when Jeremiah reviews 23 years of prophetic activity and dictates the first scroll of his book to Baruch.",
+      "context_logic": "Shows how a securely dated Mesopotamian political-military event (Unit 1/13) is used to anchor the biblical chronology of Jeremiah's career and the composition of an early form of his book.",
+      "source": "Jer 25:1-5; Jer 36; Jer 45; Jer 46:2",
+      "tags": ["capstone", "timeline", "jeremiah", "unit1", "unit13"]
+    },
+    {
+      "type": "Context",
+      "front": "What happened in Jehoiakim's fifth year (604 BCE), and how do the Babylonian Chronicles explain it?",
+      "back": "The Babylonian Chronicles record that in 604 BCE, Nebuchadnezzar's first year, he campaigned west of the Euphrates and destroyed the rebellious Philistine city Ashkelon in the ninth month (Kislev). Jerusalem's fear at seeing Ashkelon's fate likely explains the unscheduled fast recorded in Jeremiah 36:9 that same month/year, when Baruch publicly read Jeremiah's scroll and Jehoiakim burned it.",
+      "context_logic": "A precise month-and-year cross-reference (Unit 13) between a Mesopotamian chronicle and a biblical narrative detail, illustrating how comparative history sharpens the resolution of biblical chronology beyond what the Bible alone provides.",
+      "source": "Jer 36:9-26",
+      "tags": ["capstone", "timeline", "jeremiah", "unit13"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the chronological relationship between Nebuchadnezzar II's reign, the destruction of Jerusalem, and the composition of Lamentations?",
+      "back": "Nebuchadnezzar II reigned 604-562 BCE and destroyed Jerusalem and its Temple in 586 BCE (2 Kings 24-25). The book of Lamentations was composed in the wake of this destruction - roughly a thousand years after the Sumerian city laments it echoes in imagery, but with no possible direct literary link, since Sumerian literary transmission had ended centuries earlier.",
+      "context_logic": "Closes the loop between Unit 1's political history, Unit 12's genre comparison, and Unit 13's Jeremiah material by fixing 586 BCE as the destruction date shared across all three units' discussions.",
+      "source": "2 Kings 24:12-16; 2 Kings 25",
+      "tags": ["capstone", "timeline", "unit1", "unit12", "unit13"]
+    },
+    {
+      "type": "Context",
+      "front": "What happened in 539 BCE, and how does Ezra 1 register it?",
+      "back": "In 539 BCE, Cyrus the Great defeated Nabonidus, the last king of Babylon, ending the Neo-Babylonian Empire and founding Persian rule over Mesopotamia and its territories. Ezra 1 records Cyrus's edict permitting the exiles to return to Judah - while also implying (per the discussion of Al-Yahudu) that some Judeans chose to remain behind in Babylonia even after the edict.",
+      "context_logic": "Marks the empire-level transition (Neo-Babylonian to Persian) that the Al-Yahudu tablets (Unit 17) span administratively, and the point at which the biblical narrative (Ezra 1) and the cuneiform archival record can be read side by side.",
+      "source": "Ezra 1",
+      "tags": ["capstone", "timeline", "unit1", "unit17"]
+    },
+    {
+      "type": "Concept",
+      "front": "What time span do the Al-Yahudu tablets cover, and why does the course call this the 'long sixth century BCE'?",
+      "back": "The Al-Yahudu tablets document Judean exiles' economic life across the 'long sixth century BCE': beginning under Nabopolassar (Nebuchadnezzar's father, late 7th century BCE), continuing through Nebuchadnezzar's reign and the 586 BCE destruction, past the fall of Babylon to Cyrus in 539 BCE, and into the Persian period - with documents simply switching from Babylonian to Persian regnal years without interruption.",
+      "context_logic": "Shows Unit 17's archive as a continuous administrative through-line spanning the very empire transition (586 BCE destruction, 539 BCE Cyrus, Ezra 1 return) that earlier units treat as separate political events.",
+      "source": "",
+      "tags": ["capstone", "timeline", "unit17"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Why does the course's comparative method shift away from Mesopotamia entirely once it reaches the book of Qohelet?",
+      "back": "Qohelet is dated by its late biblical Hebrew and its ideas to the early Hellenistic period, specifically Ptolemaic-period Jerusalem in the 3rd century BCE - centuries after the Persian-period setting of Al-Yahudu and Ezra 1, and roughly two millennia after the course's opening Sumerian material (c. 3200 BCE). Because Qohelet's real intellectual environment is Greek philosophy (e.g., Diogenes of Apollonia, Pythagoras) rather than Mesopotamia, its comparanda shift accordingly.",
+      "context_logic": "The closing point of the course's chronological spine (Unit 11): the entire arc runs from Sumerian Early Dynastic Mesopotamia (c. 2800 BCE) to Ptolemaic Hellenistic Jerusalem (3rd c. BCE), and the comparative culture changes precisely when the timeline moves past the Persian period into the Hellenistic world.",
+      "source": "",
+      "tags": ["capstone", "timeline", "qohelet", "unit1", "unit11"]
+    }
+  ]
+}

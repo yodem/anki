@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "book": "Ecclesiastes",
+    "work": "Unit 11 — Wisdom: Qohelet",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "11 Wisdom: Qohelet::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "What is the central thesis of this unit on Qohelet, and why does it break the pattern of every earlier unit in the course?",
+      "back": "Qohelet is exceptional in language, themes, and skeptical rhetoric, and modern research dates it to the very end of the biblical period — its late biblical Hebrew and other features point not to the Persian period but to the start of the Hellenistic period. Because every earlier unit (Genesis, law, prophecy, older wisdom) compared the Bible to Mesopotamia/Egypt/Canaan, but Qohelet postdates that world, the whole comparative method must shift for this one book.",
+      "context_logic": "This is the unit's organizing claim: the choice of comparanda is not fixed for 'the Bible' as a whole but depends on when a given book was actually written.",
+      "source": "",
+      "tags": ["overview", "Unit_11", "Qohelet", "dating", "comparative_method"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Why are Mesopotamian/Egyptian comparanda replaced by Greek philosophy and Second Temple Jewish literature in this unit specifically?",
+      "back": "Because Qohelet's language and ideas place its composition in Ptolemaic-period Jerusalem, 3rd century BCE — squarely within the Hellenistic world. That historical setting, not Mesopotamia, is what actually shaped the book's distinctive ideas, so the valid comparanda are Greek philosophical schools (Diogenes of Apollonia, Pythagoras, Socrates) and Second Temple Jewish texts (Enoch, Daniel, 2 Maccabees, Josephus).",
+      "context_logic": "The single biggest methodological takeaway of the unit — comparative work requires matching the comparanda to the text's actual date and milieu, not applying the course's default ANE lens uniformly.",
+      "source": "",
+      "tags": ["overview", "Unit_11", "Qohelet", "Hellenistic_period", "Ptolemaic_Jerusalem", "comparative_method"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the two intertwined philosophical questions Qohelet raises in the unit's central passage (3:18–22), and what does he conclude?",
+      "back": "(1) Whether humans are truly superior to animals — he doubts it, since both share an identical fate in death; (2) what happens to the ruach (soul/breath) of humans versus animals after death — he considers that they might diverge (human ruach rising, animal ruach descending) but leans toward doubting any real difference. Lacking reliable evidence either way, he concludes it is better to focus on enjoying life on earth.",
+      "context_logic": "This passage is the unit's test case: two skeptical claims that make no sense against classic biblical anthropology but make full sense against Hellenistic-era debates.",
+      "source": "Qohelet 3:18-22",
+      "tags": ["overview", "Unit_11", "Qohelet", "ruach", "human_animal_equality"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does Qohelet's doubt about human/animal equality compare to Greek philosophical debate, and how does it differ from mainstream biblical anthropology?",
+      "back": "Similarity: Qohelet's musing that humans and animals may share 'one spirit' echoes a real, live Greek dispute — Diogenes of Apollonia and Pythagoras argued humans, animals (and even gods, for Pythagoras) share one spirit, against rival schools that grounded human distinctiveness in justice, culture/technology, speech, or nearness to the divine. Difference: mainstream biblical literature (Genesis 1:28's 'have dominion,' Psalm 8) simply assumes uncontested human superiority over animals — a question Israelite tradition never treated as an open philosophical problem the way Greek schools did.",
+      "context_logic": "The key biblical-vs-comparanda contrast for the human/animal question: Qohelet imports a genuine Greek dispute into a biblical genre that had never debated the issue.",
+      "source": "Genesis 1:28; Psalm 8; Qohelet 3:18-22",
+      "tags": ["overview", "Unit_11", "Qohelet", "Greek_philosophy", "human_animal_equality", "dominion"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the meaning of ruach in Qohelet's passage differ from its standard First Temple biblical sense, and why does that matter for reading 3:18–22?",
+      "back": "In classic First Temple usage, ruach is just breath/life-force: God breathes it into Adam (Genesis 2:7) and reclaims it at death, after which it simply merges back into God with no independent survival — no soul/body dualism. By the Second Temple period, ruach/nephesh expanded to denote a person's full inner self (consciousness, memory, feeling), sometimes framed as opposed to the body and potentially immortal. Qohelet 3:18–22 only makes sense read in this later, expanded sense — he is weighing whether the ruach might be such an independently surviving entity.",
+      "context_logic": "This semantic shift is the linchpin that explains why Qohelet sounds so unlike earlier biblical books when he talks about the ruach's fate — he is using a Second Temple concept, not the First Temple one.",
+      "source": "Genesis 2:7; Qohelet 3:18-22",
+      "tags": ["overview", "Unit_11", "ruach", "Second_Temple", "First_Temple_period"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the classic biblical picture of Sheol differ from the newer Second Temple idea that Qohelet is actually debating?",
+      "back": "Classic Sheol (Genesis 37:35, Psalm 88, Job 7:9, 1 Samuel 28) is a shadowy, silent, one-way subterranean fate for the whole person (as Rephaim/Metim) — it involves no soul/body split and no immortality. The new Second Temple idea Qohelet grapples with is different in kind: an independently immortal ruach/soul that separates from the body at death (paralleled in Greek thought via Socrates, and in Jewish texts like Enoch's Book of Watchers). Qohelet is not restating the old Sheol picture — he is testing a genuinely new and, per Josephus, still-contested belief.",
+      "context_logic": "Prevents the common exam mistake of treating Qohelet's ruach speculation as just another description of Sheol; it is a different, later theological question entirely.",
+      "source": "Genesis 37:35; Psalm 88; Job 7:9; 1 Samuel 28",
+      "tags": ["overview", "Unit_11", "Sheol", "immortality_of_soul", "Second_Temple"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is the central scholarly position this unit relies on, and what does it explain?",
+      "back": "The scholarly position (based on linguistic and thematic analysis) that Qohelet was composed in Ptolemaic-period Jerusalem in the 3rd century BCE, during the early Hellenistic era. This dating explains why the book's questions about human/animal equality and the ruach's fate mirror live Greek philosophical and Second Temple Jewish debates rather than earlier Israelite categories — the anomalies in the book are not literary quirks but traces of its real historical setting.",
+      "context_logic": "This is the load-bearing scholarly claim of the unit: without accepting the late Hellenistic date, the comparative reading of 3:18-22 would not be available at all.",
+      "source": "",
+      "tags": ["overview", "Unit_11", "Qohelet", "dating", "Ptolemaic_Jerusalem"]
+    },
+    {
+      "type": "Argument",
+      "front": "What practical, 'exam-level' conclusion does Qohelet draw from his uncertainty about the ruach's fate, and how should that conclusion be framed?",
+      "back": "Facing two competing Second Temple views — the ruach lives on forever after death, versus the ruach has no independent survival — and finding no reliable evidence for the first, Qohelet leans toward the second and counsels enjoying life in the present. This is not timeless biblical piety but a historically specific response to a live, unresolved theological debate of his own era.",
+      "context_logic": "Ties the passage's practical upshot back to the unit's core method: Qohelet's 'enjoy your life' stance is the resolution of a datable historical controversy, not a generic wisdom maxim.",
+      "source": "Qohelet 3:18-22",
+      "tags": ["overview", "Unit_11", "Qohelet", "carpe_diem", "immortality_of_soul"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does this unit teach, methodologically, about doing comparative biblical study across the whole course?",
+      "back": "Comparative method is not a single fixed toolkit applied uniformly to 'the Bible' — the correct comparanda depend on when and where a given book was actually composed. A book's date and cultural setting must be established first (via language, style, and content), and only then can the right comparative corpus be chosen — Mesopotamia/Egypt for earlier books, but Greek philosophy and Second Temple Jewish literature for a late Hellenistic book like Qohelet.",
+      "context_logic": "The unit's meta-lesson: it is the one case in the course that demonstrates the comparative method must be historically contingent, not a fixed default.",
+      "source": "",
+      "tags": ["overview", "Unit_11", "comparative_method", "Qohelet", "dating"]
+    }
+  ]
+}

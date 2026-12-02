@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "book": "Genesis 11 / Mesopotamian ziggurats",
+    "work": "Unit 05 — Tower of Babel",
+    "chapter": "5.1 Introduction",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "05 Tower of Babel",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "Why do Genesis chapters 1-11 show an unusually high concentration of ancient Near Eastern parallels compared to the rest of Genesis?",
+      "back": "This section forms Genesis's independent primordial-history unit (creation, flood, Tower of Babel), and as a whole it displays far more parallels to ANE sources than the patriarchal narratives that follow it.",
+      "context_logic": "Establishes why the Tower of Babel story is studied through a comparative ANE lens at all.",
+      "source": "",
+      "source_snippet": "abundance of parallels to ancient Near Eastern sources",
+      "tags": ["Concept", "Unit_05", "primordial_history", "genesis_1-11", "comparative_method"]
+    },
+    {
+      "type": "Context",
+      "front": "Where does the Tower of Babel story fall within the primordial history of Genesis 1-11?",
+      "back": "It appears near the end of that unit, following the creation and flood accounts, as the culminating episode of the primeval narrative before Genesis turns to Abraham.",
+      "context_logic": "Locates the story structurally within Genesis's primeval history.",
+      "source": "",
+      "source_snippet": "Towards the end of this primordial history unit",
+      "tags": ["Context", "Unit_05", "genesis_1-11", "structure"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Genesis 11:1-9 narrate?",
+      "back": "Humanity, sharing one language, migrates to Shinar and decides to build a city and a tower reaching the heavens to make a name and avoid being scattered; God comes down, confuses their language, and scatters them across the earth.",
+      "context_logic": "Baseline summary of the biblical text underlying the whole unit.",
+      "source": "Genesis 11:1-9",
+      "source_snippet": "let us build ourselves a city, and a tower, with its top in the heavens",
+      "tags": ["Verse", "Unit_05", "tower_of_babel", "genesis_11"]
+    },
+    {
+      "type": "Concept",
+      "front": "What motivation do the builders give for constructing the city and tower in Genesis 11:4?",
+      "back": "They want to 'make a name' for themselves and avoid being 'scattered abroad upon the face of the whole earth' — i.e., fame and self-preservation against dispersion.",
+      "context_logic": "Identifies the human motive the narrative critiques.",
+      "source": "Genesis 11:4",
+      "source_snippet": "let us make a name for ourselves; lest we be scattered abroad",
+      "tags": ["Concept", "Unit_05", "hubris", "genesis_11"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does God respond to the building project according to Genesis 11:5-7?",
+      "back": "God 'comes down' to see the city and tower, observes that the people's shared language gives them unlimited potential ambition, and resolves to confuse their language so they cannot understand one another.",
+      "context_logic": "Sets up the divine-intervention structure central to interpreting the story's message.",
+      "source": "Genesis 11:5-7",
+      "source_snippet": "let us go down, and confound their language there",
+      "tags": ["Concept", "Unit_05", "divine_intervention", "genesis_11"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Genesis 11:9 use etymology to interpret the events of the story?",
+      "back": "The verse explains the name 'Babel' as arising because the LORD 'confounded' (Hebrew: balal) the language of the whole earth there, tying the place-name directly to the confusion of languages and the scattering that followed.",
+      "context_logic": "Shows the text's own built-in wordplay, which a later lecture connects to the Akkadian etymology of Babylon.",
+      "source": "Genesis 11:9",
+      "source_snippet": "the Lord confounded the language of the whole earth",
+      "tags": ["Verse-Text_Relation", "Unit_05", "etymology", "babel_wordplay"]
+    },
+    {
+      "type": "Context",
+      "front": "Why do Mesopotamian textual sources lack a direct narrative parallel to the Tower of Babel story, yet remain essential for interpreting it?",
+      "back": "No known Mesopotamian composition narrates an equivalent building-and-dispersal story; instead, Mesopotamian material culture — especially ziggurats and building traditions — supplies the comparative background needed to understand Genesis 11.",
+      "context_logic": "Distinguishes this unit's method (material culture) from the literary-parallel method used for the creation and flood units.",
+      "source": "",
+      "source_snippet": "Mesopotamian material culture — most notably its ziggurats and building traditions",
+      "tags": ["Context", "Unit_05", "material_culture", "ziggurat"]
+    }
+  ]
+}

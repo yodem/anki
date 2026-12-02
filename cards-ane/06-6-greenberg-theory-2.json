@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "book": "Exodus (Covenant Code) / Laws of Hammurabi",
+    "work": "Unit 06 — Biblical Law I",
+    "chapter": "6.6 The Goring Ox Laws and Greenberg's Theory (Part 2)",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "06 Biblical Law I",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "How does Greenberg extend his interpretive framework in this continuation of his theory on biblical vs. Mesopotamian goring ox law?",
+      "back": "Greenberg applies the same framework used to explain the warned ox's owner liability to two further discrepancies: the fate of the goring ox itself (stoned in the Bible) and the biblical law's explicit inclusion of a minor gored by a warned ox.",
+      "context_logic": "Establishes that Greenberg's theory is not a one-off explanation but a systematic interpretive lens applied across multiple points of divergence between biblical and Mesopotamian goring-ox law.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_06", "Greenberg", "goring_ox", "biblical_law_vs_ANE_law"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the key procedural difference between biblical and Mesopotamian law in how they treat the goring ox itself?",
+      "back": "In biblical law the goring ox is stoned to death as part of the legal process; in Mesopotamian law the ox itself is not treated as a legal subject at all.",
+      "context_logic": "This procedural gap is the starting point for Greenberg's theological explanation of biblical law's distinct valuation of human life.",
+      "source": "",
+      "source_snippet": "the goring ox is stoned, while in the Mesopotamian law he is not considered part of the legal process",
+      "tags": ["Contrast", "Unit_06", "goring_ox", "Mesopotamian_law", "Greenberg"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to Greenberg, what theological doctrine explains why the biblical goring ox must be stoned?",
+      "back": "Greenberg grounds the law in the doctrine that man alone is made in the image of God (Genesis 1); because a beast that kills a human destroys God's image, the ox is 'laden with guilt' and becomes an object of horror requiring execution.",
+      "context_logic": "Ties a specific legal rule (stoning the ox) to Genesis 1's imago Dei doctrine, showing how theology drives biblical legal distinctiveness from Mesopotamian law.",
+      "source": "Genesis 1",
+      "source_snippet": "a beast that kills a man destroys the image of God and must give a reckoning for it",
+      "tags": ["Concept", "Unit_06", "imago_Dei", "Greenberg", "Genesis_1"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the 'image of God' concept in Genesis 1 relate to the law of the stoned goring ox?",
+      "back": "Because only humans bear the image of God and thus have supreme value, an animal that kills a human is treated as having destroyed something of divine value; the Bible responds by executing the ox as an object of horror, unlike Mesopotamian law, which does not prosecute the animal.",
+      "context_logic": "Shows how a theological premise (Genesis 1's imago Dei) is translated directly into a specific legal consequence, illustrating Greenberg's method of deriving legal difference from doctrinal difference.",
+      "source": "Genesis 1",
+      "source_snippet": "Man was made in the image of God",
+      "tags": ["Verse-Text_Relation", "Unit_06", "imago_Dei", "goring_ox", "Greenberg"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why does Greenberg treat the stoning of the goring ox as evidence of his broader theory about biblical law?",
+      "back": "For Greenberg, the ox's execution shows that biblical law does not merely regulate property loss (as in Mesopotamian law) but reacts to a perceived assault on the sanctity of human life itself, confirming his thesis that biblical law's severity tracks its unique valuation of humanity made in God's image.",
+      "context_logic": "Connects the specific goring-ox stoning law back to Greenberg's overarching argument that biblical criminal law reflects an incommensurable valuation of human life.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_06", "Greenberg", "biblical_law_vs_ANE_law", "value_of_human_life"]
+    },
+    {
+      "type": "Concept",
+      "front": "What additional clause does biblical law append to the warned-ox law when the victim is a minor?",
+      "back": "The law specifies that if a warned ox gores a minor, male or female, the owner is dealt with according to the same rule as when an adult is gored — the same liability applies regardless of the victim's age.",
+      "context_logic": "Identifies the specific textual addition (the minor clause) that Greenberg treats as a deliberate legal statement rather than mere restatement.",
+      "source": "Exodus (Covenant Code)",
+      "source_snippet": "if it gores a minor, male or female, [the owner] shall be dealt with according to the same rule",
+      "tags": ["Concept", "Unit_06", "goring_ox", "minor_clause", "Covenant_Code"]
+    },
+    {
+      "type": "Context",
+      "front": "How does Greenberg reinterpret the long-puzzling 'minor' clause in the warned-ox law?",
+      "back": "Greenberg argues the clause is not redundant but a deliberate repudiation of vicarious punishment familiar from cuneiform law — clarifying that even when the victim is a minor, the ox owner himself, not a family member, bears the punishment.",
+      "context_logic": "Reframes an exegetical puzzle as a polemical legal statement, central to Greenberg's argument that biblical law rejects vicarious punishment.",
+      "source": "Exodus (Covenant Code)",
+      "source_snippet": "a specific repudiation of vicarious punishment in the manner familiar from cuneiform law",
+      "tags": ["Context", "Unit_06", "Greenberg", "vicarious_punishment", "cuneiform_law"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why does Greenberg consider the minor clause a 'pointed clarification' rather than a redundant restatement?",
+      "back": "Because without it, one might assume (by analogy to Mesopotamian practice) that a minor victim's death could be compensated by punishing the owner's own child; the clause forecloses that reading by insisting the owner himself is always liable, regardless of the victim's age.",
+      "context_logic": "Explains the interpretive logic behind why an apparently repetitive legal clause carries independent legal weight for Greenberg's argument.",
+      "source": "Exodus (Covenant Code)",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_06", "Greenberg", "goring_ox", "minor_clause"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is 'vicarious punishment' as Greenberg uses the term?",
+      "back": "A retaliatory principle in which a person who injures or kills another's child must pay with his own corresponding child, rather than being punished in his own person.",
+      "context_logic": "Defines the key comparative term Greenberg uses to characterize the Mesopotamian legal principle rejected by biblical law.",
+      "source": "",
+      "source_snippet": "if a man injures the son or daughter of another man, he has to pay for them with his own son or daughter",
+      "tags": ["Concept", "Unit_06", "vicarious_punishment", "Mesopotamian_law"]
+    },
+    {
+      "type": "Context",
+      "front": "What Mesopotamian legal example does Greenberg cite to illustrate vicarious punishment?",
+      "back": "A builder whose negligence causes the death of a householder's son must deliver up his own son to be killed in the son's place — the punishment falls on the builder's child, not the builder himself.",
+      "context_logic": "Provides the concrete comparative example (the negligent builder) that Greenberg contrasts with the biblical ox-owner law to demonstrate biblical law's rejection of vicarious liability.",
+      "source": "",
+      "source_snippet": "a builder who, through negligence, caused the death of a householder's son must deliver up his own son",
+      "tags": ["Context", "Unit_06", "vicarious_punishment", "Mesopotamian_law", "Greenberg"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the biblical ox-owner law differ from the Mesopotamian negligent-builder law in assigning punishment?",
+      "back": "In Mesopotamian law, the negligent builder's own son is punished for causing a householder's son's death; in biblical law, the negligent ox owner himself — never his son or daughter — is punished for his ox killing another's child.",
+      "context_logic": "Directly contrasts the two legal traditions' allocation of liability, the crux of Greenberg's argument that biblical law rejects vicarious punishment.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_06", "vicarious_punishment", "Greenberg", "goring_ox"]
+    },
+    {
+      "type": "Concept",
+      "front": "What general principle does Greenberg claim governs all of biblical criminal law?",
+      "back": "The principle of individual culpability — that secular offenses are punished solely upon the actual perpetrator, never collectively or vicariously upon family members.",
+      "context_logic": "States Greenberg's culminating generalization, extending the ox-owner case into a claim about the whole of biblical penal law.",
+      "source": "",
+      "source_snippet": "This principle of individual culpability in fact governs all of biblical law",
+      "tags": ["Concept", "Unit_06", "Greenberg", "individual_culpability", "biblical_law_vs_ANE_law"]
+    },
+    {
+      "type": "Context",
+      "front": "What examples does Greenberg give of biblical offenses punished only on the personal culprit?",
+      "back": "Murder, negligent homicide, and seduction are cited as offenses punished solely against the actual offender, never through collective or vicarious punishment of family members.",
+      "context_logic": "Illustrates the individual-culpability principle with concrete categories of biblical criminal law, reinforcing the contrast with Mesopotamian vicarious punishment.",
+      "source": "",
+      "source_snippet": "Murder, negligent homicide, and seduction, and so forth, are punished solely on the personal of the actual culprit",
+      "tags": ["Context", "Unit_06", "Greenberg", "individual_culpability", "biblical_criminal_law"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is Greenberg's overarching thesis for why biblical law departs from surrounding ANE legal cultures on punishment?",
+      "back": "Greenberg argues that the incommensurable value biblical law assigns to human life shapes its entire penal philosophy — including its rejection of collective and vicarious punishment — setting it apart from Mesopotamian and other ANE legal systems.",
+      "context_logic": "Synthesizes the paragraph's specific examples into Greenberg's central comparative thesis about biblical law's distinctiveness, the capstone of his overall theory across both lectures.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_06", "Greenberg", "value_of_human_life", "biblical_law_vs_ANE_law"]
+    }
+  ]
+}

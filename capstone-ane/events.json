@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "book": "Whole course",
+    "work": "Course Capstone",
+    "chapter": "Events",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "00 Course Overview::Events",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Contrast",
+      "front": "Enuma Elish stages creation as Marduk's violent combat with the sea-goddess Tiamat, whose split corpse becomes heaven and earth. Genesis 1 shares the same 'primeval waters' nucleus (tehom/Tiamat) but replaces combat with what mechanism, and why does this matter theologically?",
+      "back": "Genesis 1 replaces combat with speech: God simply commands, 'Let there be a firmament... to divide water from water' (Gen 1:6-8), acting on inert, non-divine water rather than defeating a rival deity. Both traditions share a common ANE narrative skeleton (primeval waters split into upper/lower by a solid barrier, luminaries fixed as calendar markers, humanity created last), pointing to a shared ancient nucleus rather than direct borrowing. But Genesis 'demythologizes' the material: there is no theogony, no divine rival, and no uncertainty about the outcome — creation is an act of unilateral divine will (fiat), not a contested battle.",
+      "context_logic": "Tests the course's central methodological lesson from Unit 2: shared vocabulary/motifs (tehom~Tiamat) do not imply direct literary dependence, and the key comparative payoff is the theological transformation (combat -> speech) rather than the surface parallel itself.",
+      "source": "Genesis 1:1-2, 6-8; Enuma Elish (trans. W.G. Lambert, Babylonian Creation Myths, Winona Lake 2013)",
+      "tags": ["capstone", "event", "creation"]
+    },
+    {
+      "type": "Concept",
+      "front": "Genesis 1 suppresses the divine combat-with-the-sea motif entirely. Where else in the Bible does this same Marduk-vs-Tiamat / Baal-vs-Yam combat pattern resurface, and what does its survival there show about biblical monotheism?",
+      "back": "Psalm 74:13-17 describes God driving back 'Sea' and crushing the heads of sea monsters/Leviathan before creating the sun and fixing earth's boundaries — closely paralleling the Ugaritic Baal Cycle, where Baal defeats the sea-god Yam ('Judge River') to become king of the gods, down to shared word-pairs (yamim/neharot ~ Yam/Naharu). Unlike the Ugaritic myth, the biblical version has no uncertain outcome and no divine rival: 'Sea' is never a competing god, only a defeated natural force. So the combat motif survives in Israelite poetry even though Genesis 1 removed it — showing that biblical 'demythologization' was selective and genre-dependent, not a single uniform erasure.",
+      "context_logic": "Cross-unit capstone connection (Unit 2 creation + Unit 15 psalms): shows the course's recurring theme that biblical monotheism absorbs and neutralizes rather than uniformly deletes shared ANE mythic material.",
+      "source": "Psalm 74:13-17; Ugaritic Baal Cycle (Baal vs Yam)",
+      "tags": ["capstone", "event", "creation"]
+    },
+    {
+      "type": "Concept",
+      "front": "The flood narratives in Gilgamesh Tablet XI and Genesis 6-9 share an extraordinarily detailed plot skeleton. Name at least four specific matching details.",
+      "back": "Both: (1) a boat/ark built at divine instruction to survive an annihilating flood; (2) animals brought aboard two by two; (3) the boat lands on a high mountain (Nimush / Ararat); (4) the survivor sends out birds — including a dove and a raven — to test whether waters have receded; (5) upon disembarking, the survivor offers sacrifice, and the god(s) 'smell the sweet savor.' The match is close enough (including small details like bitumen sealing, reflected in the Hebrew loanword kofer < Akkadian kupru) that the flood story, unlike creation, is treated by the course as a case of probable direct or near-direct dependence rather than shared background alone.",
+      "context_logic": "Tests recognition that the course explicitly distinguishes the flood story's tight, detail-level correspondence from the looser, background-level parallel of the creation story.",
+      "source": "Genesis 6:14, 6:19-20, 8:4, 8:6-12, 8:20; Gilgamesh Tablet XI (trans. A. George)",
+      "tags": ["capstone", "event", "flood"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Despite near-identical plots, the Mesopotamian and biblical flood stories diverge sharply in their theology of why the flood happens and who is saved. What are the key differences?",
+      "back": "In Atrahasis/Gilgamesh, the gods send the flood because human noise disturbs Enlil's sleep, the decision is contested among rival gods (Ea secretly warns the hero), and the hero (Atrahasis/Utnapishtim) is saved through a personal bond with Ea, then rewarded with immortality. In Genesis, one sovereign God decides alone, explicitly for moral reasons ('the earth was filled with violence,' Gen 6:11-13), and Noah is saved for his righteousness ('Noah was a righteous man,' Gen 6:9) rather than personal favoritism — and he remains fully mortal, gaining no special wisdom or eternal life. The Mesopotamian gods are also physically starved and desperate during the flood and swarm the sacrifice 'like flies,' while God merely 'smells the pleasing odor' without being sustained by it.",
+      "context_logic": "Captures Unit 3's core comparative argument (similarities vs. differences) used as the template the course applies to nearly every later comparison (law, prophecy, wisdom).",
+      "source": "Genesis 6:9, 6:11-13, 8:20-21; Gilgamesh Tablet XI",
+      "tags": ["capstone", "event", "flood"]
+    },
+    {
+      "type": "Concept",
+      "front": "Genesis 11's Tower of Babel describes a tower 'with its top in the heavens' built by 'the whole earth' in Shinar. What Mesopotamian structure and myth does this draw on, and how does the story invert its meaning?",
+      "back": "The tower is most likely the ziggurat of Babylon (E-temen-anki, next to the Esagila temple), which Enuma Elish says the gods themselves built as a cosmic axis between heaven and the Apsu after Marduk's victory over Tiamat. In Akkadian, 'Babylon' (Bābili) was written with logograms meaning 'Gate of the God(s).' Genesis 11:9 reinterprets this etymology through wordplay: instead of 'gate of god,' the name becomes Babel, from balal, 'to confound' — turning Babylon's own mythological claim to cosmic centrality into a monument to human hubris and divine judgment.",
+      "context_logic": "Tests the course's signature move in Unit 5: using Mesopotamian material culture and mythology (absent a direct narrative parallel) to decode a biblical story's wordplay and setting.",
+      "source": "Genesis 11:1-9; Enuma Elish (trans. W.G. Lambert, Babylonian Creation Myths, p. 113)",
+      "tags": ["capstone", "event", "tower-of-babel"]
+    },
+    {
+      "type": "Context",
+      "front": "Genesis 11:3 states the builders used 'brick for stone, and bitumen for clay.' Why is this phrasing significant as evidence the author knew Mesopotamian building technology firsthand?",
+      "back": "Israel's hill country built with stone and clay/lime mortar (locally available), while Mesopotamia's river plain lacked stone but had abundant clay, so builders used sun-dried and especially kiln-baked brick, sealed with bitumen. Genesis 11:3 frames this from an Israelite point of view as an inversion of normal practice. The mention of kiln-baked ('burned') bricks is especially telling: this prestige technology, reserved in Mesopotamia for major public buildings, was unknown in ancient Israel until Roman times — meaning the author is describing a genuinely foreign, high-status technology rather than projecting local building customs onto Babylon.",
+      "context_logic": "Tests whether the student can use comparative material culture (not myth) to establish authorial knowledge and interpret a throwaway technical detail as meaningful.",
+      "source": "Genesis 11:3; Nahum 3:4; Isaiah 41:25",
+      "tags": ["capstone", "event", "tower-of-babel"]
+    },
+    {
+      "type": "Concept",
+      "front": "The biblical goring-ox law (Exod 21:28-32) and the Code of Hammurabi §250-252 share the same three-case structure. What is that shared structure?",
+      "back": "Both distinguish: (1) an ox with no history of goring that kills someone — no owner liability; (2) a known 'warned' gorer whose owner was notified but failed to restrain it, and it kills a free person — owner liability; (3) the same warned ox killing a slave — a fixed payment (LH: 30 shekels to the owner; Bible: 30 shekels to the master). The shared casuistic 'if...then' structure and the shared innocent/warned-ox distinction (called in rabbinic law the 'tam' and 'mu'ad' ox) point to a common ancient Near Eastern legal inheritance underlying both codes.",
+      "context_logic": "Establishes the baseline similarity before the paired 'differences' card — mirrors the course's own two-lecture (6.3 then 6.4) pedagogical structure.",
+      "source": "Exodus 21:28-32; Code of Hammurabi §250-252 (trans. M. Roth, Law Collections from Mesopotamia and Asia Minor, 1997)",
+      "tags": ["capstone", "event", "law"]
+    },
+    {
+      "type": "Argument",
+      "front": "Moshe Greenberg argued that the differences between the biblical and Hammurabi goring-ox laws reflect a fundamentally different view of human life. What are the three differences, and what single principle does Greenberg say explains all of them?",
+      "back": "(1) The warned ox's owner faces a death sentence in the Bible (commutable to ransom), vs. a flat 30-shekel fine in Hammurabi; (2) the Bible stones and forbids eating the goring ox itself (treating the animal as bearing guilt), while Hammurabi's law never treats the ox as a legal party; (3) the Bible explicitly extends the same rule to a gored minor, rejecting vicarious punishment of the owner's own child (known from Mesopotamian law, e.g., a negligent builder's son being killed for a client's son's death). Greenberg argues all three stem from biblical law's divine authorship: because God alone legislates, human life — made in God's image — is an 'absolute wrong' to take, not a commodity with a fixed monetary value as in Mesopotamian law.",
+      "context_logic": "Tests the course's most detailed law-comparison case study and its theological payoff (Greenberg's thesis), later shown to be contested by Westbrook — a good hinge point for a 'new assessment' follow-up question.",
+      "source": "Exodus 21:28-31; Code of Hammurabi §251 (trans. M. Roth)",
+      "tags": ["capstone", "event", "law"]
+    },
+    {
+      "type": "Context",
+      "front": "Scholars long debated why Sarah gives Hagar to Abraham to bear children (Gen 16), then later demands her banishment (Gen 21). What ANE legal sources illuminate each half of this story?",
+      "back": "Hammurabi Law §146 addresses a nadītu-priestess who gives her husband a slave-woman to bear children; if the slave-girl then claims equal status, the wife may humiliate but not sell her — paralleling Sarah's harsh treatment of Hagar after Hagar 'looked with contempt' on her. But a Nuzi marriage contract instead protects the surrogate's offspring, forbidding the wife from sending them away — meaning Sarah's later demand to expel Hagar and Ishmael (Gen 21:10) follows the very custom this contract prohibits. The Mesopotamian sources thus supply the real social convention behind the story without settling whether Sarah's conduct was itself right or wrong.",
+      "context_logic": "Tests the ability to hold two contrasting comparanda (Hammurabi vs. Nuzi) against two different moments in a single biblical narrative — a hallmark 'events' capstone skill.",
+      "source": "Genesis 16:1-6, 21:10; Code of Hammurabi §146 (trans. M. Roth, 1997)",
+      "tags": ["capstone", "event", "sara-hagar"]
+    },
+    {
+      "type": "Concept",
+      "front": "Some scholars (Cyrus Gordon, E.A. Speiser) used the Nuzi surrogacy contracts to date the patriarchal narratives to the second millennium BCE. Why did John Van Seters reject this argument?",
+      "back": "Van Seters showed that the custom of a barren wife supplying her husband with a slave-girl was not unique to the second millennium: a seventh-century BCE Neo-Assyrian marriage contract contains the identical custom (childless wife buys a slave-girl 'in her stead,' the resulting sons count as her own, and she may sell the slave-girl if she comes to hate her). Because the practice persisted across a thousand years, its presence in Genesis cannot be used to pin the patriarchal stories to any one period — the Mesopotamian material illuminates the story's social background but cannot establish its historical date.",
+      "context_logic": "Captures the course's broader methodological caution (Unit 7.5): comparative parallels illuminate culture but rarely settle questions of historicity or dating.",
+      "source": "Genesis 16, 21; Neo-Assyrian marriage contract (7th c. BCE)",
+      "tags": ["capstone", "event", "sara-hagar"]
+    },
+    {
+      "type": "Concept",
+      "front": "Mari prophets (18th c. BCE) warned King Zimri-Lim against alliance with Eshnunna using the image 'beneath straw water runs.' What biblical prophetic episode uses a strikingly similar rhetorical move, and on what political issue?",
+      "back": "Isaiah 30:1-2 condemns Judah's leaders for seeking an alliance with Egypt 'without asking at my mouth' — paralleling the Mari prophetess's warning against trusting Eshnunna without consulting the god first. The Assyrian official Rabshakeh later uses a matching metaphor: Egypt is 'that broken reed... which pierces the hand of him who leans on it' (Isa 36:6), echoing the Mari 'floating straw' image for an unreliable ally. Both traditions show prophets intervening directly in royal foreign-policy decisions, using a shared idiom for false political security.",
+      "context_logic": "Cross-unit link (Unit 8 Mari letters + Unit 13 Jeremiah/Egypt policy): shows the course's recurring theme of court prophecy shaping royal foreign policy around the Egypt-vs-Mesopotamia axis.",
+      "source": "Isaiah 30:1-2, 36:6; Mari letter (trans. M. Nissinen, Prophets and Prophecy in the Ancient Near East, Atlanta 2003, pp. 28, 30-31)",
+      "tags": ["capstone", "event", "prophecy"]
+    },
+    {
+      "type": "Contrast",
+      "front": "The Neo-Assyrian prophetess Issar-la-tashiyat assures King Esarhaddon: 'Fear not!... your enemies will roll before your feet.' Compare this to 1 Kings 22's Micaiah episode — what does the contrast reveal about biblical prophecy's distinctiveness?",
+      "back": "Neo-Assyrian and Mari prophecies are overwhelmingly 'shalom/shulmu' oracles reassuring the king of victory and stability. The Bible knows this same genre (court prophets telling Ahab 'march and triumph,' 1 Kings 22:6) but stages a dramatic confrontation: Micaiah alone breaks ranks to predict disaster ('I saw all Israel scattered... like sheep with no shepherd'), and Jehoshaphat insists on hearing a prophet willing to say something unfavorable. Scholar Avraham Malamat argued this makes biblical prophecy's central genre the prophecy of doom/reproach against king and people — a pattern barely attested (though not absent) at Mari — so the relationship is better framed as evolution of a shared ANE institution into something distinctively dominant in Israel, not wholesale invention.",
+      "context_logic": "Tests the course's explicit closing verdict on prophecy (Unit 8.10): 'evolution rather than revolution' — a nuanced synthesis point good for testing whether students grasp gradation rather than binary unique/borrowed thinking.",
+      "source": "1 Kings 22:5-17; Neo-Assyrian oracle to Esarhaddon (Nissinen, Prophets and Prophecy, pp. 102-103)",
+      "tags": ["capstone", "event", "prophecy"]
+    },
+    {
+      "type": "Concept",
+      "front": "Job and the Akkadian poem Ludlul bēl nēmeqi ('I will praise the lord of wisdom') both describe a once-prosperous man degraded by his own household servants. Quote the parallel and name the shared genre.",
+      "back": "Ludlul: 'My male slave openly cursed me in the assembly; my female slave slandered me before the crowd.' Job 30: 'they mock me, men younger than I... they do not hesitate to spit at the sight of me.' Both belong to the ancient Near Eastern 'righteous sufferer' genre: a once-honored man loses status, health, and family, questions why his piety did not protect him, and (in Ludlul) is eventually redeemed by the god (Marduk) and publicly restored — closely paralleling Job's own restoration after his ordeal.",
+      "context_logic": "Tests recognition of the righteous-sufferer genre as a named comparative category (like casuistic law or city-lament) spanning Sumerian ('Man and His God'), Akkadian (Ludlul), and biblical (Job) sources.",
+      "source": "Job 30:1, 30:10; Ludlul bel nemeqi (trans. A. Lenzi)",
+      "tags": ["capstone", "event", "job"]
+    },
+    {
+      "type": "Concept",
+      "front": "Of all the Mesopotamian righteous-sufferer texts, which one most closely parallels Job's actual literary form, and why?",
+      "back": "The Babylonian Theodicy, a dialogue between a suffering man and a friend who defends the justice of the gods — structurally divided (like Job) into alternating speeches by each party. The sufferer complains of loneliness and social injustice; the friend claims proper piety would have prevented the suffering and promises eventual reward for the righteous and punishment for the wicked, echoing nearly every argument made by Job's three friends. The dialogue ends with partial agreement that injustice exists but is caused by humans rather than the gods — a genre-level, not merely thematic, parallel to Job's friend-cycles.",
+      "context_logic": "Distinguishes Job's closest formal parallel (Theodicy: dialogue) from its closest thematic parallel (Ludlul: monologue-to-restoration), testing precision rather than a blanket 'Job = ANE parallel' answer.",
+      "source": "Job (dialogue cycles, chs. 4-27); Babylonian Theodicy",
+      "tags": ["capstone", "event", "job"]
+    },
+    {
+      "type": "Concept",
+      "front": "Both the Sumerian 'Lament for Ur' and the biblical book of Lamentations use the image of a fox roaming through ruined city streets. Name two other shared images between the traditions.",
+      "back": "(1) 'No rest': the exiled goddess in the Lament for Ur says 'I am one who can find no rest,' matching Lamentations 1's 'she finds no rest'; (2) silenced music: 'they no longer play the shem and alla drums' parallels Lamentations 5's 'the young men [have left] their music'; (3) broken pottery as a metaphor for the slain: Sumerian potsherds littering the streets parallel Lamentations 4's 'precious children of Zion... reckoned as earthen pots.' Despite these striking verbal echoes, no direct literary link is possible: Sumerian literary transmission ended by the 16th century BCE, roughly a millennium before Lamentations was composed after 586 BCE.",
+      "context_logic": "Tests both the specific shared imagery and the crucial methodological caveat the course insists on: strong resemblance without possible direct transmission, forcing a typological rather than genealogical comparison.",
+      "source": "Lamentations 1, 4, 5; Lament for Ur",
+      "tags": ["capstone", "event", "lamentations"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Both the Sumerian city laments and biblical Lamentations mourn a destroyed capital, but they explain the catastrophe through entirely different theological frameworks. Contrast them.",
+      "back": "The Sumerian laments depict destruction as cosmic collapse: the city's me (its divinely-ordained operating principles) is overturned, nature itself breaks down (fire and storm merge, day and night confuse), and the patron gods fail to protect the city before the great gods (Anu, Enlil) and are forced into exile alongside it — with no coherent doctrine of moral causation ('the fate that you have decreed cannot be explained'). Lamentations, by contrast, presents concrete historical destruction (famine, sword, exile) under one sovereign God, within a sin-and-punishment framework: 'Jerusalem sinned grievously' (Lam 1:8), and restoration is tied to repentance ('let us test and examine our ways,' Lam 3:40) rather than to placating multiple divine parties.",
+      "context_logic": "Tests the course's tripartite framework for this comparison: cosmic vs. historical destruction, multi-god vs. single-God responsibility, inexplicable fate vs. sin-and-punishment.",
+      "source": "Lamentations 1:8, 3:40; Lament for Sumer and Ur; Lament for Uruk",
+      "tags": ["capstone", "event", "lamentations"]
+    },
+    {
+      "type": "Concept",
+      "front": "Deuteronomy repeatedly calls itself a berit ('covenant'), and Moses commands Israel to 'love the Lord your God with all your heart.' What ANE genre does this covenant language borrow from, and what does 'love' mean there?",
+      "back": "Deuteronomy's covenant form mirrors ancient Near Eastern vassal treaties — the 14th-century BCE Hittite treaty of Suppiluliuma and Huqqana, the 8th-century BCE Aramaic Sefire inscriptions, and especially Esarhaddon's 672 BCE Vassal Treaties (VTE). In these treaties, 'love' is not romantic affection but loyalty language for exclusive political allegiance: the Hittite king demands Huqqana hold him 'in a protective embrace' as he would himself, and VTE §24 states subjects 'shall love Ashurbanipal... like yourselves.' Read against this background, Deuteronomy 6:5's command to love God 'with all your heart' casts Israel as vassal and God as overlord demanding exclusive political-religious loyalty.",
+      "context_logic": "Tests the single most important interpretive payoff of Unit 14: reading a beloved theological verse (the Shema's love command) as treaty-loyalty language rather than sentiment.",
+      "source": "Deuteronomy 6:5; Vassal Treaties of Esarhaddon §24; Hittite treaty of Suppiluliuma and Huqqana",
+      "tags": ["capstone", "event", "deuteronomy"]
+    },
+    {
+      "type": "Concept",
+      "front": "Deuteronomy 28's curses threaten skies of copper and earth of iron, and corpses left for birds of prey. Where do nearly identical curse formulas appear outside the Bible?",
+      "back": "The Vassal Treaties of Esarhaddon (VTE) contain closely matching curses: 'May they make the ground like iron... just as rain does not fall from a brazen heaven, so may rain and dew not come upon your fields' (cf. Deut 28:23-24, in inverted ground/heaven order), and 'May Ninurta fill the plain with your blood and feed your flesh to the eagle and the vulture' (cf. Deut 28:26). The Aramaic Sefire treaty likewise curses failed harvests and broken weapons through sympathetic magic ('just as this bow is broken, so may Hadad break the bow of Mati'el'). This shared curse-list convention shows Deuteronomy adopting the standard closing apparatus of ANE international treaties to enforce Israel's covenant with God.",
+      "context_logic": "Reinforces the treaty-form argument with its most vivid textual evidence (curse formulas) — a natural pair with the 'love' card above.",
+      "source": "Deuteronomy 28:23-24, 28:26; Vassal Treaties of Esarhaddon §41, §56; Sefire inscription",
+      "tags": ["capstone", "event", "deuteronomy"]
+    },
+    {
+      "type": "Context",
+      "front": "Jeremiah dates several prophecies to 'the fourth year of King Jehoiakim' and mentions Nebuchadnezzar defeating Pharaoh's army 'at Carchemish' (Jer 46:2). What Mesopotamian source lets historians pin this to an exact year and verify the battle's outcome?",
+      "back": "The Babylonian Chronicles record, under 605 BCE: Crown Prince Nebuchadnezzar 'marched to Carchemish... crossed the river to encounter the army of Egypt... inflicted a defeat upon them and finished them off completely... so that a single Egyptian man did not return home.' This independent, dry administrative record confirms the Battle of Carchemish as a total Babylonian victory that permanently ended Assyrian and Egyptian power in the region — the exact geopolitical shift Jeremiah's fourth-year prophecies respond to, and the moment that vindicated his 23 years of warning against relying on Egypt.",
+      "context_logic": "Tests the course's clearest demonstration (Unit 13) of comparative research serving historical reconstruction rather than theology/literature — dating a biblical text precisely via an external chronicle.",
+      "source": "Jeremiah 25:1, 46:2; Babylonian Chronicle, 605 BCE entry (21st year of Nabopolassar)",
+      "tags": ["capstone", "event", "carchemish"]
+    },
+    {
+      "type": "Context",
+      "front": "A year after Carchemish, Judah suddenly proclaims an unscheduled public fast (Jer 36:9), and previously hostile officials react to Jeremiah's scroll with fear rather than anger. What event recorded in the Babylonian Chronicles explains this shift?",
+      "back": "The Babylonian Chronicle for 604 BCE records Nebuchadnezzar marching west into Hatti (the Levant), receiving tribute from local kings, and in the ninth month (Kislev) capturing and destroying the rebellious Philistine city of Ashkelon, 'turning the city into a ruin heap.' Jerusalem's fast, in the same ninth month, most likely reflects panic after news of Ashkelon's fate reached Judah — a rare case where a Mesopotamian chronicle and a biblical text agree down to the same month, allowing an unusually precise historical reconstruction of the years immediately preceding Jerusalem's eventual destruction by Nebuchadnezzar in 586 BCE (2 Kings 24-25).",
+      "context_logic": "Extends the Carchemish card into the following year, modeling how the course chains chronicle entries to biblical dates across the lead-up to 586 BCE — the historical hinge before the exile/Al-Yahudu material.",
+      "source": "Jeremiah 36:9; 2 Kings 24:12-16, 25; Babylonian Chronicle, 604 BCE entry",
+      "tags": ["capstone", "event", "carchemish"]
+    },
+    {
+      "type": "Concept",
+      "front": "The Al-Yahudu cuneiform tablets (published from 2014) record Judean deportees living at a Babylonian settlement literally named 'city of Judah.' What do these texts confirm, and what do they conspicuously NOT contain?",
+      "back": "They confirm, independently of the Bible, that Judean exiles were organized in a recognizable community bearing their homeland's name (originally 'Alu-ša-Yahudaya,' later 'Al-Yahudu'), living under a Babylonian/Persian 'land-for-service' system (bow-land, qaštu) in exchange for tax and military obligations — with a socioeconomic status (shushanu) that was not slavery. But the archive contains zero literary or religious texts and no evidence of worship: it is purely administrative (debt notes, crop-yield estimates, marriage contracts), so it illuminates the exiles' economic life while remaining silent on their theology or identity — which only the Bible (e.g., Ezekiel, Second Isaiah) makes explicit.",
+      "context_logic": "Tests the key methodological lesson of Unit 17: administrative archives and biblical theology are complementary but answer different questions, and neither alone can prove what the other shows.",
+      "source": "Al-Yahudu tablets (L. Pearce & C. Wunsch, eds., 2014)",
+      "tags": ["capstone", "event", "al-yahudu"]
+    },
+    {
+      "type": "Argument",
+      "front": "Jeremiah told the first exiles to 'build houses... plant gardens' in Babylon (Jer 29:5), and Second Isaiah later promised the righteous would 'possess the land forever' (Isa 60:21). How does the Al-Yahudu/Murashu evidence on land tenure sharpen the meaning of Isaiah's promise?",
+      "back": "Al-Yahudu and the related Murashu archive show exiles held land only as crown tenants under a 'land-for-service' arrangement: plots were inalienable (could not be sold) yet grantees could still fall into debt and end up leasing back their own land from creditors, permanently 'stuck' as dependents of the imperial system — true even after the return under Cyrus, since everyone remained a tenant of the Persian empire. Read against this concrete economic backdrop, Isaiah's promise that the righteous will 'possess the land forever' is not a vague hope but a pointed theological answer to a real structural problem: freedom from perpetual imperial tenancy and debt.",
+      "context_logic": "Cross-unit capstone connection (Jeremiah's exile letter, Unit 13, plus Al-Yahudu economic records, Unit 17, plus Isaiah): models the course's most sophisticated move — using administrative economic data to recover the concrete stakes behind an abstract prophetic promise.",
+      "source": "Jeremiah 29:5; Isaiah 60:21; Al-Yahudu / Murashu land-tenure records",
+      "tags": ["capstone", "event", "al-yahudu"]
+    }
+  ]
+}

@@ -1,0 +1,786 @@
+{
+  "meta": {
+    "book": "Babylonian exile / Al-Yahudu tablets",
+    "work": "Unit 17 — Al-Yahudu and the Bible",
+    "chapter": "17 Al-Yahudu and the Bible",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "17 Al-Yahudu and the Bible",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What are the Al-Yahudu tablets, and what do they document?",
+      "back": "A corpus of Akkadian cuneiform tablets from Babylonia recording the everyday economic activity (loans, receipts, land dealings) of Judean deportees settled in Babylonian villages; the corpus comprises just over a hundred texts.",
+      "context_logic": "They provide non-biblical, contemporary documentary evidence for the Judean exile community's economic and social life in Babylonia.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "cuneiform records from Babylonia documenting the economic activity of Judean deportees",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "Babylonian_exile"]
+    },
+    {
+      "type": "Context",
+      "front": "Why are the Al-Yahudu tablets described as 'unprovenanced,' and how were they published?",
+      "back": "They first surfaced on the antiquities market in the late 20th century rather than through controlled archaeological excavation, so their original findspot is unknown. The main corpus was published in two volumes: the first in 2014 edited by Laurie Pearce and Cornelia Wunsch, and a second, more recent companion volume edited by Wunsch alone.",
+      "context_logic": "Unprovenanced origin means scholars must rely entirely on internal textual evidence (names, dates, place-names) rather than archaeological context to reconstruct the community's setting.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "began to be published in the late 20th century, so their original findspot is unknown",
+      "tags": ["Context", "Unit_17", "Al-Yahudu", "publication_history"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is a 'Yahwistic' name in the Al-Yahudu tablets, and what example is given?",
+      "back": "A personal name built on the divine name of the God of Israel, which appears in cuneiform transcription as 'Yama' or 'Yahu' (paralleling Hebrew theophoric names); an example cited is the name Niryama.",
+      "context_logic": "Because the tablets are written in Akkadian cuneiform, Yahwistic names are the primary marker scholars use to identify individuals as Judean in this corpus.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "such as a person named Niryama",
+      "tags": ["Concept", "Unit_17", "Yahwistic_names", "Al-Yahudu"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the place-name 'Al-Yahudu' mean, and why is its appearance in the tablets significant?",
+      "back": "It means 'city of Judah' in cuneiform. Its appearance is significant because it is the first direct evidence, outside the Hebrew Bible, that Judean exiles lived in a settlement bearing the name of their homeland.",
+      "context_logic": "This corroborates the biblical claim of forced migration to Mesopotamia with independent, contemporary documentary evidence.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "\"city of Judah\" — in cuneiform",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "toponymy"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the Judean exile community reflected in Al-Yahudu differ from most other exiled communities of the period?",
+      "back": "Most exiled communities 'fall off the radar' after deportation and leave no further identifiable trace, whereas the Judean community was organized in a recognizable way at a place bearing their own name, allowing it to be tracked in the documentary record.",
+      "context_logic": "This distinctiveness is part of what later allows the community to persist and eventually return, unlike comparable deported peoples such as the Philistines.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "unlike most exiled communities who \"fall off the radar\"",
+      "tags": ["Contrast", "Unit_17", "Al-Yahudu", "Babylonian_exile"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does Holtz say the Al-Yahudu tablets were not the first evidence of Judeans in Babylonia?",
+      "back": "Earlier cuneiform material, most famously the Nebuchadnezzar palace archive texts recording rations issued to the exiled king Jehoiachin (Yoyakhin), had already documented Judeans' presence in Babylon; Al-Yahudu did not by itself prove that Judeans existed there.",
+      "context_logic": "This tempers the novelty of Al-Yahudu: its contribution is the richer socioeconomic detail and the community's organized settlement, not the bare fact of a Judean presence in Babylonia.",
+      "source": "Nebuchadnezzar ration texts (Jehoiachin/Yoyakhin)",
+      "source_snippet": "recording the exiled king Jehoiachin (Yoyakhin) receiving food rations",
+      "tags": ["Context", "Unit_17", "Babylonian_exile", "Jehoiachin"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the Murashu archive compare to Al-Yahudu, and what is the key limitation of that comparison?",
+      "back": "The Murashu archive, discovered in the 1890s, documents a later period than Al-Yahudu; while institutionally the two archives depict a very similar world (Al-Yahudu representing an earlier phase of the same phenomenon), no single individual can be shown to appear in both collections — there is no direct prosopographic overlap.",
+      "context_logic": "The comparison lets scholars extrapolate patterns (like land-for-service) across time even without proving continuity between specific families.",
+      "source": "Murashu archive; Al-Yahudu tablets",
+      "source_snippet": "no single individual can be shown to appear in both collections",
+      "tags": ["Contrast", "Unit_17", "Murashu_archive", "Al-Yahudu"]
+    },
+    {
+      "type": "Concept",
+      "front": "Is either the Al-Yahudu or Murashu archive a deliberately curated 'Judean archive'?",
+      "back": "No — neither archive was assembled specifically as a collection about Judeans; both are collections whose original organizing purpose remains uncertain, and Judean-related texts appear within a broader administrative context.",
+      "context_logic": "This matters methodologically: any conclusions about Judean identity from these archives must account for the fact that Judeans are incidental subjects of an administrative system, not the archive's deliberate focus.",
+      "source": "Murashu archive; Al-Yahudu tablets",
+      "source_snippet": "Neither archive is exclusively a \"Judean archive\" in the deliberate, curated sense",
+      "tags": ["Concept", "Unit_17", "Murashu_archive", "Al-Yahudu"]
+    },
+    {
+      "type": "Context",
+      "front": "What does Tero Alstola's book contribute to understanding the Al-Yahudu/Murashu archives?",
+      "back": "Alstola's book examines the socioeconomic world of Judean deportees across these Neo-Babylonian and Persian-period archives, providing analysis (e.g., counts of identifiable Judeans, social roles like organizers vs. clients) used throughout the discussion of the material.",
+      "context_logic": "Alstola's synthesis is a key secondary source for quantifying and interpreting the onomastic and economic data in the tablets.",
+      "source": "",
+      "source_snippet": "a book by Tero Alstola",
+      "tags": ["Context", "Unit_17", "Al-Yahudu", "scholarship"]
+    },
+    {
+      "type": "Argument",
+      "front": "What did Caroline Waerzeggers's review of the Pearce–Wunsch volume point out about the archive's purpose?",
+      "back": "Waerzeggers noted that one of the scribes who wrote documents at Al-Yahudu also wrote documents elsewhere, suggesting that maintaining the archive served a government purpose rather than being a purely private or communal undertaking.",
+      "context_logic": "This shifts interpretation of the archive from a self-organized Judean community record-keeping effort to an instrument of imperial administrative control.",
+      "source": "Pearce & Wunsch volume (Waerzeggers review)",
+      "source_snippet": "one of the scribes who wrote at Al-Yahudu also wrote documents elsewhere",
+      "tags": ["Argument", "Unit_17", "Al-Yahudu", "government_purpose"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What are the two competing explanations for why the Al-Yahudu archive was maintained?",
+      "back": "Either it served a government administrative purpose (supported by shared scribes working across sites, per Waerzeggers) or it was a private/communal record-keeping effort by the Judean community itself; the shared-scribe evidence favors the government-purpose explanation.",
+      "context_logic": "This bears directly on whether the Judean community should be seen as active agents shaping their own documentary record or as subjects of an externally imposed bureaucracy — a theme that recurs later regarding 'the system meeting them.'",
+      "source": "Pearce & Wunsch volume (Waerzeggers review)",
+      "source_snippet": "suggesting the archive's maintenance served a government purpose rather than a private or communal one",
+      "tags": ["Contrast", "Unit_17", "Al-Yahudu", "government_purpose"]
+    },
+    {
+      "type": "Context",
+      "front": "What historical framework does the term 'the long sixth century BCE' describe, and what happens to the cuneiform record across it?",
+      "back": "It spans the Neo-Babylonian period from the rise of Nabopolassar (Nebuchadnezzar's father), through the fall of Babylon under Nabonidus and its conquest by Cyrus the Great, into the Persian period; despite the change of imperial government, the documentary record stays remarkably stable, continuing to date documents by regnal year and simply substituting a Persian king's name for a Babylonian one.",
+      "context_logic": "This continuity shows that from an ordinary scribe's or farmer's perspective, imperial transition was administratively seamless even as its deeper political implications are still being worked out.",
+      "source": "",
+      "source_snippet": "documents continue to be dated by regnal year, simply substituting a Persian king's name for a Babylonian one",
+      "tags": ["Context", "Unit_17", "Neo-Babylonian_period", "Persian_period"]
+    },
+    {
+      "type": "Concept",
+      "front": "What genres of documents make up typical Neo-Babylonian archives?",
+      "back": "Everyday legal paperwork such as receipts, loan records, and marriage records — the ancient equivalent of documents modern people receive for purchases, loans, or marriages.",
+      "context_logic": "Recognizing these as mundane administrative genres, not literary or religious texts, sets expectations for what kind of information (and what kind of silence) to expect from Al-Yahudu.",
+      "source": "",
+      "source_snippet": "receipts, loan records, marriage records",
+      "tags": ["Concept", "Unit_17", "Neo-Babylonian_period", "archival_genres"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the difference between institutional temple archives and private family archives in the Neo-Babylonian world, and what was Holtz's own particular interest?",
+      "back": "Large institutional archives belonged to major temples (e.g., the Eanna at Uruk, the Ebabbar at Sippar), while many other Neo-Babylonian archives are private family archives kept to protect property; Holtz's own research interest is court/litigation records, though these are the rarest document category — most documents are simple debt notes ('A owes money to B').",
+      "context_logic": "Distinguishing archive types helps situate Al-Yahudu (a set of private/family-type economic records) within the broader Neo-Babylonian documentary landscape.",
+      "source": "",
+      "source_snippet": "the Eanna at Uruk, the Ebabbar at Sippar",
+      "tags": ["Context", "Unit_17", "Neo-Babylonian_period", "temple_archives"]
+    },
+    {
+      "type": "Concept",
+      "front": "Do the Al-Yahudu tablets include any literary or theological compositions?",
+      "back": "No — Samet and Holtz agree there are no literary texts among the tablets at all; they are purely everyday administrative records documenting slices of daily economic life.",
+      "context_logic": "This is the key limitation of the corpus: it can attest names, land, and status, but cannot itself tell us anything about theology or ideology — that must come from the Bible.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "there are no literary texts among these tablets at all",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "methodology"]
+    },
+    {
+      "type": "Concept",
+      "front": "What was the 'land-for-service' system under which Al-Yahudu exiles lived?",
+      "back": "The crown granted the exiles land (a system continuing from the Babylonian into the Persian period) in exchange for obligations: delivering a portion of their crops as tax and maintaining some connection to military service.",
+      "context_logic": "This shows exile was not simple captivity but an economic-administrative relationship binding the deportees to the imperial state.",
+      "source": "Al-Yahudu tablets; Murashu archive",
+      "source_snippet": "granted land by the crown... in exchange for obligations",
+      "tags": ["Concept", "Unit_17", "land-for-service", "Al-Yahudu"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is 'bow land' (qaštu), and what does the term reveal about the land grant?",
+      "back": "Qaštu is the Akkadian term for the type of land granted under the land-for-service system, literally connected to weaponry/bow — reflecting its association with a military service obligation. The term is echoed in evidence already known from the Murashu archive.",
+      "context_logic": "The term itself encodes the military dimension of the exiles' tax/service obligations to the crown.",
+      "source": "Al-Yahudu tablets; Murashu archive",
+      "source_snippet": "This land type is called \"bow land\" (qaštu), a term connected to weaponry",
+      "tags": ["Concept", "Unit_17", "land-for-service", "qaštu"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why does Holtz describe the land-for-service arrangement as a 'win-win' for exiles and crown alike?",
+      "back": "From the exiles' perspective it granted a livelihood; from the crown's perspective it secured a steady tax stream and productive use of reclaimed land.",
+      "context_logic": "This reframes exile as, at least economically, a functioning (if imposed) system rather than pure deprivation — complicating any simple narrative of exile as unmitigated hardship.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "a \"win-win\"",
+      "tags": ["Argument", "Unit_17", "land-for-service", "Al-Yahudu"]
+    },
+    {
+      "type": "Concept",
+      "front": "What other deported peoples' place-names appear alongside Al-Yahudu in these archives?",
+      "back": "Al-Gazza (associated with exiled Philistines from Gaza) and a place called Ashkelon — showing that the land-for-service settlement pattern applied to multiple deported peoples, not just Judeans.",
+      "context_logic": "This shows Judean settlement at Al-Yahudu was one instance of a general imperial deportation-and-resettlement policy, not a uniquely Judean arrangement.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "a town called Al-Gazza... and a place called Ashkelon",
+      "tags": ["Concept", "Unit_17", "land-for-service", "Philistines"]
+    },
+    {
+      "type": "Concept",
+      "front": "How did the name of the Judean settlement change over time in the tablets?",
+      "back": "The earliest documents call the settlement 'Alu-ša-Yahudaya' ('town of the Judeans'), which only later changes to 'Al-Yahudu' ('city of Judah').",
+      "context_logic": "This suggests a shift over time in how the settlement was conceived or administratively labeled, from an ethnic descriptor to something closer to a proper toponym.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "\"Alu-ša-Yahudaya\" (\"town of the Judeans\")",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "toponymy"]
+    },
+    {
+      "type": "Context",
+      "front": "How settled is scholarly understanding of the timing and process behind the Alu-ša-Yahudaya to Al-Yahudu name shift?",
+      "back": "It is still uncertain — Holtz notes the exact process and timing of that terminological shift could be revised by future discoveries.",
+      "context_logic": "This is a caution against over-interpreting the toponym's evolution as reflecting a clean, well-documented historical process.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "the exact process and timing of that shift in terminology is still uncertain",
+      "tags": ["Context", "Unit_17", "Al-Yahudu", "toponymy"]
+    },
+    {
+      "type": "Concept",
+      "front": "How did most Al-Yahudu debt notes function within the government's fiscal hierarchy?",
+      "back": "A person owing tax paid it to an intermediary, who in turn passed it on toward the central government — reflecting a middle level of the fiscal chain rather than direct payment to the crown.",
+      "context_logic": "This illustrates the layered bureaucratic structure through which the land-for-service tax obligation was actually collected.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "a person owing tax pays it to an intermediary, who in turn passes it on toward the central government",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "fiscal_hierarchy"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What does the term 'shushanu' indicate about the exiles' legal status, and how does this compare to the biblical text?",
+      "back": "Shushanu is a socioeconomic status term used in the tablets that explicitly does NOT mean slavery or enslavement. This is notable because, relying on the Bible alone, one might assume the exiles were slaves — but the biblical narrative is itself ambiguous ('blurry') about their exact status.",
+      "context_logic": "The cuneiform evidence supplies a status term with real legal content, correcting/nuancing an assumption that a purely biblical reading might invite.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "explicitly not a term for slavery or enslavement",
+      "tags": ["Contrast", "Unit_17", "shushanu", "Al-Yahudu"]
+    },
+    {
+      "type": "Concept",
+      "front": "What do the annual date-yield estimate visits documented at Al-Yahudu show?",
+      "back": "Government officials visited Judean farmland on a specific day each year (consistent within a couple of days across different years) to estimate the yield of the ripening date crop, recording each Judean's plot and how much he would owe.",
+      "context_logic": "This is a rare, concrete window into how the imperial authority actively managed reclaimed land and the agricultural economy, entirely independent of biblical interest.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "visiting Judean farmland on a specific day each year... to estimate the yield of the ripening date crop",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "agricultural_economy"]
+    },
+    {
+      "type": "Concept",
+      "front": "How did Judean farmers at Al-Yahudu manage the cost of plow oxen?",
+      "back": "Since a plow animal was a major investment, individuals pooled resources to jointly own an ox-team and share the yield/loan arrangements — a cooperative investment structure, though not quite a 'banking system.'",
+      "context_logic": "This shows a grassroots economic cooperation among the exiles distinct from the government-imposed tax/land system.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "individuals pooled resources to jointly own and share the yield/loan arrangements of an ox-team",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "agricultural_economy"]
+    },
+    {
+      "type": "Context",
+      "front": "Why are the date-yield and plow-ox documents valuable independent of any biblical connection?",
+      "back": "They give a rare, direct window into how the imperial authority actively managed reclaimed land and the agricultural economy of the deportee community — evidence that exists on its own terms, apart from any interest in illuminating the Bible.",
+      "context_logic": "This models the methodological principle (developed later in the unit) of reading the cuneiform material on its own terms before comparing it to biblical text.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "independent of any biblical interest",
+      "tags": ["Context", "Unit_17", "Al-Yahudu", "methodology"]
+    },
+    {
+      "type": "Concept",
+      "front": "What social role did figures like Ahiqar and Ahikam play in the Al-Yahudu records, according to Alstola?",
+      "back": "They were upwardly mobile organizers/managers, appearing repeatedly one level above the sharecroppers, rather than ordinary tenant-farmers; per Alstola's book, most ordinary Judeans were not managers but clients receiving loans from such organizers.",
+      "context_logic": "This shows social stratification within the Judean deportee community itself, not just a flat mass of equally-situated exiles.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "figures such as Ahiqar and Ahikam appear repeatedly, functioning one level above the sharecroppers",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "social_stratification"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Jeremiah 29 (Jeremiah's letter to the exiles) instruct the Judean deportees to do?",
+      "back": "It urges the exiles to settle down and not rebel against Babylon, telling them to 'build houses' and 'plant gardens.'",
+      "context_logic": "This biblical text is the natural starting point for thinking about how exiles were expected to establish long-term economic lives in Babylonia — precisely the kind of settled agricultural life the Al-Yahudu tablets document.",
+      "source": "Jeremiah 29",
+      "source_snippet": "\"build houses\" and \"plant gardens\"",
+      "tags": ["Verse", "Unit_17", "Jeremiah_29", "Babylonian_exile"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the timing of the Al-Yahudu economic records relate to the addressees of Jeremiah's letter?",
+      "back": "Holtz argues the Al-Yahudu archive's texts likely represent the generation after the original exiles; the first generation were the actual deportees (someone's father), while the documents mostly reflect their children — meaning Jeremiah's letter's addressees correspond to roughly the generation just before or around when these economic records begin.",
+      "context_logic": "This lets the archive be read as evidence of the generation living out Jeremiah's instruction to settle and build a durable economic life in exile.",
+      "source": "Jeremiah 29; Al-Yahudu tablets",
+      "source_snippet": "the documents mostly reflect their children",
+      "tags": ["Verse-Text Relation", "Unit_17", "Jeremiah_29", "Al-Yahudu"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does Holtz distinguish between the 'first generation' and 'second generation' of exiles when interpreting Al-Yahudu?",
+      "back": "The first generation were the actual deportees taken from Judah, while the Al-Yahudu documents mostly reflect the activity of their children — a distinction important for correctly matching the archive's chronology to biblical references like Jeremiah's letter.",
+      "context_logic": "Without this generational distinction, one might mistakenly assume the tablets directly document the original deportation experience rather than its aftermath.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "the first generation would be the actual deportees... the documents mostly reflect their children",
+      "tags": ["Context", "Unit_17", "Al-Yahudu", "Babylonian_exile"]
+    },
+    {
+      "type": "Concept",
+      "front": "What kind of individual 'resolution' does Al-Yahudu offer that the Hebrew Bible itself rarely provides?",
+      "back": "We know the names of individual, ordinary Judeans — a level of detail the Bible rarely provides, since it usually names only prominent figures, not the ordinary people around them.",
+      "context_logic": "This is one of the most exciting aspects of the corpus per Holtz: it populates the 'silent majority' of exile history that the Bible passes over.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "a level of individual \"resolution\" the Hebrew Bible itself rarely provides",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "Yahwistic_names"]
+    },
+    {
+      "type": "Context",
+      "front": "Has any known biblical figure been identified directly in the Al-Yahudu tablets?",
+      "back": "No known biblical figure has yet been identified directly in the tablets, which statistically would be unlikely given the corpus's size and the population's scale.",
+      "context_logic": "This tempers expectations: the value of the tablets lies in illuminating ordinary Judean life, not in cross-referencing named biblical characters.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "No known biblical figure has yet been identified directly in the Yehudu tablets",
+      "tags": ["Context", "Unit_17", "Al-Yahudu", "methodology"]
+    },
+    {
+      "type": "Context",
+      "front": "What is notable about the person named 'Isaiah' who appears in cuneiform sources related to this period?",
+      "back": "A person named Isaiah does appear in a different, non-Al-Yahudu cuneiform archive, but he is not the same as the biblical prophet — a coincidental name match, not an identification.",
+      "context_logic": "This is a caution against over-eager identification of cuneiform names with biblical figures based on name alone.",
+      "source": "",
+      "source_snippet": "a person named Isaiah does appear in a different, non-Yehudu cuneiform archive, but is not the same as the biblical prophet",
+      "tags": ["Context", "Unit_17", "Al-Yahudu", "methodology"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why is a Yahwistic name only an imperfect proxy for identifying someone as Judean in these archives?",
+      "back": "As far as we can tell, Yahwistic ('Yahu') names are used only by Judeans in this corpus, but the reverse isn't necessarily true — Judeans might also use non-Yahwistic names. Since most ANE names of the period are theophoric generally, 'who is Judean' rests entirely on the assumption that a Yahwistic name marks a Judean.",
+      "context_logic": "This is a key methodological caveat: the count of identifiable Judeans is necessarily an undercount, since Judeans with non-Yahwistic names are invisible to this method.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "used only by Judeans in this corpus — though the reverse isn't necessarily true",
+      "tags": ["Concept", "Unit_17", "Yahwistic_names", "methodology"]
+    },
+    {
+      "type": "Concept",
+      "front": "How can genealogical information in the tablets extend identification of Judeans beyond the named individual?",
+      "back": "Documents typically record 'son of X' or 'daughter of X,' allowing scholars to extend Judean identification one generation further via partial genealogies, even when the immediate individual's own name isn't Yahwistic.",
+      "context_logic": "This patronymic/matronymic data partially compensates for the imperfection of the Yahwistic-name-as-proxy method.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "documents typically record \"son of X\" or \"daughter of X,\" allowing partial genealogies",
+      "tags": ["Concept", "Unit_17", "Yahwistic_names", "genealogy"]
+    },
+    {
+      "type": "Context",
+      "front": "By Alstola's count, how many identifiable Judeans appear across cuneiform records overall, and over what span?",
+      "back": "Roughly 290 identifiable Judeans across about two centuries — a fragmentary, 'burst of light' kind of record rather than a continuous one.",
+      "context_logic": "This quantifies just how partial the cuneiform onomastic evidence is, cautioning against treating it as a complete census of the exile community.",
+      "source": "Al-Yahudu tablets and related cuneiform archives",
+      "source_snippet": "roughly 290 identifiable Judeans across about two centuries",
+      "tags": ["Context", "Unit_17", "Yahwistic_names", "Al-Yahudu"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the subject of Holtz's own recent research discussed in this conversation?",
+      "back": "The motif of name-giving in Second Isaiah (chapters 40–66), a section of Isaiah addressed to a community later than the original Isaiah of the Assyrian-crisis period, and which explicitly mentions Cyrus.",
+      "context_logic": "Locating Second Isaiah in the Persian-period context connects it directly to the same historical world (Cyrus, exile community) documented administratively at Al-Yahudu.",
+      "source": "",
+      "source_snippet": "the motif of name-giving in Second Isaiah (chapters 40–66)",
+      "tags": ["Context", "Unit_17", "Second_Isaiah", "Yahwistic_names"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Isaiah 44:5 say about future name-declarations among the people?",
+      "back": "\"This one will say, I belong to the LORD; that one will call himself by the name of Jacob; another will write on his hand, 'The LORD's,' and adopt the name of Israel.\"",
+      "context_logic": "The verse envisions a future scenario of people actively declaring/adopting names/labels tied to Israel's God — the very practice of name-giving that Holtz connects to real onomastic anxiety in exile.",
+      "source": "Isaiah 44:5",
+      "source_snippet": "another will write on his hand, 'The LORD's,' and adopt the name of Israel",
+      "tags": ["Verse", "Unit_17", "Second_Isaiah", "Isaiah_44_5"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Holtz interpret Isaiah 44:5 in light of the Al-Yahudu evidence about Yahwistic names?",
+      "back": "He interprets it as reflecting real anxiety about name-giving practices among Judeans in exile, implying that not every 'Israelite' was in fact using a Judean/Yahwistic name — a concern that dovetails with the archive's evidence that Yahwistic naming was inconsistent even among Judeans.",
+      "context_logic": "This connects a specific prophetic text to a concrete social reality attested independently in the cuneiform onomastic record.",
+      "source": "Isaiah 44:5; Al-Yahudu tablets",
+      "source_snippet": "reflecting real anxiety about name-giving practices among Judeans in exile",
+      "tags": ["Verse-Text Relation", "Unit_17", "Second_Isaiah", "Yahwistic_names"]
+    },
+    {
+      "type": "Context",
+      "front": "What does Holtz's research subject named 'Isaiah' at Al-Yahudu reveal about naming within a single family?",
+      "back": "This Yahwistic-named Judean man had a daughter given a name invoking a different, non-Israelite goddess — showing that even within families using the divine name of Israel, other deities' names could still be adopted.",
+      "context_logic": "This is direct onomastic evidence of religious/naming 'mixing' within an ordinary Judean family, without necessarily indicating any felt problem with doing so day-to-day.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "had a daughter given a name invoking a different, non-Israelite goddess",
+      "tags": ["Context", "Unit_17", "Al-Yahudu", "Yahwistic_names"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the Isidore Twersky analogy that Holtz (citing his teacher Jeffrey Tigay) uses to caution against reading too much into names?",
+      "back": "Isidore (Isidor) Twersky, a noted 20th-century Jewish-studies scholar, bore a name literally meaning 'gift of Isis' despite his impeccable credentials as a Jewish monotheist — showing that name choice on the ground may often be theologically neutral, regardless of its etymological divine association.",
+      "context_logic": "This modern parallel cautions against assuming every theophoric name reflects active religious allegiance, even though the ancient world in general is thought to have cared more about names' divine associations than moderns typically assume.",
+      "source": "",
+      "source_snippet": "whose name literally means \"gift of Isis\" despite his impeccable credentials as a Jewish monotheist",
+      "tags": ["Concept", "Unit_17", "Yahwistic_names", "methodology"]
+    },
+    {
+      "type": "Argument",
+      "front": "What tension does Holtz identify between ancient attitudes toward divine names and how moderns tend to read them?",
+      "back": "The ancient world in general is thought to have cared more about a name's divine associations than moderns typically assume, yet in practice name choice on the ground (as with Twersky) may often have been theologically neutral — so neither extreme (ancient names always meaningful, or always meaningless) should be assumed.",
+      "context_logic": "This nuance is essential for correctly weighing what Yahwistic/non-Yahwistic naming patterns in Al-Yahudu can and cannot tell us about actual religious commitment.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "name choice on the ground may often be theologically neutral",
+      "tags": ["Argument", "Unit_17", "Yahwistic_names", "methodology"]
+    },
+    {
+      "type": "Argument",
+      "front": "Was Second Isaiah's disapproval of mixed theophoric names representative of general popular sentiment?",
+      "back": "Likely not — the prophet clearly views the phenomenon as a sign of the community losing its connection to its ancestral deity, but this is probably a minority, prophetic viewpoint rather than a description of how ordinary people on the street actually felt about mixed names.",
+      "context_logic": "This distinguishes the prophetic literary voice (ideologically charged) from the archival/onomastic evidence (comparatively neutral), each requiring separate interpretive weight.",
+      "source": "",
+      "source_snippet": "though this is likely a minority, prophetic viewpoint rather than a description of general popular sentiment",
+      "tags": ["Argument", "Unit_17", "Second_Isaiah", "Yahwistic_names"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Heschel's observation that prophets speak 'one octave too high' mean for interpreting Second Isaiah's rhetoric about names?",
+      "back": "Prophets are inherently not representative voices; a prophet may be pushing the community in a direction it wasn't naturally going, so his rhetoric tells us about his own agenda more than about actual popular practice.",
+      "context_logic": "This principle explains why the strong prophetic critique of mixed names in Second Isaiah need not conflict with the archival evidence of common, unremarkable mixed naming at Al-Yahudu.",
+      "source": "",
+      "source_snippet": "prophets speak \"one octave too high\"",
+      "tags": ["Concept", "Unit_17", "Second_Isaiah", "methodology"]
+    },
+    {
+      "type": "Context",
+      "front": "Where do the Philistines appear in the same archives as the Judean deportees?",
+      "back": "They appear at places called 'Little Ashkelon' and 'Little Gaza (Aza)' — a comparandum to the Judean settlements, reflecting the same land-for-service deportation pattern.",
+      "context_logic": "This shows the Philistines underwent the same kind of forced displacement and administrative resettlement as the Judeans.",
+      "source": "Al-Yahudu tablets and related archives",
+      "source_snippet": "places called \"Little Ashkelon\" and \"Little Gaza (Aza)\"",
+      "tags": ["Context", "Unit_17", "Philistines", "land-for-service"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the fate of the Philistine deportee community differ from that of the Judeans?",
+      "back": "Everything we know about the Philistines afterward comes only from the Hebrew Bible; their community apparently did not persist as a recognizable, returning group the way the Judean community did.",
+      "context_logic": "This contrast highlights that displacement alone doesn't explain communal survival — something else about the Judean case allowed continuity that the Philistine case lacked.",
+      "source": "",
+      "source_snippet": "their community apparently did not persist as a recognizable, returning group",
+      "tags": ["Contrast", "Unit_17", "Philistines", "Babylonian_exile"]
+    },
+    {
+      "type": "Argument",
+      "front": "What does Holtz suggest was the shared predicament of displaced Judeans and Philistines, and what differed?",
+      "back": "Both faced a shared identity crisis as dislocated communities, but something distinctive allowed the Judean community specifically to 'stick' and eventually rebuild, whereas the Philistine community did not.",
+      "context_logic": "This frames Judean communal persistence as historically exceptional rather than an automatic outcome of exile, inviting further inquiry (pursued via Ezekiel/Second Isaiah) into what that distinctive factor was.",
+      "source": "",
+      "source_snippet": "something distinctive allowed the Judean community specifically to \"stick\"",
+      "tags": ["Argument", "Unit_17", "Philistines", "Babylonian_exile"]
+    },
+    {
+      "type": "Context",
+      "front": "How does Ezekiel connect geographically and generationally to Holtz's Al-Yahudu 'Isaiah'?",
+      "back": "Ezekiel is probably a generation or half-generation younger than Holtz's Al-Yahudu Isaiah and lived in the same general area — the river Kebar/canal is mentioned in cuneiform records (though not specifically in the Al-Yahudu texts), though the exact location of Al-Yahudu itself remains unproven on the map.",
+      "context_logic": "This tentative geographic/generational link is what allows Kopilovitz to bring Ezekiel's theology into dialogue with the Al-Yahudu material at all.",
+      "source": "Ezekiel",
+      "source_snippet": "the river Kebar/canal is mentioned in cuneiform records",
+      "tags": ["Context", "Unit_17", "Ezekiel", "Al-Yahudu"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Ezekiel 36:20 say about how the nations reacted to the exiled Israelites?",
+      "back": "\"They came to the nations wherever they went, and profaned My holy name, in that it was said of them, 'These are the people of the LORD, yet they had to go out of His land.'\"",
+      "context_logic": "This verse frames the exile as a reputational problem for God among the nations, not merely a punishment or hardship for Israel.",
+      "source": "Ezekiel 36:20",
+      "source_snippet": "profaned My holy name... 'These are the people of the LORD, yet they had to go out of His land'",
+      "tags": ["Verse", "Unit_17", "Ezekiel", "Ezekiel_36_20"]
+    },
+    {
+      "type": "Argument",
+      "front": "What does Ariel Kopilovitz argue Ezekiel 36:20 reveals about the theological significance of the exile?",
+      "back": "Kopilovitz shows that Ezekiel 36:20 develops a theology in which the exile's significance is really about God's reputation, not the Israelites themselves — and notes this is not the Judeans' own self-description but rather what outsiders were reportedly saying about them.",
+      "context_logic": "This reframes the exile's meaning in Ezekiel away from Israel-centered suffering toward a God-centered concern about divine reputation among the nations, an argument developed further via the material-culture evidence in the next paragraph.",
+      "source": "Ezekiel 36:20",
+      "source_snippet": "the exile's significance is really about God's reputation, not the Israelites themselves",
+      "tags": ["Argument", "Unit_17", "Ezekiel", "Ezekiel_36_20"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the cuneiform 'dingir' determinative, and what does its use in Al-Yahudu names reveal?",
+      "back": "The 'dingir'/star sign is a cuneiform determinative marking a following name as divine. None of the scribes at Al-Yahudu bears a Judean (Yahwistic) name themselves, yet when these non-Judean scribes write names containing the divine element of Israel's God, they correctly mark it with the dingir sign — showing they recognized that element as a genuine divine name.",
+      "context_logic": "This is material (scribal) evidence, independent of any biblical text, that outsiders recognized Yahwistic names as referencing 'the people of God.'",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "correctly mark it with the cuneiform \"determinative\" sign for deities",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "dingir"]
+    },
+    {
+      "type": "Argument",
+      "front": "How does Kopilovitz connect the dingir-marking evidence to Ezekiel 36:20?",
+      "back": "Kopilovitz connects Ezekiel 36:20 to this material culture: the correct dingir-marking by non-Judean scribes shows outsiders recognized the Yahwistic name element as genuinely divine — i.e., that these were 'the people of God' — paralleling Ezekiel's framing that outsiders spoke of the exiles as 'the people of the LORD.'",
+      "context_logic": "This is a rare case where an administrative/scribal detail (the dingir sign) and a prophetic theological claim (Ezekiel 36:20) reinforce each other independently.",
+      "source": "Ezekiel 36:20; Al-Yahudu tablets",
+      "source_snippet": "these were \"the people of God\"",
+      "tags": ["Argument", "Unit_17", "Ezekiel_36_20", "dingir"]
+    },
+    {
+      "type": "Concept",
+      "front": "Who likely applied the place-name 'Al-Yahudu,' and why does this matter for Ezekiel's theology?",
+      "back": "The name was likely applied by scribes/administrators, not chosen by the Judeans themselves, yet it still preserves their connection to their homeland — which for Ezekiel is precisely the point requiring divine redemption 'for the sake of My name.'",
+      "context_logic": "Even an externally-imposed administrative label ends up preserving the community's identity link to Judah, which Ezekiel frames as bound up with God's own reputation and redemptive action.",
+      "source": "Ezekiel; Al-Yahudu tablets",
+      "source_snippet": "for the sake of My name",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "Ezekiel"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does Holtz say a Yahwistic personal name alone cannot prove theological allegiance?",
+      "back": "Using a deity's name in a personal name doesn't, on its own, prove theological allegiance — it could be purely formal, as with Isidore Twersky's name.",
+      "context_logic": "This is the core limitation of using the administrative/onomastic record alone to infer religious identity or belief.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "doesn't, on its own, prove theological allegiance",
+      "tags": ["Concept", "Unit_17", "methodology", "Yahwistic_names"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why does Holtz say the Hebrew Bible remains essential even though the Al-Yahudu documents are purely administrative?",
+      "back": "It is only the Hebrew Bible's explicit ideological/theological discourse (e.g., in Ezekiel or Isaiah) that confirms someone in antiquity really was reading these situations — the community's use of names, land, and status — as matters of identity; the cuneiform texts alone leave that inference speculative.",
+      "context_logic": "This is the central methodological payoff of the unit: the administrative and literary/theological corpora are complementary, each supplying what the other lacks.",
+      "source": "",
+      "source_snippet": "It is only the Hebrew Bible's explicit ideological/theological discourse... that confirms someone in antiquity really was reading these situations... as matters of identity",
+      "tags": ["Argument", "Unit_17", "methodology", "Ezekiel"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does 'combining the two corpora' (cuneiform and biblical) allow scholars to infer that neither could alone?",
+      "back": "Combining the two corpora licenses inferring that identity really was at stake for the exile community (names, land, status read as matters of Judean identity), even though the cuneiform texts alone would leave that inference merely speculative.",
+      "context_logic": "This crystallizes the unit's overarching comparative-method argument, later restated as 'dancing at two weddings.'",
+      "source": "",
+      "source_snippet": "Combining the two corpora... licenses inferring that identity really was at stake",
+      "tags": ["Concept", "Unit_17", "methodology", "Al-Yahudu"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Ezra 1 (Cyrus's edict) acknowledge about the Judean community after the return began?",
+      "back": "Ezra 1 itself acknowledges that some people would stay behind in Babylon while others returned and were supported by those who remained.",
+      "context_logic": "This biblical text documents, from within the tradition itself, that the exile community split rather than returning as a single unit.",
+      "source": "Ezra 1",
+      "source_snippet": "acknowledges that some people would stay behind in Babylon while others returned",
+      "tags": ["Verse", "Unit_17", "Ezra_1", "Cyrus"]
+    },
+    {
+      "type": "Context",
+      "front": "What real historical bifurcation of the Judean community does the Al-Yahudu material, read alongside Ezra 1, document?",
+      "back": "One branch returned to the land of Israel while another remained in Babylon; many of the Al-Yahudu-related texts postdate the return under Cyrus, showing the remaining Babylonian branch continued its economic life there.",
+      "context_logic": "This connects the archive's later chronology directly to the post-Cyrus period addressed in Ezra, showing the split community documented in the Bible had an ongoing material counterpart in Babylonia.",
+      "source": "Ezra 1; Al-Yahudu tablets",
+      "source_snippet": "a real bifurcation of the Judean community",
+      "tags": ["Context", "Unit_17", "Ezra_1", "Babylonian_exile"]
+    },
+    {
+      "type": "Argument",
+      "front": "What did both the returning and remaining branches of the Judean community have in common after Cyrus's edict?",
+      "back": "Both branches remained subject to the same higher Persian imperial authority — a minority-community situation like that of the Babylonians themselves at this later point in the Persian empire.",
+      "context_logic": "This underscores that 'return' did not mean full political independence; both halves of the community remained minorities within the Persian imperial system.",
+      "source": "Ezra 1",
+      "source_snippet": "both branches remaining subject to the same higher Persian imperial authority",
+      "tags": ["Argument", "Unit_17", "Ezra_1", "Persian_period"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Why does Holtz say the cuneiform record from Mesopotamia is so much richer than the Aramaic papyrus record from Elephantine?",
+      "back": "The Elephantine archive is a comparandum documenting another minority Jewish community subject to empire (alongside Egyptians), written in Aramaic on papyrus; but clay cuneiform tablets survive far better than organic materials like papyrus (a clay tablet can only be destroyed by breaking it), which is part of why the cuneiform record is so much richer than the Aramaic one.",
+      "context_logic": "This is a material-preservation explanation for an evidentiary asymmetry between two otherwise comparable minority-diaspora archives.",
+      "source": "Elephantine papyri",
+      "source_snippet": "cuneiform on clay survives far better than organic materials like papyrus",
+      "tags": ["Contrast", "Unit_17", "Elephantine", "preservation"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Isaiah 60 promise about possessing the land?",
+      "back": "The prophet promises that 'the righteous will possess the land forever.'",
+      "context_logic": "This promise of permanent possession stands in tension with the actual economic conditions of imperial land-tenancy documented in the Persian-period archives.",
+      "source": "Isaiah 60",
+      "source_snippet": "the righteous will possess the land forever",
+      "tags": ["Verse", "Unit_17", "Isaiah_60", "land-for-service"]
+    },
+    {
+      "type": "Context",
+      "front": "What does the Murashu archive show about the reality of land tenure under the Persian imperial system?",
+      "back": "Original land-grantees sometimes ended up leasing their own land back from others because they could not pay their tax burden; since these plots were inalienable (could not be sold), people were effectively 'stuck' in a cycle of debt-driven re-leasing. This evidence has not yet been found for Al-Yahudu itself.",
+      "context_logic": "This shows that under both Babylonian and Persian rule, everyone was effectively a tenant of the empire — even land granted for service was not truly one's own to freely dispose of.",
+      "source": "Murashu archive",
+      "source_snippet": "original land-grantees sometimes ended up leasing their own land back from others",
+      "tags": ["Context", "Unit_17", "Murashu_archive", "land-for-service"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Holtz read Isaiah 60's promise of possessing the land 'forever' against the economic backdrop of imperial tenancy?",
+      "back": "Read against the Murashu evidence of debt-driven re-leasing and inalienable, imperially-controlled land, Isaiah's promise is revolutionary: it envisions freedom from this cycle of imperial tenancy and debt — arguably a theological response to a concrete economic situation.",
+      "context_logic": "This is a key example of using cuneiform economic data to sharpen the historical stakes of a biblical prophetic promise that might otherwise read as generic.",
+      "source": "Isaiah 60; Murashu archive",
+      "source_snippet": "a theological response to a concrete economic situation",
+      "tags": ["Verse-Text Relation", "Unit_17", "Isaiah_60", "land-for-service"]
+    },
+    {
+      "type": "Concept",
+      "front": "Does the Hebrew Bible ever mention a place called 'Al-Yahudu' by name?",
+      "back": "No — the Bible never mentions 'Al-Yahudu' by name (though Ezekiel does mention other Babylonian places); this toponym would be entirely unknown without the tablets.",
+      "context_logic": "This is a clear limit on what the biblical text alone can tell us about the settlement geography of the exile.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "the Hebrew Bible never actually mentions a place called \"Al-Yahudu\" by name",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "methodology"]
+    },
+    {
+      "type": "Concept",
+      "front": "Do the Al-Yahudu tablets provide any evidence that this community relocated or returned to Israel?",
+      "back": "No — as far as the documents show, this population stayed in place in Babylonia for a long time; there is no evidence in the tablets of any part of this community relocating or returning to Israel.",
+      "context_logic": "This limits what can be inferred about the fate of the specific Al-Yahudu community relative to the broader biblical 'return' narrative.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "we have no evidence in the tablets that any part of this community relocated or returned to Israel",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "methodology"]
+    },
+    {
+      "type": "Context",
+      "front": "What partial parallel to a 'return' does the community from Neirab offer?",
+      "back": "A different community, from a place called Neirab, did move its cuneiform archive back to its original location in Syria — demonstrating that such a 'return paradigm' (archives written in one place but discovered in another, reflecting community relocation) is at least attested elsewhere, even though it isn't shown for Al-Yahudu.",
+      "context_logic": "This shows the 'silence' in Al-Yahudu about return is not because such returns were impossible in this world, but simply that this specific archive doesn't happen to document one.",
+      "source": "Neirab archive",
+      "source_snippet": "moved its cuneiform archive back to its original location in Syria",
+      "tags": ["Context", "Unit_17", "Neirab", "Babylonian_exile"]
+    },
+    {
+      "type": "Concept",
+      "front": "Is there any evidence for religious worship in the Al-Yahudu archive?",
+      "back": "No — there is no evidence for religious worship of any kind; using the divine name of Israel in personal names is about as far as the evidence for religious practice goes. The archive does mention temples in general, leaving open the possibility that a temple to the God of Israel might yet be identified.",
+      "context_logic": "This underscores how thin the religious evidence from the administrative record is compared to the rich theological discourse of the Bible.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "using the divine name of Israel in personal names is about as far as the evidence for religious practice goes",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "religious_practice"]
+    },
+    {
+      "type": "Argument",
+      "front": "Did the Judean community at Al-Yahudu organize itself, or was it organized externally, per Holtz?",
+      "back": "Holtz argues strongly for external organization: the government appears to be organizing the community, not the community organizing itself around the cuneiform system, per a colleague's formulation, 'It's not them meeting the system, it's the system meeting them.'",
+      "context_logic": "This reframes the community's relationship to Babylonian bureaucracy as imposed rather than voluntarily adopted.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "\"It's not them meeting the system, it's the system meeting them\"",
+      "tags": ["Argument", "Unit_17", "Al-Yahudu", "government_purpose"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the 'system meeting them' formulation correct earlier scholarly readings of the Judean community?",
+      "back": "It corrects earlier, more excited scholarly readings that framed the Judeans as eagerly 'adopting' Babylonian legal culture, replacing that voluntaristic picture with one of externally imposed administrative control.",
+      "context_logic": "This is a historiographical corrective showing how interpretation of the same evidence has shifted with more careful analysis.",
+      "source": "",
+      "source_snippet": "a corrective to earlier, more excited scholarly readings",
+      "tags": ["Contrast", "Unit_17", "Al-Yahudu", "government_purpose"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the key evidence that Judeans themselves were not making the administrative choices at Al-Yahudu?",
+      "back": "None of the scribes bear Judean names — the community had to submit to the local (non-Judean) bureaucracy rather than administering itself.",
+      "context_logic": "This is direct evidence, from the roster of scribal names, that the administrative system was externally staffed and imposed.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "none of the scribes bear Judean names",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "government_purpose"]
+    },
+    {
+      "type": "Context",
+      "front": "Did individual Judeans have any personal influence within this externally-run bureaucracy?",
+      "back": "Yes — some individual Judeans appear to have cultivated advantageous personal connections with particular scribes, even though the overall system was run by non-Judean administrators.",
+      "context_logic": "This nuances the 'system meeting them' picture: individual agency and relationship-building could still operate within an externally imposed structure.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "some individual Judeans appear to have cultivated advantageous personal connections with particular scribes",
+      "tags": ["Context", "Unit_17", "Al-Yahudu", "government_purpose"]
+    },
+    {
+      "type": "Concept",
+      "front": "What division of scribal labor did Holtz observe at Al-Yahudu?",
+      "back": "The everyday scribe who wrote routine documents for a given individual did not write the higher-order official records (like the date-yield estimates); those were handled by a different, apparently higher-ranking scribe, possibly sent specially from Babylon for that purpose.",
+      "context_logic": "This scribal hierarchy shows a layered bureaucracy distinguishing routine local paperwork from higher-order administrative oversight functions.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "a different, apparently higher-ranking scribe possibly sent specially from Babylon",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "scribal_hierarchy"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the quality of day-to-day scribal work at Al-Yahudu compare to major urban centers?",
+      "back": "It is noticeably lower quality (less neat, more error-prone), consistent with Al-Yahudu being a peripheral, non-urban settlement rather than a major city, even though it retained some connection to Babylon (some individuals traveled there for business).",
+      "context_logic": "This scribal quality gap is itself evidence for Al-Yahudu's peripheral status within the broader Babylonian administrative and urban hierarchy.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "of noticeably lower quality... than that of major urban centers",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "scribal_hierarchy"]
+    },
+    {
+      "type": "Context",
+      "front": "What does Cornelia Wunsch's second volume contribute regarding the scribes at Al-Yahudu?",
+      "back": "It works out many of the scribal connections in detail, including the possibility that scribes were rotating through Al-Yahudu on a kind of temporary posting or training assignment before moving on.",
+      "context_logic": "This detailed scribal-network analysis supports the broader picture of Al-Yahudu as administratively subordinate to, and staffed from, larger centers.",
+      "source": "Al-Yahudu tablets (Wunsch companion volume)",
+      "source_snippet": "Cornelia Wunsch's second volume works out many of these scribal connections in detail",
+      "tags": ["Context", "Unit_17", "Al-Yahudu", "publication_history"]
+    },
+    {
+      "type": "Context",
+      "front": "What does the marriage contract published by Kathleen Abraham document?",
+      "back": "A marriage contract with Judean witnesses in which the bride is Judean but the groom apparently is not.",
+      "context_logic": "This is a rare, concrete documentary case of intermarriage involving a Judean woman, offering a data point on communal boundaries in practice.",
+      "source": "Al-Yahudu tablets (Kathleen Abraham publication)",
+      "source_snippet": "a marriage contract with Judean witnesses in which the bride is Judean but the groom apparently is not",
+      "tags": ["Context", "Unit_17", "Al-Yahudu", "intermarriage"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why does Holtz caution against assuming this Judean-bride/non-Judean-groom marriage was seen as a 'tragedy'?",
+      "back": "He stresses we cannot know how anyone involved felt about it — whether it was seen as a 'tragedy' (as in Fiddler on the Roof) or was unremarkable; the mother of the bride, at least, does not appear troubled by it in the text.",
+      "context_logic": "This is a caution against retrojecting later (or fictionalized/modern) attitudes toward intermarriage onto this ancient document.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "whether it was seen as a \"tragedy\"... or was unremarkable",
+      "tags": ["Argument", "Unit_17", "Al-Yahudu", "intermarriage"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the fundamental interpretive limit of this marriage document, per Holtz?",
+      "back": "The documents give no access to anyone's inner feelings or the groom's own identity — only the bare fact that the marriage took place.",
+      "context_logic": "This exemplifies a recurring limitation of the administrative corpus: it records outcomes/facts but not motivations, feelings, or self-understanding.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "the documents give no access to anyone's inner feelings",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "methodology"]
+    },
+    {
+      "type": "Argument",
+      "front": "What example of potential anachronism does Holtz give regarding Judeans and oath-taking, and why is it a caution?",
+      "back": "Contemporary court-procedure documents (not necessarily from Al-Yahudu itself) show Judeans involved in legal proceedings taking oaths by foreign deities or by the king — something later rabbinic law would strictly forbid (rabbinic law even prohibits appearing before non-Jewish courts). Whether or not this 'meant' anything to the participants, the fact that it happened is itself informative.",
+      "context_logic": "This is Holtz's central anachronism warning: it would be wrong to impose modern or even rabbinic Jewish sensibilities on this earlier period's actual legal practice.",
+      "source": "",
+      "source_snippet": "taking oaths by foreign deities or by the king",
+      "tags": ["Argument", "Unit_17", "methodology", "anachronism"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why is Holtz skeptical that anything can be concluded about Sabbath observance from the Al-Yahudu documents?",
+      "back": "The documents do not indicate the day of the week on which transactions occurred (scholars are still working out how to determine this); and even if the day of the week could be recovered, it would be anachronistic to assume 6th-century-BCE Sabbath practice matched later rabbinic (or even 7th-century-CE) norms.",
+      "context_logic": "This is another instance of Holtz's anachronism caution, specifically warning against projecting later halakhic conceptions of Sabbath violation back onto this period.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "there is no reason to project later halakhic conceptions of Sabbath violation that far back",
+      "tags": ["Argument", "Unit_17", "methodology", "anachronism"]
+    },
+    {
+      "type": "Concept",
+      "front": "Does the Al-Yahudu archive show any evidence connecting the exile to biblical literary composition?",
+      "back": "No — Holtz says the Al-Yahudu material offers essentially nothing on this question; there is no evidence of Hebrew scribal/literary activity in this specific archive.",
+      "context_logic": "This absence doesn't disprove that biblical composition (e.g., Ezekiel's book) was happening among this community — it simply means this administrative archive is not the place such literary activity would be expected to leave a trace.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "there is no evidence of Hebrew scribal/literary activity in this specific archive",
+      "tags": ["Concept", "Unit_17", "Al-Yahudu", "methodology"]
+    },
+    {
+      "type": "Context",
+      "front": "What linguistic detail on some Al-Yahudu-related tablets hints at a language closer to Hebrew?",
+      "back": "Some tablets (from Al-Yahudu and elsewhere) include Aramaic summaries inscribed on them — a language much closer to Hebrew than Akkadian — and there have even been suggestions some inscriptions might be Hebrew, though Holtz cannot recall the specific evidence.",
+      "context_logic": "This is a faint but suggestive trace of the exiles' own linguistic world peeking through an otherwise purely Akkadian administrative record.",
+      "source": "Al-Yahudu tablets",
+      "source_snippet": "some tablets... include Aramaic summaries inscribed on them",
+      "tags": ["Context", "Unit_17", "Al-Yahudu", "Aramaic"]
+    },
+    {
+      "type": "Argument",
+      "front": "What comparative-method principle does Holtz insist on when using both the Hebrew Bible and cuneiform material together?",
+      "back": "Fidelity to both corpora requires reading each on its own terms before comparing them: understand the Hebrew Bible's own limits and problems first, then separately appreciate the cuneiform material's archival context, genre conventions, and place within the broader documentary record — only then should the two be brought together.",
+      "context_logic": "This is the unit's capstone methodological claim, synthesizing every comparative move made throughout the conversation.",
+      "source": "",
+      "source_snippet": "requires reading each on its own terms before comparing them",
+      "tags": ["Argument", "Unit_17", "methodology", "comparative_method"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Holtz mean by using the Hebrew idiom for 'dancing at two weddings' to describe comparative biblical/ANE method?",
+      "back": "The idiom (being in two places simultaneously) captures the challenge of doing justice to both the biblical and cuneiform corpora at once — properly attending to each on its own terms while still bringing them into productive comparison.",
+      "context_logic": "This vivid idiom names the methodological balancing act at the heart of comparative ANE-biblical scholarship.",
+      "source": "",
+      "source_snippet": "he uses the Hebrew idiom for \"dancing at two weddings\"",
+      "tags": ["Concept", "Unit_17", "methodology", "comparative_method"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does Holtz stress always returning to the primary source rather than resting on a first comparison?",
+      "back": "Because re-reading the original text typically yields richer, more illuminating connections than relying on an initial comparative observation.",
+      "context_logic": "This is a practical methodological habit that supports the broader call for rigor in comparative work.",
+      "source": "",
+      "source_snippet": "re-reading the original text typically yields richer, more illuminating connections",
+      "tags": ["Concept", "Unit_17", "methodology", "comparative_method"]
+    },
+    {
+      "type": "Concept",
+      "front": "In what sense is rabbinic law 'the last gasp' of the cuneiform legal tradition, per Holtz?",
+      "back": "Many similarities between rabbinic law and Neo-Babylonian/cuneiform legal conventions exist because rabbinic law is itself rooted in the Babylonian legal tradition — rabbinic law represents, in effect, the final continuation of the long cuneiform legal tradition.",
+      "context_logic": "This situates rabbinic law within a millennia-long Mesopotamian legal lineage rather than treating it as an independent invention.",
+      "source": "",
+      "source_snippet": "rabbinic law representing, in effect, \"the last gasp\" of the long cuneiform legal tradition",
+      "tags": ["Concept", "Unit_17", "rabbinic_law", "comparative_method"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why does Holtz caution about the direction of pedagogical analogy between rabbinic and cuneiform legal practice?",
+      "back": "Because students are often more familiar with rabbinic law than with cuneiform sources, it can be pedagogically useful to explain cuneiform practices by analogy to rabbinic ones, so long as the actual historical direction of influence (Babylonian to rabbinic, not the reverse) is kept clear.",
+      "context_logic": "This guards against a common classroom shortcut accidentally implying rabbinic law influenced ancient Babylonian law, when the historical influence ran the other way.",
+      "source": "",
+      "source_snippet": "the actual historical direction of influence (Babylonian to rabbinic, not the reverse) is kept clear",
+      "tags": ["Argument", "Unit_17", "rabbinic_law", "methodology"]
+    }
+  ]
+}

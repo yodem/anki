@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "book": "Genesis 6–9 / Atrahasis, Gilgamesh XI",
+    "work": "Unit 03 — Biblical Flood Story",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "03 Biblical Flood Story::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "Why is the flood story the single clearest case of direct literary dependence between the Bible and the ancient Near East, and how does that status differ from the creation traditions studied earlier?",
+      "back": "Unlike the creation accounts, where the connections to Mesopotamia are indirect (a shared cultural background, similar motifs, no clear borrowing), the flood story shows close, detailed, sequential parallels in plot and specific details across the biblical and Mesopotamian versions — a resemblance considered too extensive to be coincidental. This is why the unit treats the flood, uniquely, as a question of literary contact rather than merely shared background.",
+      "context_logic": "This is the unit's frame: it tells the student what kind of comparison they are doing (direct dependence, not vague analogy) and sets up why 'who borrowed from whom, and when' becomes the central historical question, distinguishing Unit 03 from Unit 02.",
+      "source": "",
+      "tags": ["overview", "Unit_03", "literary-dependence", "method"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the landscape of Mesopotamian flood sources a student needs to keep straight, and what does each uniquely contribute?",
+      "back": "Atrahasis (17th c. BCE, Old Babylonian) gives the fullest account of the divine motive (human noise) and the escalating divine responses (plague, drought, flood) leading up to the flood. Gilgamesh Tablet XI embeds Utnapishtim's first-person flood narrative within Gilgamesh's quest for immortality and is the best-preserved version of the flood's climax and aftermath. The Sumerian flood story (Ziusudra) is the earliest attestation but too fragmentary to use fully. The Ark Tablet (deciphered by Finkel, 2014) uniquely specifies a round boat and the 'two by two' animal instruction. The Ugarit tablet, though found on Israel's doorstep, is Akkadian/Mesopotamian in content and uniquely shares the 'first of the month' flood-ending date with Genesis 8:5.",
+      "context_logic": "Exam-level synthesis: students must not treat 'the Mesopotamian flood story' as one text — each source contributes a different comparative data point, and knowing which detail comes from which source is often what a question tests.",
+      "source": "Atrahasis; Gilgamesh Tablet XI; Ark Tablet; Ugarit tablet; Gen 8:5",
+      "tags": ["overview", "Unit_03", "sources", "textual-witnesses"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the core shared storyline that makes the biblical and Mesopotamian flood traditions 'the same story' at the level of plot?",
+      "back": "Both traditions: a divine decision to send a flood; a single hero warned in advance and instructed to build a boat; the hero brings his family and animals (two of each kind) aboard; the boat comes to rest on a mountain; the survivor releases birds (including a dove and a raven) to test whether the waters have receded; the survivor exits and offers a sacrifice that the deity/deities smell with pleasure.",
+      "context_logic": "This is the similarity baseline every difference in the unit is measured against — an exam answer about 'differences' is meaningless without first establishing that the plot skeleton is identical.",
+      "source": "Gen 6:13–20; Gen 8:4; Gen 8:9–12; Gen 8:20; Gilgamesh Tablet XI",
+      "tags": ["overview", "Unit_03", "similarity", "narrative-structure"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the central theological difference in why the flood happens — human noise vs. human sin — and what does each imply about the deity?",
+      "back": "In Mesopotamia, the gods send the flood because humanity's growing numbers create noise that disturbs Enlil's rest — a physical, almost petty annoyance, not a moral failing. In the Bible, God sends the flood as punishment for humanity's moral corruption and violence (Gen 6:11–13); God's peace is never described as 'disturbed.' The Bible even reuses the Mesopotamian noise motif but reinterprets it as a metaphor for evil (the 'outcry' of Sodom, Gen 18:20–21), converting a physical complaint into a moral indictment.",
+      "context_logic": "This is the flagship contrast of the unit — arbitrary/capricious divine irritation vs. considered moral judgment — and it anchors the polytheism/monotheism argument that follows.",
+      "source": "Gen 6:11–13; Gen 18:20–21",
+      "tags": ["overview", "Unit_03", "theology", "flood-motive"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the flood story dramatize the difference between a polytheistic pantheon in conflict and a single sovereign God?",
+      "back": "In Mesopotamia, the flood results from inter-divine politics: Enlil decides on annihilation and binds the gods to secrecy, but Ea covertly warns the hero; after the flood the gods argue over Utnapishtim's fate until Enlil is talked down by Ea. In the Bible, one God alone decides both to destroy and to save, with no rival deity, no oath-breaking, and no post-flood divine negotiation. The biblical structure removes the very possibility of divine conflict that drives the Mesopotamian plot.",
+      "context_logic": "This operationalizes the 'polytheism vs. monotheism' heading into a concrete narrative mechanism (secrecy oath, Ea's intervention, post-flood divine dispute) rather than an abstract label — what an exam expects.",
+      "source": "Atrahasis; Gilgamesh Tablet XI",
+      "tags": ["overview", "Unit_03", "polytheism-monotheism", "divine-nature"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How do the two traditions differ in portraying divine power over nature and over the flood's course?",
+      "back": "The Mesopotamian gods, once they unleash the flood, cannot control or stop it — they are frightened by their own storm, flee to the heavens, and 'cower like dogs.' The biblical God's mastery is absolute: He ends the flood the instant He wills it (Gen 8:1, 'God made a wind to blow... and the waters subsided'). The same asymmetry appears in the sacrifice scene afterward: the Mesopotamian gods are starving (having destroyed their own food-providers) and swarm the sacrifice 'like flies,' while God merely smells Noah's offering with no physical need for it (Gen 8:20–21).",
+      "context_logic": "Pairs two related but distinct data points (control over the storm; the post-flood offering) that both illustrate the same underlying contrast — limited vs. omnipotent divinity — which is a favorite exam synthesis point.",
+      "source": "Gen 8:1; Gen 8:20–21; Gilgamesh Tablet XI",
+      "tags": ["overview", "Unit_03", "divine-power", "theology"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the criterion for choosing the flood hero, and his ultimate reward, differ between the traditions — and what does this say about each culture's model of the ideal human?",
+      "back": "Utnapishtim/Atrahasis is saved because of his personal connection to the god Ea, not because of any demonstrated virtue; he is rewarded with the ultimate mythological prize — immortality — becoming 'like the gods.' Noah is saved explicitly for his righteousness ('a righteous man... blameless... walked with God,' Gen 6:9), receives no immortality or divine status, and is depicted as strikingly passive, mostly just executing God's commands. The biblical hero's greatness is moral, not mythological or transactional.",
+      "context_logic": "Ties together two granular differences (selection criterion; hero's fate) into one synthesis about competing models of heroism — patronage/mythic destiny vs. ethical merit — which is exactly the kind of 'so what' a granular card doesn't state.",
+      "source": "Gen 6:9",
+      "tags": ["overview", "Unit_03", "hero-characterization", "theology"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the Bible's repeated command to 'be fruitful and multiply' after the flood function as a reversal of the Mesopotamian flood's premise?",
+      "back": "The Mesopotamian flood is triggered because the gods see human population growth as a threat to be curbed. Genesis inverts this completely: immediately after the flood God repeatedly blesses Noah and his sons to 'be fruitful and multiply, and fill the earth' (Gen 9:1, 9:7) — human increase is now explicitly desired and blessed by God rather than feared by the deity. Scholars read this as a deliberate, polemical reversal of the Mesopotamian worldview.",
+      "context_logic": "This is a 'so what' card: it connects the flood's cause (overpopulation/noise) to its aftermath (blessing of fertility) as a single ideological arc that spans the whole unit, which granular per-verse cards don't do.",
+      "source": "Gen 9:1; Gen 9:7",
+      "tags": ["overview", "Unit_03", "polemic", "theology"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is Cassuto's position on the significance of these differences, and how do other scholars respond?",
+      "back": "Cassuto, previously noted for stressing biblical distinctiveness against the ANE background, treats the flood story as a classic case of deliberate polemic: the biblical scribes reshaped a borrowed Mesopotamian story point-by-point to express Israelite monotheism and morality (sovereign God, moral judgment, righteous hero, no divine hunger). Other scholars push back, arguing the dissimilarities are being overstated and the overall picture should not be drawn as too sharply polarized between the two cultures.",
+      "context_logic": "This is the unit's named scholarly debate that a Concept/Argument card must capture — not just 'there are differences' but a live disagreement about how much weight the differences should bear.",
+      "source": "",
+      "tags": ["overview", "Unit_03", "Cassuto", "scholarly-debate"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is the debate over whether the Mesopotamian flood was really 'moral-free,' and why does it matter for how sharp the Bible/ANE contrast really is?",
+      "back": "Some scholars point to Ea's rebuke of Enlil in Gilgamesh Tablet XI ('On him who commits a sin, inflict his crime!') as evidence that the Mesopotamian flood was also, at some level, framed as punishment for sin, with the 'noise' read metaphorically as a revolt against the gods. Others reject this: read plainly, the gods treat noise as a mere physical disturbance (as in Enūma Eliš too), so Ea is arguing for proportional punishment of the guilty, not asserting the flood was moral retribution. A later Greek flood tradition (inherited from Mesopotamia) does explicitly cite human sin as the cause, leaving open whether that reflects a Greek innovation or a lost Mesopotamian idea.",
+      "context_logic": "This nuances the 'noise vs. sin' contrast from a black-and-white opposition into a genuine scholarly controversy about how confidently the physical/moral line can be drawn — exactly the kind of complication an exam question could probe.",
+      "source": "Gilgamesh Tablet XI (George translation, 715:181–186)",
+      "tags": ["overview", "Unit_03", "scholarly-debate", "flood-motive"]
+    },
+    {
+      "type": "Context",
+      "front": "What evidence points to Mesopotamia, not Canaan, as the flood story's place of origin, and what does this establish about the direction of borrowing?",
+      "back": "The flood tradition is deeply rooted in Mesopotamia — attested in multiple Sumerian and Akkadian versions across a millennium and embedded in its most canonical literary works — while the biblical version carries telltale foreign fingerprints: the Hebrew word kofer ('bitumen,' Gen 6:14) is an Akkadian loanword (kupru) reflecting Mesopotamian shipbuilding technology, and Mount Ararat (Gen 8:4) is best located east of Canaan near Urartu, closer to Mesopotamia. A flood narrative also fits a river-flood-prone Mesopotamian landscape more naturally than rocky Canaan. Together these establish that the story moved from Mesopotamia to Israel, not the reverse.",
+      "context_logic": "Establishes the direction of the borrowing (half of the central historical question the unit poses) with the concrete linguistic/geographic evidence, which a synthesis card should hold together rather than leave as scattered granular facts.",
+      "source": "Gen 6:14; Gen 8:4",
+      "tags": ["overview", "Unit_03", "transmission", "direction-of-borrowing"]
+    },
+    {
+      "type": "Context",
+      "front": "When and how might the flood tradition have reached ancient Israel, and how confident can scholars be about this?",
+      "back": "No single Mesopotamian text matches the biblical account exactly — parallels are scattered across Atrahasis, Gilgamesh, the Ark Tablet, and the Ugarit tablet — suggesting the biblical scribes drew on a broader, partly lost pool of Mesopotamian flood traditions. One hypothesis: the story reached Canaan in the 14th century BCE, when Akkadian was the region's international language and Canaanite scribes knew Akkadian literature (a Gilgamesh fragment was found at Megiddo), with Israel then inheriting it via Canaanite mediation rather than directly from Mesopotamia. But since the dating of Genesis itself is unresolved and tied to the broader, disputed question of Pentateuchal dating, this remains only one hypothesis, not an established fact.",
+      "context_logic": "Answers the second half of the central historical question (timing/channel of contact) and explicitly flags the epistemic uncertainty — a point the unit itself stresses and that examiners often test ('can this be known with certainty?').",
+      "source": "Gen 8:5",
+      "tags": ["overview", "Unit_03", "transmission", "dating"]
+    },
+    {
+      "type": "Concept",
+      "front": "Given that the historical question of contact cannot be settled with certainty, what does the unit shift its focus to instead, and why is that methodologically significant?",
+      "back": "Because when and exactly how the Mesopotamian flood story reached Israel cannot be proven, the unit deliberately shifts from historical reconstruction to literary and theological analysis — examining how the story was reshaped once it arrived, rather than pinpointing the moment of transfer. This models a broader method in comparative ANE/biblical study: where historical/philological evidence runs out, scholars can still argue rigorously from the internal logic of the adapted text (what was changed, and to what ideological effect).",
+      "context_logic": "This is the unit's explicit methodological pivot and a key 'what does this teach about comparative study generally' takeaway — the kind of point that spans multiple lectures and belongs only at the overview level.",
+      "source": "",
+      "tags": ["overview", "Unit_03", "method", "comparative-study"]
+    },
+    {
+      "type": "Concept",
+      "front": "Exam synthesis: how do the flood story's similarities and differences together support the claim that biblical authors engaged in deliberate theological adaptation rather than passive copying?",
+      "back": "The similarities (ark, paired animals, mountain landing, bird-testing, post-flood sacrifice) are too close and specific to be independent invention — they prove borrowing. But every difference systematically points the same direction: one sovereign God instead of quarreling gods; moral judgment instead of noise-annoyance; absolute control over nature instead of divine helplessness; a righteous hero instead of a well-connected one; blessing of fertility instead of fear of it. The consistency and direction of these changes (not their mere existence) is what leads scholars like Cassuto to see intentional theological polemic — even as others caution against overstating how polarized the two traditions really are.",
+      "context_logic": "This is the unit's capstone synthesis card, tying together similarity + difference + scholarly debate into the single 'big idea' an exam essay question would expect: shared plot, reworked theology, contested interpretation.",
+      "source": "",
+      "tags": ["overview", "Unit_03", "synthesis", "exam-focus"]
+    }
+  ]
+}

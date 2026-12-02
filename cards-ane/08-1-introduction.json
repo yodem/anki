@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "book": "Prophets / Mari & Neo-Assyrian prophecy",
+    "work": "Unit 08 — ANE & Biblical Prophecy",
+    "chapter": "8.1 Introduction",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "08 ANE & Biblical Prophecy",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is the aim of Unit 8 in comparing biblical and ancient Near Eastern prophecy?",
+      "back": "To examine biblical prophecy in light of what is known about the phenomenon of prophecy among Israel's neighbors, primarily Mesopotamia — since decipherment of ANE cultures revealed that they, too, had prophets and prophecy.",
+      "context_logic": "Establishes the comparative framework for the entire unit: biblical prophecy will be read against its wider ancient Near Eastern context rather than in isolation.",
+      "source": "",
+      "source_snippet": "we shall examine biblical prophecy in light of what we know of this phenomenon amongst Israel's neighbors",
+      "tags": ["Concept", "Unit_08", "prophecy", "ANE_comparison", "methodology"]
+    },
+    {
+      "type": "Context",
+      "front": "What biblical evidence suggests Israel was already aware of prophecy among non-Israelites?",
+      "back": "The Bible mentions non-Israelite prophets, most prominently Balaam, and describes prophets of Baal and Asherah active in the days of Queen Jezebel — showing that prophecy was not viewed as a uniquely Israelite phenomenon.",
+      "context_logic": "Shows the comparative question is not a modern scholarly imposition but is already implicit in the biblical text itself, which motivates the unit's ANE comparison.",
+      "source": "",
+      "source_snippet": "a prominent example is Balaam... prophets of Baal and Ashera in the days of Queen Jezebel",
+      "tags": ["Context", "Unit_08", "non-Israelite_prophecy", "Balaam", "Jezebel"]
+    }
+  ]
+}

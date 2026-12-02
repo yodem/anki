@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "book": "Genesis 1 / Enuma Elish",
+    "work": "Unit 02 — Biblical Creation Traditions",
+    "chapter": "2.9 What Happened to the Ancient Israelite Creation Myth?",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "02 Biblical Creation Traditions",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What wider ancient Near Eastern mythological pattern does the reconstructed Israelite sea-battle myth belong to?",
+      "back": "The reconstructed myth of God's primordial battle against the sea resembles Marduk's battle with Tiamat — both are versions of a popular ANE myth of a hero-god battling the great sea, not a uniquely Israelite or uniquely Mesopotamian invention.",
+      "context_logic": "Places the Israelite tradition within a broader regional mythological koine rather than treating it as an isolated borrowing from Babylon.",
+      "source": "Enuma Elish",
+      "source_snippet": "these two ancient stories — the Israelite and the Mesopotamian — are only two versions of a popular myth",
+      "tags": ["Concept", "Unit_02", "hero_vs_sea_myth", "shared_source"]
+    },
+    {
+      "type": "Context",
+      "front": "Which other ancient cultures or regions attest similar hero-god-versus-sea myths, besides Israel and Mesopotamia?",
+      "back": "Stories of a hero-god battling the great sea are attested from Syria, Egypt, and the ancient kingdoms of Hatti and Ugarit — showing the myth's wide ANE distribution.",
+      "context_logic": "Supports the earlier claim (2.5) that similarities between Genesis and Enuma Elish reflect a shared regional tradition rather than direct Israel-Babylon borrowing.",
+      "source": "",
+      "source_snippet": "attested from Syria, Egypt, and the ancient kingdoms of Hatti and Ugarit",
+      "tags": ["Context", "Unit_02", "hero_vs_sea_myth", "ANE_parallels"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why is the Israelite version of the sea-battle myth remarkable as an 'untold story'?",
+      "back": "Unlike Enuma Elish and its ANE parallels, the Israelite version is omitted from Genesis 1 and nowhere else explicitly related as a full narrative — it survives only as fragmentary references scattered through the Bible's poetic sections.",
+      "context_logic": "Highlights the unique fate of this myth in Israel: not retold differently, but deliberately left untold as a complete story.",
+      "source": "",
+      "source_snippet": "the most remarkable aspect of the Israelite version is that it is an untold story",
+      "tags": ["Concept", "Unit_02", "untold_myth", "demythologization"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why do scholars think monotheistic biblical religion could not accept the sea-battle myth in full narrative form?",
+      "back": "The unique, monotheistic nature of biblical religion could not accept a mythological tradition depicting a war of divine agents against the God of Israel, since that would imply rival divine powers — incompatible with a single sovereign God.",
+      "context_logic": "Ties the fate of the myth back to the core theological difference (2.6): a transcendent, rival-less God has no place for a genuine divine battle narrative.",
+      "source": "",
+      "source_snippet": "could not accept a mythological tradition depicting a war of divine agents against the God of Israel",
+      "tags": ["Argument", "Unit_02", "monotheism", "demythologization"]
+    },
+    {
+      "type": "Concept",
+      "front": "How did the sea-battle myth survive despite being demythologized out of Genesis 1?",
+      "back": "The story was omitted from Genesis 1 through demythologization, which hid its mythical elements, yet traces of the once well-known myth persisted as prophets and poets borrowed its images and phrases into their own work — allowing modern scholars to reassemble its fragments.",
+      "context_logic": "Ties together the whole unit's method: Genesis 1 demythologizes the myth away, but Isaiah, Job, and Psalms preserve enough fragments for reconstruction.",
+      "source": "Isaiah 51:9; Job 9:8-13; Psalm 74:13-14",
+      "source_snippet": "traces of the once well-known myth persisted as prophets and poets borrowed its images and phrases",
+      "tags": ["Concept", "Unit_02", "demythologization", "reconstructed_myth"]
+    }
+  ]
+}

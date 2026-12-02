@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "book": "Prophets / Mari & Neo-Assyrian prophecy",
+    "work": "Unit 08 — ANE & Biblical Prophecy",
+    "chapter": "8.8 ANE & Biblical Prophecy: Affinities and Disparities, Part I",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "08 ANE & Biblical Prophecy",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Contrast",
+      "front": "How does the scope and centrality of biblical prophecy compare to Mesopotamian prophecy?",
+      "back": "Biblical prophecy is far more prominent and theologically developed: Israelite prophets exerted major influence on people and king and built a long-standing literary school covering human fate, particular and universal mission, human-divine relations, royal duty, and international relations. Surviving Mesopotamian documentation does not indicate a comparably rich prophetic tradition.",
+      "context_logic": "States the central thesis of the unit's comparative conclusion: prophecy in Israel developed a scale and theological depth not evidenced at Mari or Nineveh.",
+      "source": "",
+      "source_snippet": "biblical prophecy clearly stands out from Mesopotamian prophecy in terms of distribution, centrality, and theological development",
+      "tags": ["Contrast", "Unit_08", "scope_of_prophecy", "theological_development"]
+    },
+    {
+      "type": "Context",
+      "front": "What caveat should temper the conclusion that Mesopotamian prophecy was less developed than Israelite prophecy?",
+      "back": "The limited surviving documentation may reflect that Mesopotamian prophecy was largely an oral institution lacking the tools to build a solid literary-religious tradition, rather than reflecting its true historical scope or depth.",
+      "context_logic": "A methodological caution against over-interpreting an argument from silence — the gap in evidence may be a gap in preservation, not in the underlying phenomenon.",
+      "source": "",
+      "source_snippet": "Mesopotamian prophecy was probably an oral institution that lacked the tools to establish a solid literary-religious tradition",
+      "tags": ["Context", "Unit_08", "argument_from_silence", "oral_tradition"]
+    },
+    {
+      "type": "Concept",
+      "front": "What common prophetic genre exists in both Mesopotamian and biblical prophecy concerning the king and country's welfare?",
+      "back": "'Peace' prophecies — the Akkadian shulmu prophecies among the Assyrian material, and shalom prophecies in the Bible — both center on the welfare of king and country.",
+      "context_logic": "Identifies the strongest thematic affinity between the two corpora, which the following biblical verses will illustrate and complicate.",
+      "source": "",
+      "source_snippet": "Many Mesopotamian prophecies deal with the welfare of king and country, a feature especially striking in the Assyrian shulmu (\"peace\") prophecies",
+      "tags": ["Concept", "Unit_08", "shulmu", "shalom_prophecy"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Jeremiah 28:9 say about how a prophet who prophesies peace (shalom) is to be judged?",
+      "back": "Only when the peace-prophet's word comes true will he be recognized as truly sent by the Lord — implying peace prophecies required future validation and could otherwise be doubted.",
+      "context_logic": "Shows that biblical tradition itself treated 'peace prophecy' as a suspect category requiring verification, paralleling the Mesopotamian dominance of this genre.",
+      "source": "Jeremiah 28:9",
+      "source_snippet": "when the word of that prophet comes true, then shall the prophet be known, that the Lord has truly sent him",
+      "tags": ["Verse", "Unit_08", "Jeremiah_28", "shalom_prophecy"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Ezekiel 13:16's condemnation of 'peace' (shalom) prophets parallel the Mesopotamian shulmu material?",
+      "back": "Ezekiel condemns prophets who foresee peace for Jerusalem 'when there was no peace,' branding such shalom prophecy false — showing that, just as in Mesopotamia where peace/shulmu prophecies dominate the surviving corpus, both cultures had a recognizable class of reassuring prophets whose optimism could be doubted or condemned.",
+      "context_logic": "Directly links the dominant Mesopotamian prophetic genre (shulmu) to its biblical critique (shalom prophets condemned as false), showing shared prophetic sociology across cultures.",
+      "source": "Ezekiel 13:16",
+      "source_snippet": "who prophesy concerning Jerusalem and see visions of peace (shalom) for it, when there was no peace",
+      "tags": ["Verse-Text Relation", "Unit_08", "Ezekiel_13", "false_prophets"]
+    },
+    {
+      "type": "Concept",
+      "front": "Were all biblical 'peace prophecies' regarded as false?",
+      "back": "No — some peace prophecies were genuine words of comfort delivered by esteemed biblical prophets, such as Isaiah's promise of peace 'to the far and the near.'",
+      "context_logic": "Prevents an oversimplified reading: shalom prophecy in the Bible was not uniformly condemned, only when it papered over real wrongdoing.",
+      "source": "Isaiah 57:19",
+      "source_snippet": "Peace, peace (shalom shalom), to the far and the near, says the Lord; and I shall heal them",
+      "tags": ["Concept", "Unit_08", "Isaiah_57", "genuine_peace_prophecy"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the key thematic contrast between the overall emphasis of Israelite prophecy and the surviving Mesopotamian prophetic corpus?",
+      "back": "Israelite prophecy's principal focus is reproving the people and the king, while the extant Mesopotamian material is dominated by peace/reassurance prophecies — though whether this difference reflects the full historical reality of Mesopotamian prophecy or only what happened to survive remains an open question.",
+      "context_logic": "Sets up the unresolved question that Parts II and III of the lecture will pursue: is the reproof/reassurance contrast a real cultural difference or an artifact of preservation?",
+      "source": "",
+      "source_snippet": "the principal focus of Israelite prophecy lies on reproving the people and the king — an agenda that stands in contrast to Mesopotamian prophecy",
+      "tags": ["Contrast", "Unit_08", "reproof_vs_reassurance"]
+    }
+  ]
+}

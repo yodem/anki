@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "book": "Mari & Neo-Assyrian prophecy / biblical prophets",
+    "work": "Unit 08 — ANE & Biblical Prophecy",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "08 ANE & Biblical Prophecy::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is the big-picture thesis of Unit 8 regarding the relationship between ANE and biblical prophecy?",
+      "back": "Biblical prophecy grew out of a broader ANE institution attested at Mari (18th c. BCE) and Nineveh (7th c. BCE), not in isolation. The relationship is best described as an 'evolution rather than a revolution': themes found in Israelite prophecy — political critique, ethical demands, poetic imagery — already appear sporadically in Mesopotamian prophecy, but only in Israel do they develop into a sophisticated, sustained literary-theological tradition.",
+      "context_logic": "This is the unit's summary conclusion (Lecture 8.10) and the frame every other comparison should be read through: affinities show shared roots, disparities show unique development, not total discontinuity.",
+      "source": "",
+      "tags": ["overview", "Unit_08", "thesis", "evolution-not-revolution"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does prophecy differ from divination in the ANE, and why does this distinction matter for reading the Bible?",
+      "back": "Divination (e.g., hepatoscopy/liver-reading) was a learned 'science': trained professional diviners used technical manuals to decode signs and often served in the royal court (cf. Ezek 21:26, the king of Babylon reading a liver at the crossroads). Prophecy, by contrast, was spontaneous, unlearned, and often ecstatic — prophets held no formal qualifications, came from varied social classes, and delivered the god's word directly, without manuals. Biblical law (Lev 19:26) explicitly bans divination but tolerates and even venerates prophecy, showing Israel drew the same categorical line.",
+      "context_logic": "Establishes the correct category for the whole unit: prophecy, not divination, is the true ANE parallel to the biblical נביא, and mixing the two is a common student error.",
+      "source": "Lev 19:26; Ezek 21:26",
+      "tags": ["overview", "Unit_08", "divination-vs-prophecy", "method"]
+    },
+    {
+      "type": "Context",
+      "front": "Why are the Mari texts considered an especially close cultural parallel to the Bible, more so than other Mesopotamian material?",
+      "back": "Mari's ruling dynasty and many inhabitants were Amorites — West-Semitic nomads-turned-city-dwellers who share the same genealogical branch as the Israelites, unlike the East-Semitic Akkadian core culture of Mesopotamia. Though no Amorite-language texts survive, Amorite cultural elements colored the Akkadian Mari archive, so its prophetic titles (muhhûm 'ecstatic', āpilum 'the answerer', and the rare nabû) and institutions are read as unusually direct windows onto biblical prophetic practice.",
+      "context_logic": "Explains the comparative logic of the unit: genealogical/cultural proximity, not mere geographic proximity, justifies treating Mari as the primary control case.",
+      "source": "",
+      "tags": ["overview", "Unit_08", "mari", "amorites", "method"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the two major bodies of ANE prophetic texts used in this unit, and how do they differ in genre?",
+      "back": "(1) Mari letters (18th c. BCE): officials, courtiers, and royal women report prophets' words to the king in paraphrased prose — almost never verbatim, since only one letter is from a prophet's own hand. (2) Neo-Assyrian tablets from Nineveh (7th c. BCE, Ashurbanipal's library): prophetic oracles recorded as prophetic texts per se (not third-party letters), closer to their original spoken form, sometimes compiled into multi-oracle collections naming each prophetess and her hometown.",
+      "context_logic": "Genre awareness matters for evaluating how 'raw' vs. mediated the evidence is when comparing to biblical prophetic books, which are themselves literary compositions.",
+      "source": "",
+      "tags": ["overview", "Unit_08", "mari", "neo-assyrian", "sources"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Compare the political function of prophecy at Mari with biblical political prophecy — what is shared, and what is not?",
+      "back": "Shared: both traditions have prophets advising the king on state security, warning against unreliable alliances via the same 'shaky ground' imagery — Mari's 'beneath straw water runs' parallels Isaiah's 'broken reed of Egypt' (Isa 36:6) and Isaiah 30:1-2's warning against trusting Pharaoh. Both insist a king must consult the deity before war or treaty. Not shared: Mari prophets speak on behalf of Mari's own political interest (e.g., opposing the Eshnunna alliance) within an institutional, court-embedded role, whereas biblical prophets often use these same motifs to indict Israel's own leadership for lacking faith in God, not merely for picking the wrong ally.",
+      "context_logic": "Shows that shared imagery does not always mean shared function — a key exam distinction between formal/rhetorical affinity and theological difference.",
+      "source": "Isa 30:1-2; Isa 36:6",
+      "tags": ["overview", "Unit_08", "politics", "imagery", "contrast"]
+    },
+    {
+      "type": "Argument",
+      "front": "What ethical affinity between Mari and biblical prophecy complicates the view that social-justice prophecy is a uniquely Israelite invention?",
+      "back": "In the Abiya-Adad letter, a Mari prophet demands King Zimri-Lim 'judge fairly' and champion 'the wronged' as a condition tied to his divinely granted throne — anticipating the core prophetic demand for justice voiced by Isaiah (1:16-17), Micah (6:8), and Jeremiah (22:15). This shows the seed of ethical prophetic critique already existed in 18th-century Mesopotamia, even though it never became the organizing theme of an entire prophetic literature there as it did in Israel.",
+      "context_logic": "Directly undercuts the older 'ethical monotheism is Israel's sole invention' narrative — central to the unit's 'evolution not revolution' thesis and a frequent exam point.",
+      "source": "Isa 1:16-17; Mic 6:8; Jer 22:15",
+      "tags": ["overview", "Unit_08", "ethics", "social-justice", "abiya"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is a 'shulmu'/'shalom' oracle, and how does the Bible treat this shared genre differently than Mesopotamia does?",
+      "back": "Shulmu ('peace/welfare,' cognate to Hebrew shalom) oracles promise the king victory, stability, and cosmic harmony — a well-attested, respected Neo-Assyrian genre (e.g., the Esarhaddon/Ishtar of Arbela oracle). The Bible also knows 'shalom' prophecies (Isa 57:19), but Jeremiah (28:9) and Ezekiel (13:16) frequently brand peace-prophesying court prophets as false, since they merely flatter the king rather than deliver hard truths — though not every biblical peace prophecy is condemned as false.",
+      "context_logic": "A precise terminological/genre parallel (shulmu=shalom) that examiners like to test, paired with the crucial nuance that the Bible polemicizes against the very genre it shares with Mesopotamia.",
+      "source": "Jer 28:9; Ezek 13:16; Isa 57:19",
+      "tags": ["overview", "Unit_08", "shulmu", "shalom", "false-prophets"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is Avraham Malamat's central scholarly claim about the difference between Mari and biblical prophecy, and what is the classic biblical illustration?",
+      "back": "Malamat argued Mari prophecy was fundamentally optimistic and nationalistic, serving to placate the king and support the establishment — resembling the Bible's 'false prophets' — whereas biblical prophecy is distinctively defined by doom, reproach, and criticism of king and people, delivered by independent 'true' prophets who were persecuted for it (Amos expelled by Amaziah, Jeremiah beaten and stocked by Pashhur). The classic illustration is 1 Kings 22: Ahab's 400 court prophets promise victory in unison, while the lone dissenting Micaiah ben Imlah predicts disaster and is hated for it — with Jehoshaphat's insistence on hearing Micaiah modeling the value of prophetic independence.",
+      "context_logic": "This is the unit's named central scholarly debate/position — a required exam term (name the scholar, name the argument, cite the proof-text).",
+      "source": "1 Kings 22:5-17; Amos 7:10-13; Jer 20:2",
+      "tags": ["overview", "Unit_08", "malamat", "1-kings-22", "debate"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What counter-evidence complicates Malamat's clean 'optimistic Mari vs. critical Bible' contrast, and what methodological caution follows?",
+      "back": "Some Mari letters do show prophets confronting the king — e.g., a prophet who angrily demanded a temple gate be built and threatened disaster if ignored, a demand the reporting official took seriously enough to relay for action. This raises the possibility that the surviving Mesopotamian corpus is not representative: prophecies of harsher social or political criticism may simply not have survived (Mesopotamian prophecy was likely primarily an oral institution). The methodological lesson: absence of evidence for a feature in ANE material is not proof of its absence in the culture.",
+      "context_logic": "Tests whether students can hold the central debate AND its qualification — expected nuance for an exam on comparative method, not just content recall.",
+       "source": "",
+      "tags": ["overview", "Unit_08", "method", "sampling-bias", "malamat"]
+    },
+    {
+      "type": "Concept",
+      "front": "Beyond content, in what structural/institutional respects does biblical prophecy clearly outstrip its Mesopotamian counterpart?",
+      "back": "In scope, centrality, and theological development: Mesopotamian prophets did not hold comparable public influence to Israelite prophets, and no comparable prophetic literary school existed in Mesopotamia — the extant material is limited administrative mentions and court reports, not a rich theological corpus. Israelite prophecy, by contrast, became the central platform for First Temple-period theological and literary creativity, producing a sustained written tradition addressing human fate, Israel's particular/universal mission, human-divine relations, and royal and international affairs.",
+      "context_logic": "Captures the 'disparity' side of the unit's balance sheet at the institutional level, complementing the content-level (ethics, imagery) comparisons in other cards.",
+      "source": "",
+      "tags": ["overview", "Unit_08", "institution", "literary-tradition"]
+    },
+    {
+      "type": "Concept",
+      "front": "What everyday commercial detail links Mari prophetic practice to a biblical polemic against 'peace prophets'?",
+      "back": "Mari prophetesses are recorded demanding and receiving payment (e.g., a garment and nose-ring) for delivering favorable oracles to the king — an institutional norm attested in administrative texts. Micah 3:5 mocks Israelite prophets on the same grounds: they 'cry peace' for those who feed them but 'declare war' against those who do not pay, exposing the same corrupting economic incentive behind flattering court prophecy in both cultures.",
+      "context_logic": "A concrete, memorable data point (payment-for-prophecy) that ties the institutional affinity to the Bible's own critique of false/paid prophets — good exam-recall anchor.",
+      "source": "Mic 3:5",
+      "tags": ["overview", "Unit_08", "payment", "false-prophets", "micah"]
+    },
+    {
+      "type": "Concept",
+      "front": "What must a student remember as the exam-level takeaway about HOW to use the Mari/Neo-Assyrian material when interpreting biblical prophecy?",
+      "back": "Use ANE prophecy as a control that (1) confirms prophecy was a real, attested ANE institution rather than a uniquely Israelite fiction; (2) supplies close formal/rhetorical parallels (titles, imagery, genres like shulmu/shalom, ethical demands, payment customs) that illuminate obscure biblical details; but (3) never erases the distinctiveness of biblical prophecy's scale, independence from royal control, and its transformation into a major literary-theological tradition. The correct comparative move is 'affinity plus disparity,' not 'sameness' or 'total uniqueness.'",
+      "context_logic": "Directly targets the exam-focus instruction: how to use comparative ANE data responsibly, avoiding both parallelomania and exceptionalism.",
+      "source": "",
+      "tags": ["overview", "Unit_08", "exam-focus", "comparative-method"]
+    }
+  ]
+}

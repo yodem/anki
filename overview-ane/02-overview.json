@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "book": "Genesis 1",
+    "work": "Unit 02 — Biblical Creation Traditions",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "02 Biblical Creation Traditions::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Argument",
+      "front": "What is the unit's central thesis about the literary relationship between Genesis 1 and Enuma Elish?",
+      "back": "Genesis 1 does not directly borrow from Enuma Elish. The two accounts are not similar enough in plot to argue for direct literary dependence; instead, they draw on a shared nucleus of common Ancient Near Eastern tradition — popular 'scientific' ideas about how the cosmos began that circulated widely and were independently integrated by each author into two very different theological narratives.",
+      "context_logic": "This is the interpretive frame for the entire unit: every parallel discussed (waters, firmament, luminaries, humans-last) should be read as evidence of shared cultural background, not as proof of copying — this distinction is a classic exam question.",
+      "source": "",
+      "tags": ["overview", "Unit_02", "shared-tradition", "literary-dependence"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the core cosmological picture shared by Genesis 1 and Enuma Elish, and what is the key theological difference that sits alongside it?",
+      "back": "Both traditions begin with a primeval, all-encompassing body of water (Hebrew tehom / Akkadian Tiamat) that is split into upper and lower parts by an impermeable barrier (the biblical firmament / Tiamat's skin), after which luminaries and finally humans are created. The difference is theological: in Enuma Elish this water is a living, personified goddess whose corpse becomes the material of creation, while in Genesis 1 it is demythologized into a neutral, inanimate substance with no independent will, fully subordinate to God's command.",
+      "context_logic": "This is the single most important comparison in the unit — it shows how identical raw cosmological material can carry opposite theological meanings depending on the surrounding religious system.",
+      "source": "Gen 1:1-8",
+      "tags": ["overview", "Unit_02", "primeval-waters", "firmament", "demythologization"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does 'demythologization' mean as a scholarly concept, and how does Genesis 1 exemplify it?",
+      "back": "Demythologization is the process by which a biblical text takes over an inherited mythological motif but strips it of its personified, divine, or combative qualities, converting it into a neutral natural phenomenon fully controlled by God. In Genesis 1, the once-divine Tiamat becomes plain water (tehom), and the once-rebellious sea monsters (tanninim) become ordinary creatures God simply creates — not defeated enemies.",
+      "context_logic": "This is the unit's core interpretive lens/method: virtually every difference between Genesis 1 and its ANE parallels can be explained as a product of demythologization driven by Israelite monotheism.",
+      "source": "Gen 1:21",
+      "tags": ["overview", "Unit_02", "demythologization", "method"]
+    },
+    {
+      "type": "Argument",
+      "front": "According to Umberto Cassuto, what is the Torah doing in Genesis 1:21 by stating that God 'created the great sea monsters' (tanninim)?",
+      "back": "Cassuto argues this phrasing is a deliberate, quiet polemic against surrounding ANE myths in which sea monsters (like Tiamat's allies) are divine or semi-divine beings who battle the creator god. By simply saying God 'created' the tanninim as ordinary creatures, the Torah implicitly denies that they were ever independent divine rivals — they were creatures like any other, made to serve God's will, not chaos agents in revolt against Him.",
+      "context_logic": "Cassuto is the named scholar central to this unit's argument that Genesis 1's plain language conceals a targeted rejection of mythological combat traditions — a likely exam reference point.",
+      "source": "Gen 1:21",
+      "tags": ["overview", "Unit_02", "Cassuto", "tanninim", "polemic"]
+    },
+    {
+      "type": "Context",
+      "front": "What does the linguistic relationship between Hebrew tehom and Akkadian Tiamat reveal, and what is the one key grammatical difference between them?",
+      "back": "Tehom and Tiamat are almost certainly two reflexes of the same ancient Semitic word for the primeval sea, which is striking evidence that Israel and Mesopotamia shared a common cosmological vocabulary. But grammatically, Tiamat is a feminine personified deity in Akkadian, while tehom is a masculine, non-personified common noun in Hebrew — a small grammatical fact that encodes the larger theological shift from myth to demythologized nature.",
+      "context_logic": "This etymological parallel is often used as the single clearest piece of evidence for a shared ANE linguistic/mythological substratum, making it a natural exam detail.",
+      "source": "Gen 1:2",
+      "tags": ["overview", "Unit_02", "tehom", "Tiamat", "etymology"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the fundamental difference in how creation happens in Enuma Elish versus Genesis 1, in terms of divine sovereignty?",
+      "back": "In Enuma Elish, creation results from a violent combat myth: Marduk must defeat the rival goddess Tiamat in battle before he can fashion the world from her corpse, and his authority is won and contested among a multi-generational pantheon. In Genesis 1, creation happens purely through the effortless, unopposed speech-act of a single sovereign God ('let there be...') — there is no combat because the Bible's monotheism admits no divine rival capable of resisting God.",
+      "context_logic": "This is the unit's central theological payoff: the shift from combat-myth to word-based sovereign creation is presented as the direct consequence of Israelite monotheism, and is the most likely essay-question comparison.",
+      "source": "Gen 1:3",
+      "tags": ["overview", "Unit_02", "combat-myth", "monotheism", "creation-by-word"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the 'lost' or reconstructed ancient Israelite creation myth that scholars piece together from Psalms, Job, and Isaiah, and why isn't it in Genesis 1?",
+      "back": "Scattered poetic verses (e.g., God 'hacking Rahab in pieces' and piercing the tannin in Isaiah 51:9; crushing the heads of the sea monsters and Leviathan in Psalm 74:13-14; Rahab's helpers in Job 9:8-13) point to a once-known Israelite myth in which God fought and subdued the sea and its monstrous allies (Rahab, tannin, Leviathan/Liwyatan) before creating the world — a story much closer in shape to Enuma Elish's combat plot. It is absent from Genesis 1 because full-blown divine combat with a rival power was theologically unacceptable to biblical monotheism, so the story was suppressed from the main narrative and survives only as poetic allusion.",
+      "context_logic": "This is a flagged exam-focus point in the assignment: students must be able to name the fragmentary evidence (Rahab, Leviathan, tannin) and explain why the myth appears only in poetry, never in Genesis 1's prose account.",
+      "source": "Isa 51:9; Ps 74:13-14; Job 9:8-13",
+      "tags": ["overview", "Unit_02", "lost-myth", "Rahab", "Leviathan", "chaoskampf"]
+    },
+    {
+      "type": "Context",
+      "front": "Is the reconstructed Israelite sea-battle myth unique to Israel, or part of a broader Ancient Near Eastern pattern?",
+      "back": "It is one regional version of a widespread ANE mythological pattern in which a hero-god defeats the sea in combat before or as part of creation; comparable hero-versus-sea traditions are attested in Mesopotamia (Enuma Elish), Egypt, and among the Hittites (Hatti) and at Ugarit. The Israelite version is thus not an isolated invention but a local variant of a myth known 'all over the Ancient Near East.'",
+      "context_logic": "This shows the comparative method's payoff at the widest scale: the same combat-myth substrate recurs across cultures, and Israel's suppressed version is best understood within that broader map, not in isolation.",
+      "source": "",
+      "tags": ["overview", "Unit_02", "chaoskampf", "ANE-parallels", "comparative-method"]
+    },
+    {
+      "type": "Argument",
+      "front": "What three considerations lead scholars to reject direct literary borrowing of Genesis 1 from Enuma Elish, favoring instead a 'shared nucleus' model?",
+      "back": "(1) The overall plots differ fundamentally — Genesis 1 is not a retelling of Enuma Elish's story of divine generations, conflict, and a slain goddess; (2) the parallels that do exist (waters, firmament, luminaries, humans last) are best explained as common ANE 'scientific'/cosmological assumptions rather than as evidence of one text copying another; (3) the theological framework surrounding the shared elements is entirely reworked in Genesis 1 through demythologization, which would be unnecessary if the author were simply retelling the Babylonian myth.",
+      "context_logic": "This is the methodological backbone of the comparative argument and is likely tested as 'why don't scholars think Genesis 1 copied Enuma Elish' — students should be able to give the reasoning, not just the conclusion.",
+      "source": "",
+      "tags": ["overview", "Unit_02", "shared-tradition", "method"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the parallel between the biblical firmament (raqia) and Tiamat's skin reveal about how demythologization works at a technical, structural level?",
+      "back": "In Enuma Elish, Marduk splits Tiamat's corpse and stretches part of her skin out as a physical barrier holding back the upper waters. Genesis 1 preserves the exact same cosmological engineering — an impermeable sheet dividing upper from lower waters — but replaces the mythological material (a slain goddess's skin) with a purely functional, unnamed 'firmament,' showing that demythologization can operate on the level of physical cosmology, not just on named characters or plot.",
+      "context_logic": "This is a good exam-level synthesis card because it shows demythologization is not limited to removing named deities (like Tiamat becoming tehom) — it also strips mythological substance from the physical world-structure itself.",
+      "source": "Gen 1:6-8",
+      "tags": ["overview", "Unit_02", "firmament", "demythologization"]
+    },
+    {
+      "type": "Context",
+      "front": "Why do scholars conclude that Israelite monotheism specifically — not just general reworking — is what caused the sea-battle myth to be omitted from Genesis 1 while surviving in poetry?",
+      "back": "A full narrated battle would require at least two independent, quasi-divine forces in conflict (God and a rebellious sea/monster), which is incompatible with a religion that recognizes no rival divine agents. Genesis 1, as the Bible's programmatic and authoritative creation account, therefore could not include the combat outright; but poets and prophets, working in allusive literary registers less bound to doctrinal precision, could still draw on the myth's imagery and vocabulary (Rahab, Leviathan, tannin) without asserting it as literal theology.",
+      "context_logic": "This connects the 'why is it missing from Genesis 1' question with the 'why does it still appear elsewhere' question — a natural two-part exam prompt about genre and theological constraint.",
+      "source": "",
+      "tags": ["overview", "Unit_02", "monotheism", "lost-myth"]
+    }
+  ]
+}

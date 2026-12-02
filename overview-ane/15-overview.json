@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "book": "Psalms 24;27 / Ugaritic, ANE hymns",
+    "work": "Unit 15 — The Psalms in their Ancient Near Eastern Context 1: Poetics, Imagery and Theology",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "15 Psalms 1 — Poetics (Ps 24, 27)::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is the central thesis of this unit's comparative reading of Psalms 24 and 27?",
+      "back": "Israel shared with its ancient Near Eastern neighbors not only theological conceptions (a creator-warrior-king god, a temple as the god's house) but also poetics — the very techniques and even word pairs used to compose religious verse. Psalms 24 and 27 are read against Ugaritic poetry and Mesopotamian art to show both layers of commonality at once.",
+      "context_logic": "States the unit's overarching claim, which every other card in this unit specifies or supports; frames the two axes (poetics and theology) that structure the whole lecture.",
+      "source": "Psalm 24; Psalm 27",
+      "tags": ["overview", "Unit_15", "thesis", "comparative_method"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is biblical Hebrew 'parallelism,' and why does it matter for comparative ANE study?",
+      "back": "Parallelism is the technique whereby a verse's meaning is restated in different words across matched lines (medieval commentators: \"repeating the meaning with different words\"). It is not just a shared Hebrew-Ugaritic technique but extends to identical inherited word pairs (e.g., yamim/neharot ~ Yam/Naharu; ed/yafiach), showing Hebrew and Ugaritic poets drew on a common literary tradition, not merely a coincidental style.",
+      "context_logic": "This is the unit's core poetics concept; the granular cards demonstrate individual instances (Ps 24:1-2, the Baal-Yam lines, Ps 27:12) but this card synthesizes why the recurring word-pair evidence is significant beyond any single example.",
+      "source": "Psalm 24:1-2; Ugaritic Baal Cycle",
+      "tags": ["overview", "Unit_15", "parallelism", "word_pairs"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Compare Psalm 24's and Psalm 74's imagery for God's mastery over the sea at creation — what do they share and how do they differ?",
+      "back": "Psalm 24:1-2 depicts God calmly 'founding' the earth upon the ocean, like a builder laying a foundation. Psalm 74:13-17 instead depicts a violent primordial combat — God driving back 'Sea' and crushing the heads of sea monsters/Leviathan before fixing the earth's boundaries. Both share the underlying idea that creation involves God's mastery over the ocean, but they express it through two different registers: architectural/calm vs. martial/combative.",
+      "context_logic": "Synthesizes the unit's two biblical creation-imagery strands (building metaphor vs. combat myth) as complementary expressions of one theological idea, setting up the Ugaritic comparison that follows.",
+      "source": "Psalm 24:1-2; Psalm 74:13-17",
+      "tags": ["overview", "Unit_15", "Psalm_24", "Psalm_74", "combat_myth", "creation"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the key similarity and the key difference between Psalm 74's divine combat with 'Sea' and the Ugaritic Baal-Yam myth?",
+      "back": "Similarity: both narrate a deity (God / Baal) defeating a personified sea-deity (Sea/Yam), using close verbal parallels (\"drove back Sea\" / \"Baal drags and dismembers Yam\"), and the Hebrew lacks a definite article before 'Sea,' suggesting it functions like a proper name, just as Ugaritic Yam is a proper name. Difference: in Ugaritic myth Yam is a genuine divine rival and Baal's victory is uncertain until it happens, winning him kingship over the pantheon; in the Hebrew Bible, per Nahum Sarna, Israel's thoroughgoing monotheism means Sea/Leviathan is never a rival god and the outcome is never in doubt — there is only one supreme, sovereign God.",
+      "context_logic": "This is the unit's central scholarly debate/position card: names Sarna and states the shared-imagery-but-different-theology thesis that the unit repeatedly returns to as its main comparative payoff.",
+      "source": "Psalm 74:13-14; Ugaritic Baal Cycle (Baal-Yam combat)",
+      "tags": ["overview", "Unit_15", "Nahum_Sarna", "monotheism", "divine_warrior", "kingship"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the Baal-Yam myth illuminate the meaning of divine kingship language, and where does that language surface in Psalm 24?",
+      "back": "In the Ugaritic myth, Baal's defeat of Yam is what grants him supremacy over the pantheon and the title 'king of the gods' — victory over the sea IS the basis of kingship. Psalm 24:7-10 climaxes with the temple gates being called to admit the 'King of Glory,' identified as 'the Lord of hosts.' Read against the Ugaritic pattern, Psalm 24's divine kingship title carries an implicit resonance with the same combat-then-kingship logic seen more explicitly in Psalm 74, even though Psalm 24 itself narrates arrival rather than combat.",
+      "context_logic": "Connects the unit's divine-warrior/combat material (Ps 74, Baal-Yam) to its divine-kingship material (Ps 24:7-10) — a synthesis point not spelled out as a single granular card but central to the 'so what' of comparing the two psalms.",
+      "source": "Psalm 24:9-10; Ugaritic Baal Cycle",
+      "tags": ["overview", "Unit_15", "kingship", "divine_warrior", "Psalm_24"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the unifying 'arrival' structure of Psalm 24, and what larger theological idea does it express?",
+      "back": "Psalm 24:3-6 (the 'liturgy of entrance,' paralleled by Psalm 15) asks who may ascend the Lord's mountain — humans arriving at the temple. Psalm 24:7-10 then describes the King of Glory's arrival at the temple gates — God arriving. Together these sections express the idea of the temple as God's actual dwelling (Hebrew beit, 'house'): for temple worship to function, the god must really be present there, not merely symbolically.",
+      "context_logic": "Synthesizes the two 'liturgy of entrance' and 'arrival' granular cards into the unit's larger point about divine presence as the theological foundation of temple religion, which motivates the following Ezekiel and Ain Dara comparanda.",
+      "source": "Psalm 24:3-10; Psalm 15",
+      "tags": ["overview", "Unit_15", "temple", "divine_presence", "Psalm_24"]
+    },
+    {
+      "type": "Context",
+      "front": "How do Ezekiel's departure/return visions and the Ain Dara temple footprints together support the unit's reading of divine presence in Psalm 24?",
+      "back": "Ezekiel 10 shows God's presence physically departing the Jerusalem temple through its gate (due to the people's sin), and Ezekiel 43 shows it physically returning through the same gate (as a sign of redemption) — textual evidence that biblical authors imagined divine presence as literally mobile, entering and leaving through gates. The Ain Dara temple (Syria) gives material confirmation: carved footprints on the entrance steps depict a deity's own stride into the temple. Together, text and archaeology converge on the same idea Psalm 24 expresses poetically: a god who really 'comes in.'",
+      "context_logic": "Combines two separate granular comparanda (Ezekiel; Ain Dara) into one exam-focused synthesis about method — how textual and material evidence corroborate each other for a single theological concept.",
+      "source": "Ezekiel 10:4,18-19; Ezekiel 43:1-5",
+      "tags": ["overview", "Unit_15", "divine_presence", "Ezekiel", "Ain_Dara", "archaeology"]
+    },
+    {
+      "type": "Concept",
+      "front": "What comparative-philology method does the unit use to reinterpret two words in Psalm 27:12, and what is the result?",
+      "back": "The method: use inner-biblical parallels and cognate Semitic languages (Akkadian, Ugaritic) to recover a word's literal/underlying sense rather than relying only on the standard translation. Applied to Psalm 27:12: nephesh ('will') is shown via Psalm 69 and Akkadian napishtu to literally mean 'throat,' so the plea becomes 'do not let me be swallowed alive by my foes'; yafeach ('accusers') is shown via Proverbs 6:19/14:5 and a Ugaritic cognate to be a fixed parallel term for 'witness' alongside ed. Both cases add entries to the same catalogue of shared Hebrew-Ugaritic word pairs seen in Psalm 24 (yamim/neharot).",
+      "context_logic": "Ties the unit's two Psalm 27:12 philology cases together as a single method lesson, and explicitly links back to the Psalm 24 word-pair thesis so the unit's poetics thread (parallelism/word pairs) is shown running through both psalms.",
+      "source": "Psalm 27:12; Psalm 69:2-3; Proverbs 6:19; Proverbs 14:5",
+      "tags": ["overview", "Unit_15", "comparative_philology", "nephesh", "word_pairs", "Psalm_27"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Mesopotamian votive statuary illuminate Psalm 27:4 and Psalm 61's shared hope to 'dwell' in God's temple?",
+      "back": "Mesopotamian worshippers (e.g., statues from Eshnunna, Nippur, Girsu, Mari, and the royal statue of Ashurnasirpal II) deposited statues of themselves in temples, with eyes fixed forward toward the deity's image, to establish a permanent presence and ongoing visual encounter with the god. This concretizes in stone the same religious hope that Psalm 27:4 ('to live in the house of the Lord... to gaze upon the beauty of the Lord') and Psalm 61:5 ('dwell in your tent forever') express in words — both traditions imagine permanent proximity and eye contact with the deity as the ultimate goal of temple devotion.",
+      "context_logic": "Synthesizes the votive-statue material (several granular cards) with the Psalm 27/61 textual parallel into one exam-level comparative point: material culture and poetry expressing the identical religious aspiration.",
+      "source": "Psalm 27:4; Psalm 61:2-5",
+      "tags": ["overview", "Unit_15", "votive_statues", "temple", "Mesopotamia", "Psalm_27"]
+    },
+    {
+      "type": "Context",
+      "front": "What does this unit teach about the method of comparative ANE study, beyond its specific findings on Psalms 24 and 27?",
+      "back": "Comparison works on multiple levels at once: content/theology (creation, combat myth, divine kingship, temple presence), form/poetics (parallelism, specific inherited word pairs), text-critical philology (recovering literal word meanings via cognates), and material culture (votive statues, temple architecture). The unit models using ALL of these together, and insists that similarity of form or imagery does not imply identity of theology — shared poetics can coexist with a fundamentally different (monotheistic vs. polytheistic) worldview.",
+      "context_logic": "This is the unit's explicit methodological takeaway and exam-focus card: it names the multiple evidentiary channels the unit draws on and reiterates the similarity-without-identity caution central to the Sarna discussion.",
+      "source": "",
+      "tags": ["overview", "Unit_15", "method", "comparative_method"]
+    },
+    {
+      "type": "Argument",
+      "front": "For an exam: what are the THREE distinct Hebrew-Ugaritic word pairs this unit identifies, and what do they collectively demonstrate?",
+      "back": "(1) yamim ('ocean') / neharot ('nether streams') ~ Ugaritic Yam / Naharu ('Judge River'), from Psalm 24:1-2 and the Baal Cycle; (2) the implicit Sea/Yam personification pairing across Psalm 74:13 and the Baal myth; (3) ed ('witness') / yafiach ('accuser/false witness') in Psalm 27:12, confirmed by Proverbs and a Ugaritic cognate. Collectively, these show that Hebrew and Ugaritic poets did not merely share the abstract technique of parallelism but inherited specific, fixed sets of parallel terms — evidence of a common literary-poetic tradition across the two cultures.",
+      "context_logic": "Consolidates scattered word-pair evidence into one exam-ready list, which is exactly the kind of high-altitude synthesis point the granular cards (which treat each pair separately) do not provide on their own.",
+      "source": "Psalm 24:1-2; Psalm 27:12; Ugaritic Baal Cycle",
+      "tags": ["overview", "Unit_15", "word_pairs", "parallelism", "exam_focus"]
+    }
+  ]
+}

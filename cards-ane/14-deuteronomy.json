@@ -1,0 +1,372 @@
+{
+  "meta": {
+    "book": "Deuteronomy / Neo-Assyrian treaties (VTE)",
+    "work": "Unit 14 — Book of Deuteronomy",
+    "chapter": "Deuteronomy in its Ancient Near Eastern Context",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "14 Book of Deuteronomy",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is the overall structure of Moses's speech that makes up the main part of the book of Deuteronomy?",
+      "back": "It moves from narration (the Israelites' wilderness journey, with emphasis on the revelation at Horeb) to legislation (starting with exclusive worship at God's chosen site, then religious and civil laws), and concludes with blessings for obedience followed by a much longer series of curses for transgression.",
+      "context_logic": "This overall shape — narrative prologue, laws, blessings/curses — is exactly the shape later shown to match Neo-Assyrian and Hittite treaty structure, setting up the unit's comparative argument.",
+      "source": "",
+      "source_snippet": "a series of blessings ... followed by an even longer series of curses",
+      "tags": ["Concept", "Unit_14", "Deuteronomy_structure", "covenant", "blessings_and_curses"]
+    },
+    {
+      "type": "Concept",
+      "front": "What name does the book of Deuteronomy use for the mountain called Sinai elsewhere in the Torah?",
+      "back": "Horeb — Deuteronomy consistently refers to the revelation mountain as Horeb rather than Sinai.",
+      "context_logic": "A basic literary/terminological feature of Deuteronomy noted at the outset of the unit before turning to the treaty comparison.",
+      "source": "",
+      "source_snippet": "the revelation at Horeb — the name the book uses for the mountain known elsewhere as Sinai",
+      "tags": ["Concept", "Unit_14", "Deuteronomy_structure", "Horeb"]
+    },
+    {
+      "type": "Concept",
+      "front": "What Hebrew term does Deuteronomy use for the laws God gives through Moses, and what does it mean?",
+      "back": "Berit, meaning \"covenant.\" Moses states in Deuteronomy 5:2, \"The Lord our God concluded a covenant (berit) with us.\"",
+      "context_logic": "Berit is identified as the key term for reading Deuteronomy against its ancient Near Eastern background, since kings used the same kind of language and concepts to bind subjects in political treaties.",
+      "source": "Deuteronomy 5:2",
+      "source_snippet": "The Lord our God concluded a covenant (berit) with us",
+      "tags": ["Concept", "Unit_14", "berit", "covenant", "treaty_terminology"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Deuteronomy 29:1 say, and where is it positioned in the book?",
+      "back": "\"These are the terms of the covenant (ha-berit) which the Lord commanded Moses to conclude with the Israelites in the land of Moab.\" It appears right after the extensive curses of chapter 28.",
+      "context_logic": "Placing a covenant-label verse immediately after the curse section mirrors how ANE treaties close with curses/witnesses under the same covenant framework.",
+      "source": "Deuteronomy 29:1",
+      "source_snippet": "These are the terms of the covenant (ha-berit)",
+      "tags": ["Verse", "Unit_14", "berit", "covenant", "Deuteronomy_29"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the three main ancient Near Eastern treaty comparanda used to contextualize Deuteronomy, from earliest to most recent?",
+      "back": "(1) The Hittite treaty between Suppiluliuma of Hatti and his vassal Huqqana of Hayasa (14th century BCE); (2) the Aramaic Sefire inscriptions, a treaty between Bar-Ga'yah and his vassal Mati'el (mid-8th century BCE); (3) Esarhaddon's Vassal Treaties (VTE), a Neo-Assyrian Akkadian document from 672 BCE binding subjects to loyalty toward the heir Ashurbanipal.",
+      "context_logic": "These three texts, spanning roughly seven centuries and three languages, anchor the whole unit's comparative method for reading Deuteronomy's covenant language.",
+      "source": "",
+      "source_snippet": "Three main comparanda anchor this unit, from earliest to most recent",
+      "tags": ["Concept", "Unit_14", "Hittite_treaty", "Sefire", "VTE"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does Moses invoke heaven and earth as witnesses in Deuteronomy 4:26?",
+      "back": "He predicts exile as the punishment for future idolatry and calls heaven and earth to witness against the Israelites that they will perish from the land if they transgress.",
+      "context_logic": "This sets up the pattern, paralleled in ANE treaties, of summoning cosmic/divine witnesses to guarantee a covenant's enforcement.",
+      "source": "Deuteronomy 4:26",
+      "source_snippet": "I call heaven and earth this day to witness against you",
+      "tags": ["Concept", "Unit_14", "witnesses", "Deuteronomy_4", "covenant"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Deuteronomy 4:26 say, and in what context does Moses speak it?",
+      "back": "\"I call heaven and earth this day to witness against you that you shall soon perish from the land... You shall not long endure in it, but shall be utterly wiped out.\" Moses says this while predicting exile as punishment for future idolatry.",
+      "context_logic": "It is the first invocation of heaven and earth as witnesses in Deuteronomy, later echoed near the covenant's formal acceptance.",
+      "source": "Deuteronomy 4:26",
+      "source_snippet": "You shall not long endure in it, but shall be utterly wiped out",
+      "tags": ["Verse", "Unit_14", "witnesses", "Deuteronomy_4", "exile"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to commentators, what two reasons explain why Deuteronomy chooses heaven and earth (rather than mortal witnesses) for the covenant?",
+      "back": "(1) Their permanence — they will always exist, unlike mortal witnesses, fitting for a covenant meant to last forever; (2) their role elsewhere in Deuteronomy's theology, which ties observance of the commandments to agricultural prosperity and survival in the land.",
+      "context_logic": "This explains the internal logic of the choice before the unit shows that ANE treaties make the same move with actual deities.",
+      "source": "Deuteronomy 4:26",
+      "source_snippet": "their permanence ... their role elsewhere in Deuteronomy's theology",
+      "tags": ["Concept", "Unit_14", "witnesses", "covenant", "theology"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Deuteronomy 11:16-17 warn will happen if Israel is lured into serving other gods?",
+      "back": "God's anger will flare up, He will shut up the skies so there is no rain, the ground will not yield its produce, and the people will perish from the land.",
+      "context_logic": "This is the clearest link in Deuteronomy between covenant observance and agricultural/heavenly outcomes, which is why heaven and earth are the fitting witnesses.",
+      "source": "Deuteronomy 11:16-17",
+      "source_snippet": "He will shut up the skies so there will be no rain",
+      "tags": ["Verse", "Unit_14", "Deuteronomy_11", "witnesses", "agricultural_curse"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why are heaven and earth especially fitting witnesses given the content of Deuteronomy 11:16-17's curse?",
+      "back": "Because the blessings and curses pertain directly to heaven (rain/sky) and earth (produce/land), heaven and earth are the most fitting witnesses to the promised outcomes, guaranteeing the treaty binds all future generations well beyond the day it was made.",
+      "context_logic": "Ties the choice of witnesses to the actual content of the curses, reinforcing the covenant's permanence across generations.",
+      "source": "Deuteronomy 11:16-17",
+      "source_snippet": "guaranteeing that God's treaty with the nation binds all future generations",
+      "tags": ["Concept", "Unit_14", "witnesses", "Deuteronomy_11", "covenant_permanence"]
+    },
+    {
+      "type": "Concept",
+      "front": "How do the Hittite and Sefire treaties parallel Deuteronomy's practice of summoning witnesses to a covenant?",
+      "back": "The Hittite king places the treaty \"under oath\" and summons \"the thousand gods\" to assembly, followed by a list of deities of heaven, earth, and natural features; the Aramaic Sefire inscriptions list named deities before whom the treaty is ratified, including heaven and earth and the abyss and springs, directly addressed: \"All the gods are witnesses.\"",
+      "context_logic": "Shows that summoning cosmic/divine witnesses (heaven, earth, natural features) is a standard ANE treaty convention, not unique to Deuteronomy.",
+      "source": "Suppiluliuma-Huqqana treaty; Sefire treaty",
+      "source_snippet": "we have now summoned the thousand gods to assembly",
+      "tags": ["Concept", "Unit_14", "witnesses", "Hittite_treaty", "Sefire"]
+    },
+    {
+      "type": "Context",
+      "front": "How does Esarhaddon's VTE open with respect to divine witnesses?",
+      "back": "It opens with a list of divine witnesses dwelling in heaven and earth, before whom the king \"confirmed, made, and concluded\" the treaty.",
+      "context_logic": "Completes the pattern across all three comparanda (Hittite, Sefire, VTE) of opening/ratifying treaties before divine witnesses, just as Deuteronomy invokes heaven and earth.",
+      "source": "Vassal Treaties of Esarhaddon (VTE)",
+      "source_snippet": "confirmed, made, and concluded",
+      "tags": ["Context", "Unit_14", "witnesses", "VTE"]
+    },
+    {
+      "type": "Context",
+      "front": "What physical evidence on the VTE tablet itself demonstrates the treaty's divine witnessing?",
+      "back": "Three cylinder-seal impressions, each combining an image with a textual legend naming its divine owner: a 19th-century-BCE seal of the god Ashur from Ashur's city hall (over a thousand years older than the treaty) front and center, flanked by a mostly broken seal (probably 1400-1200 BCE, mentioning Ashur and Ninurta) and a seal of Ashur naming Sennacherib, Esarhaddon's father.",
+      "context_logic": "The seals are tangible, datable proof that the divine witnessing language in ANE treaties was backed by real ritual/administrative practice, not just literary convention.",
+      "source": "Vassal Treaties of Esarhaddon (VTE)",
+      "source_snippet": "three cylinder-seal impressions, each combining an image with a textual legend",
+      "tags": ["Context", "Unit_14", "VTE", "witnesses", "seals"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Sennacherib's seal legend on the VTE tablet claim about Ashur's \"seal of destinies\"?",
+      "back": "That Ashur, king of the gods, seals the destinies of the Igigi and Anunnaki of heaven and earth and of mankind with it, and \"what he seals with it, he does not alter\" — asserting the seal's binding, unalterable authority.",
+      "context_logic": "This grounds the treaty's permanence in the same god (Ashur) who functions as enforcer/witness, paralleling how Deuteronomy grounds permanence in ever-present heaven and earth.",
+      "source": "Vassal Treaties of Esarhaddon (VTE)",
+      "source_snippet": "the seal of destinies with which Ashur ... seals the destinies",
+      "tags": ["Concept", "Unit_14", "VTE", "seals", "Ashur"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the VTE seal legend threaten anyone who alters or discards the treaty document?",
+      "back": "It invokes Ashur, king of the gods, and Mulissu together with their children to kill the offender with their mighty weapons, and calls for the offender's name and seed to be erased from the land.",
+      "context_logic": "Shows Ashur functioning as direct enforcer of the treaty's terms — the role Deuteronomy assigns instead to heaven and earth as ever-present guarantors of the covenant's curses.",
+      "source": "Vassal Treaties of Esarhaddon (VTE)",
+      "source_snippet": "erase his name and seed from the land",
+      "tags": ["Concept", "Unit_14", "VTE", "curses", "Ashur"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does Deuteronomy's theology of heaven and earth as witnesses differ from the ANE treaties' use of a god like Ashur as witness/enforcer?",
+      "back": "Unlike the human kings of the Near Eastern treaties, God is not subject to the witnesses in Deuteronomy — it is Moses, not God, who invokes heaven and earth, and heaven and earth are not themselves deities in Deuteronomy, whereas Ashur is an active divine enforcer in the VTE.",
+      "context_logic": "This is the key theological limit on the parallel: the comparison is structural, not a claim that Deuteronomy treats heaven and earth as gods.",
+      "source": "",
+      "source_snippet": "unlike the human kings of the Near Eastern treaties, God is not subject to the witnesses",
+      "tags": ["Contrast", "Unit_14", "witnesses", "theology", "VTE"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the structural parallel between the Deuteronomic covenant and Near Eastern vassal treaties?",
+      "back": "God plays the role of king/overlord in the treaty, Israel plays the role of vassal, and the general commandments of Deuteronomy correspond in content and terminology to the terms of these Near Eastern treaties.",
+      "context_logic": "This is the organizing thesis of the whole unit: Deuteronomy borrows the human-to-human vassal-treaty model to frame Israel's relationship with God.",
+      "source": "",
+      "source_snippet": "God plays the role of king/overlord in the treaty, while Israel plays the role of vassal",
+      "tags": ["Concept", "Unit_14", "covenant", "treaty_structure", "vassal"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Deuteronomy 6:5 command, and how has it traditionally been interpreted?",
+      "back": "\"You shall love the Lord your God with all your heart and with all your soul and with all your might.\" It is interpreted as a commandment to love God.",
+      "context_logic": "One of Deuteronomy's most famous verses, whose \"love\" language turns out to be political/covenantal terminology paralleled in ANE treaties.",
+      "source": "Deuteronomy 6:5",
+      "source_snippet": "with all your heart and with all your soul and with all your might",
+      "tags": ["Verse", "Unit_14", "Deuteronomy_6", "love_language", "covenant"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the Hittite treaty's language to Huqqana parallel Deuteronomy 6:5's command to love God?",
+      "back": "The Hittite king warns Huqqana that if the king's person is not \"as dear to you as your own person,\" and if Huqqana does not \"hold me in a protective embrace\" as he would himself, he transgresses the oath — demanding the same kind of total personal devotion that Deuteronomy 6:5 demands toward God.",
+      "context_logic": "Shows that \"love\" in Deuteronomy 6:5 is not a unique religious innovation but uses stock ANE vassal-loyalty phrasing.",
+      "source": "Deuteronomy 6:5",
+      "source_snippet": "hold me in a protective embrace",
+      "tags": ["Verse-Text Relation", "Unit_14", "love_language", "Hittite_treaty", "Deuteronomy_6"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "What does VTE paragraph 24 demand of Esarhaddon's subjects, and how does it parallel Deuteronomy 6:5?",
+      "back": "\"You shall love Ashurbanipal, the great crown prince designate, son of Esarhaddon, king of Assyria, your lord, like yourselves\" — using the same \"love\" terminology Deuteronomy 6:5 uses for Israel's required devotion to God.",
+      "context_logic": "Together with the Hittite parallel, this shows three independent treaty/covenant traditions using nearly identical terminology to demand a positive emotional bond between vassal and overlord.",
+      "source": "VTE §24; Deuteronomy 6:5",
+      "source_snippet": "You shall love Ashurbanipal ... like yourselves",
+      "tags": ["Verse-Text Relation", "Unit_14", "love_language", "VTE", "Deuteronomy_6"]
+    },
+    {
+      "type": "Concept",
+      "front": "In Deuteronomy, the Hittite treaty, and the VTE, what does \"love\" mean as covenant/treaty vocabulary?",
+      "back": "It denotes political loyalty language, not romantic affection — a demand for a positive emotional bond of allegiance between vassal and overlord (Israel must love God, the Assyrians must love their crown prince, Huqqana must \"hold the Hittite king in protective embrace\").",
+      "context_logic": "Reframes \"love\" from a purely devotional/emotional term into a recognized technical term of ANE political relationships, changing how Deut 6:5 should be read.",
+      "source": "Deuteronomy 6:5; VTE §24",
+      "source_snippet": "this political sense of \"love\" as loyalty-language, rather than romantic affection",
+      "tags": ["Concept", "Unit_14", "love_language", "treaty_terminology", "covenant"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does \"love\" of God mean in Deuteronomy when read as vassal-loyalty language?",
+      "back": "It denotes the vassal's loyalty to the overlord — accepting only the overlord as the one in power — to the exclusion of all others.",
+      "context_logic": "Extends the love-as-loyalty reading to its exclusivity dimension, which the next paragraphs show is enforced by law in Deuteronomy 13.",
+      "source": "",
+      "source_snippet": "accepting only the overlord as the one in power — to the exclusion of all others",
+      "tags": ["Concept", "Unit_14", "love_language", "exclusivity", "covenant"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How do the Hittite treaty and the VTE each demand exclusive political allegiance, paralleling Deuteronomy's demand for exclusive love of God?",
+      "back": "The Hittite king states, \"You shall not recognize any other nobleman... Recognize only my majesty and protect my majesty.\" Esarhaddon's VTE states, \"You shall not set any other king or any other lord over yourselves, nor swear an oath to any other king or any other lord.\" Both match Deuteronomy's expectation that Israel love God to the exclusion of all others.",
+      "context_logic": "Demonstrates that exclusivity of loyalty — not just the emotional bond itself — is a shared feature of the treaty genre and of Deuteronomy's theology.",
+      "source": "",
+      "source_snippet": "Recognize only my majesty and protect my majesty",
+      "tags": ["Verse-Text Relation", "Unit_14", "exclusivity", "Hittite_treaty", "VTE"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Deuteronomy 13:2-6 command regarding a prophet or dream-diviner who calls for worship of another god?",
+      "back": "Israel must not heed such a prophet, since God is testing whether they truly love the Lord with all their heart and soul; the prophet is to be put to death for having \"urged disloyalty\" (dibber sarah, \"spoken sedition\") against God.",
+      "context_logic": "Directly ties the love-command of Deuteronomy 6:5 to a concrete legal test case of exclusive loyalty, matched by treaty clauses about reporting sedition against the sovereign.",
+      "source": "Deuteronomy 13:2-6",
+      "source_snippet": "he urged disloyalty (dibber sarah, \"spoken sedition\") against the Lord your God",
+      "tags": ["Verse", "Unit_14", "Deuteronomy_13", "love_language", "lese_majeste"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the love language in Deuteronomy 13:2-6 connect back to Deuteronomy 6:5?",
+      "back": "It directly recalls Deuteronomy 6:5 by framing the test as whether Israel really loves God \"with all your heart and soul,\" turning the prophet's call to worship another god into a violation of the exclusive-loyalty command.",
+      "context_logic": "Shows Deuteronomy 13 as the legal enforcement mechanism for the love/loyalty demand set out in 6:5.",
+      "source": "Deuteronomy 13:2-6; Deuteronomy 6:5",
+      "source_snippet": "whether you really love the Lord your God with all your heart and soul",
+      "tags": ["Verse-Text Relation", "Unit_14", "Deuteronomy_13", "Deuteronomy_6", "love_language"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the linguistic link between the Hebrew phrase dibber sarah (Deuteronomy 13:6) and Akkadian treaty terminology in VTE paragraph 57?",
+      "back": "In VTE §57, subjects swear that if they hear of \"treacherous, disloyal talk\" (dabab surate) against Ashurbanipal they will not conceal it; dabab is a common Akkadian speech verb cognate with Hebrew dibber, and surate is the Assyrian cognate of Hebrew sarah — the consonants are audibly similar.",
+      "context_logic": "A precise philological parallel showing that Deuteronomy's crime of \"sedition\" against God uses the very term found in Neo-Assyrian treaty oaths against a human sovereign.",
+      "source": "Deuteronomy 13:6; VTE §57",
+      "source_snippet": "dabab is a common Akkadian verb of speech, cognate with Hebrew dibber",
+      "tags": ["Concept", "Unit_14", "dibber_sarah", "VTE", "lese_majeste"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does this dibber sarah / dabab surate parallel show about how the Bible frames the prophet's incitement in Deuteronomy 13?",
+      "back": "It shows the Bible treats the prophet's incitement as an act of lèse-majesté — treacherous speech against a monarch — a human monarch in Assyria, God in the Bible.",
+      "context_logic": "Reframes what looks like a purely religious crime (false prophecy) as structurally identical to a political crime (sedition against a sovereign) in ANE treaty law.",
+      "source": "Deuteronomy 13:6",
+      "source_snippet": "an act of lèse-majesté, treacherous speech against a monarch",
+      "tags": ["Concept", "Unit_14", "lese_majeste", "dibber_sarah", "Deuteronomy_13"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does VTE paragraph 10 parallel Deuteronomy 13's requirement to report a prophet who incites disloyalty?",
+      "back": "VTE §10 requires subjects who hear any \"evil, improper, ugly word\" against Ashurbanipal from a prophet, ecstatic, oracle-inquirer, or any person, to report it rather than conceal it — matching Deuteronomy 13's demand that the people not heed but expose a prophet urging worship of other gods.",
+      "context_logic": "Shows the specific case of a prophetic figure inciting disloyalty is matched clause-for-clause between VTE and Deuteronomy 13.",
+      "source": "Deuteronomy 13:2-6; VTE §10",
+      "source_snippet": "from the mouth of a prophet, an ecstatic, an inquirer of oracles",
+      "tags": ["Verse-Text Relation", "Unit_14", "VTE", "Deuteronomy_13", "lese_majeste"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Deuteronomy 13's law on enticement by a family member or close friend parallel VTE paragraph 29, the Sefire treaty, and the Hittite treaty (paragraph 4)?",
+      "back": "Deuteronomy 13 commands death by stoning, without pity, for a brother, child, spouse, or close friend who secretly entices someone to worship other gods (v.9: \"Do not assent... show him no pity\"). VTE §29 envisions someone urging \"malign Ashurbanipal\"; Sefire commands rejecting anyone, even one's own son, who \"speaks against me and utters evil words\"; the Hittite treaty (§4) forbids concealing evil spoken against the king even from someone you would otherwise hide.",
+      "context_logic": "Extends the loyalty-enforcement parallel from public prophets to the most intimate relationships, showing the treaty demand for loyalty overrides even family bonds in both Deuteronomy and the ANE comparanda.",
+      "source": "Deuteronomy 13; Deuteronomy 13:9; VTE §29; Sefire treaty; Hittite treaty §4",
+      "source_snippet": "Show him no pity or compassion and do not shield him",
+      "tags": ["Verse-Text Relation", "Unit_14", "Deuteronomy_13", "VTE", "Sefire", "Hittite_treaty"]
+    },
+    {
+      "type": "Concept",
+      "front": "What punishment does Deuteronomy 13 prescribe for a close relative or friend who entices someone to worship other gods, and how strict is it?",
+      "back": "Death by stoning, with an explicit command to show no pity or compassion and not to shield the offender — even when the person is a brother, child, spouse, or closest friend.",
+      "context_logic": "Highlights how absolute the exclusive-loyalty demand is in Deuteronomy, matching the uncompromising tone of the ANE treaty clauses against concealing sedition.",
+      "source": "Deuteronomy 13",
+      "source_snippet": "the punishment is death by stoning",
+      "tags": ["Concept", "Unit_14", "Deuteronomy_13", "lese_majeste"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Deuteronomy 13, read together with the Near Eastern treaties, reframe the relationship between Israel and God?",
+      "back": "It translates the political relationship between kings and subjects into the relationship between biblical Israel and its God: just as Near Eastern kings demand loyalty and prohibit heeding seditious speech against them, God in Deuteronomy demands the same, so that prophecy or speech favoring other gods constitutes an act of lèse-majesté against the divine overlord.",
+      "context_logic": "This is the summary thesis of the Deuteronomy 13 / treaty-loyalty comparison before the unit turns to the curses of chapter 28.",
+      "source": "",
+      "source_snippet": "constitutes an act of lèse-majesté against the divine overlord",
+      "tags": ["Concept", "Unit_14", "Deuteronomy_13", "lese_majeste", "covenant"]
+    },
+    {
+      "type": "Verse",
+      "front": "What curse does Deuteronomy 28:23-24 pronounce for violating the covenant?",
+      "back": "\"The skies above your head shall be copper, and the earth under you iron. The Lord will make the rain of your land dust, and sand shall drop on you from the sky until you are wiped out.\"",
+      "context_logic": "Opens the treatment of Deuteronomy 28, the book's longest chapter, as a curse section paralleling ANE treaty curse formulas.",
+      "source": "Deuteronomy 28:23-24",
+      "source_snippet": "the skies above your head shall be copper, and the earth under you iron",
+      "tags": ["Verse", "Unit_14", "Deuteronomy_28", "curses"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the Sefire treaty's curse thematically parallel Deuteronomy 28:23-24's curse of bad rain?",
+      "back": "Sefire curses: \"May Hadad pour on it every sort of evil, on earth and in heaven, and may he shower upon Arpad hailstones\" — a thematic (though not verbally identical) parallel to Deuteronomy's curse of copper skies and dust-rain.",
+      "context_logic": "Shows the motif of weather/rain curses tied to covenant violation recurring across the treaty tradition, though the Sefire wording is a looser parallel than the VTE's.",
+      "source": "Deuteronomy 28:23-24; Sefire treaty",
+      "source_snippet": "may he shower upon Arpad hailstones",
+      "tags": ["Verse-Text Relation", "Unit_14", "Deuteronomy_28", "Sefire", "curses"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the VTE's curse compare to Deuteronomy 28:23-24, and what is notable about its order?",
+      "back": "The VTE curses: \"May they make the ground like iron so that nothing can sprout from it. Just as rain does not fall from a brazen heaven, so may rain and dew not come upon your fields... Instead of dew, may burning coals rain on your land\" — a very close parallel to Deuteronomy's iron earth/copper sky curse, though in inverted order (ground mentioned before heaven, whereas Deuteronomy has heaven before earth).",
+      "context_logic": "The VTE is the closest verbal parallel of the three comparanda to this specific curse, strengthening the case for direct literary/cultural dependence or shared tradition.",
+      "source": "Deuteronomy 28:23-24; VTE",
+      "source_snippet": "Just as rain does not fall from a brazen heaven",
+      "tags": ["Verse-Text Relation", "Unit_14", "Deuteronomy_28", "VTE", "curses"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Deuteronomy 28:25-26 curse regarding defeat in war?",
+      "back": "\"The Lord will put you to rout before your enemies; you shall march out against them by a single road, but flee from them by many roads... Their carcasses shall become food for all the birds of the sky and all the beasts of the earth, with none to frighten them off.\"",
+      "context_logic": "A second Deuteronomy 28 curse (military defeat and unburied corpses) with its own set of ANE parallels.",
+      "source": "Deuteronomy 28:25-26",
+      "source_snippet": "Their carcasses shall become food for all the birds of the sky",
+      "tags": ["Verse", "Unit_14", "Deuteronomy_28", "curses"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is \"sympathetic magic,\" and how does the Sefire treaty's curse use it in parallel to Deuteronomy 28:25-26?",
+      "back": "Sympathetic magic performs a symbolic act meant to bring about a corresponding real outcome; Sefire's curse states, \"Just as this bow and these arrows are broken, so may Hadad and [the god] break the bow of Mati'el and the bow of his nobles\" — enacting military defeat symbolically, paralleling Deuteronomy's curse of rout in battle.",
+      "context_logic": "Illustrates a distinct curse technique (ritual enactment) alongside the verbal-curse parallels, broadening the comparative picture of ANE treaty curses.",
+      "source": "Sefire treaty",
+      "source_snippet": "Just as this bow and these arrows are broken",
+      "tags": ["Concept", "Unit_14", "Sefire", "curses", "sympathetic_magic"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does VTE paragraph 41 closely parallel Deuteronomy 28:26's curse about corpses left unburied?",
+      "back": "VTE §41: \"May Ninurta fill the plain with your blood and feed your flesh to the eagle and the vulture\" — closely paralleling Deuteronomy 28:26's image of carcasses becoming food for birds of the sky and beasts of the earth.",
+      "context_logic": "One of the closest verbal matches in the unit between a specific Deuteronomy curse and a specific numbered VTE clause.",
+      "source": "Deuteronomy 28:26; VTE §41",
+      "source_snippet": "feed your flesh to the eagle and the vulture",
+      "tags": ["Verse-Text Relation", "Unit_14", "Deuteronomy_28", "VTE", "curses"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Deuteronomy 28:64-67 describe as the fate of exile?",
+      "back": "The Lord will scatter Israel among all peoples; they will serve other gods of wood and stone; they will find no peace or rest, will have an anguished heart, pining eyes, and a despondent spirit, living in constant terror and uncertainty, longing for morning at evening and evening at morning.",
+      "context_logic": "The final and most psychologically vivid curse of Deuteronomy 28, describing not just physical but emotional/existential suffering.",
+      "source": "Deuteronomy 28:64-67",
+      "source_snippet": "If only it were evening ... If only it were morning",
+      "tags": ["Verse", "Unit_14", "Deuteronomy_28", "curses", "exile"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does VTE paragraph 56 closely parallel the psychological suffering described in Deuteronomy 28:64-67?",
+      "back": "VTE §56: \"May your days be dark and your years dim. May darkness which is not brightness be declared as your fate. May your life end in exhaustion and sleeplessness\" — closely resembling Deuteronomy's curse of an anguished heart, pining eyes, and terror night and day.",
+      "context_logic": "Shows that even the most emotionally vivid curse language in Deuteronomy 28 has a close counterpart in the Neo-Assyrian treaty curse tradition.",
+      "source": "Deuteronomy 28:64-67; VTE §56",
+      "source_snippet": "may your life end in exhaustion and sleeplessness",
+      "tags": ["Verse-Text Relation", "Unit_14", "Deuteronomy_28", "VTE", "curses"]
+    },
+    {
+      "type": "Concept",
+      "front": "What overall conclusion does the unit draw from comparing Deuteronomy's self-classification as a covenant (berit) to Hittite, Aramaic, and Akkadian treaty documents?",
+      "back": "These ancient Near Eastern treaties supply the human-to-human political model that inspired the relationship the Bible presents between God and Israel: God takes on the role of overlord demanding exclusive loyalty, and the formal apparatus of the relationship — witnesses and curses enforcing the covenant's terms — closely parallels these Near Eastern treaty traditions.",
+      "context_logic": "This is the unit's summary thesis, tying together the terminology (berit), the witnesses, the love/loyalty language, and the curse parallels into a single comparative argument.",
+      "source": "",
+      "source_snippet": "supply the human-to-human model inspiring the relationship the Bible presents between God and Israel",
+      "tags": ["Concept", "Unit_14", "covenant", "treaty_structure", "summary"]
+    }
+  ]
+}

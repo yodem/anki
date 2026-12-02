@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "book": "Exodus–Deuteronomy / Hammurabi; Genesis 16;21",
+    "work": "Unit 07 — Biblical Law Literature in Its Ancient Near Eastern Context, Part II",
+    "chapter": "7.1 Casuistic and Apodictic Law in the Bible",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "07 Biblical Law II",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "What two issues does this lesson address, continuing from the previous lesson on the genre of biblical law?",
+      "back": "It addresses (1) the formulation of biblical law from a comparative point of view — i.e., its forms and patterns, not just content — and (2) the contribution of Mesopotamian legal sources to understanding biblical narrative (not just biblical law itself).",
+      "context_logic": "Marks the shift from the earlier debate over the uniqueness of biblical law's content (Kaufmann/Greenberg vs. critics) to a comparative study of legal forms, and previews using ANE law to illuminate biblical stories.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_07", "biblical_law", "comparative_method"]
+    },
+    {
+      "type": "Concept",
+      "front": "What distinction did Albrecht Alt propose in his 1934 article on biblical law?",
+      "back": "Alt distinguished two law patterns in the Bible: \"casuistic\" law (conditional, case-based) and \"apodictic\" law (direct, unconditional command).",
+      "context_logic": "Alt's 1934 typology became the foundational framework for all subsequent comparative study of biblical legal form.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "Alt", "casuistic_law", "apodictic_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "How is casuistic law formulated, and what does it typically address?",
+      "back": "Casuistic law is a conditional clause built on an \"if...then...\" or \"when...then...\" formula. It attends to fine details of each legal case, laying out cases and sub-cases tied to specific circumstances (e.g., different rules for an innocent ox, a warned ox, and an ox goring a slave).",
+      "context_logic": "Its case-by-case, conditional structure is what identifies it as \"casuistic\" (from Latin casus, \"case\") and what Alt identified as common to all ANE law codes.",
+      "source": "Exodus 21:7",
+      "source_snippet": "When a man sells his daughter as a slave, she shall not go out as the male slaves do",
+      "tags": ["Concept", "Unit_07", "casuistic_law", "legal_form"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the goring-ox law illustrate about casuistic legal reasoning?",
+      "back": "It shows casuistic law's attention to sub-cases within a single scenario: the law sets different rules depending on whether the ox was previously known to gore (\"warned\") or not (\"innocent\"), and whether its victim was a free person or a slave.",
+      "context_logic": "Demonstrates the fine-grained, circumstance-dependent character that defines casuistic law, in contrast to the blanket commands of apodictic law.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "casuistic_law", "goring_ox"]
+    },
+    {
+      "type": "Concept",
+      "front": "How is apodictic law formulated, and what domain does it typically govern?",
+      "back": "Apodictic law is a direct, unconditional command with no sub-clauses (e.g., \"You shall not permit a sorceress to live!\"). Per Alt, its brevity and lack of qualification reflect a definitive character, and it typically governs religious rather than civil/criminal matters — the usual domain of casuistic law.",
+      "context_logic": "Defines the second half of Alt's dichotomy and sets up the domain contrast (religious vs. civil/criminal) explored further in the comparative lecture.",
+      "source": "Exodus 22:17",
+      "source_snippet": "You shall not permit a sorceress to live!",
+      "tags": ["Concept", "Unit_07", "apodictic_law", "legal_form"]
+    },
+    {
+      "type": "Verse",
+      "front": "Why does Alt regard the Ten Commandments as the paradigm case of apodictic law?",
+      "back": "The Ten Commandments (\"You shall not murder! You shall not commit adultery! You shall not steal!\") address the Israelites directly with categorical commands, without conditional clauses or discussion of specific cases — matching apodictic law's ethical-religious, unconditional style.",
+      "context_logic": "The Decalogue is the clearest, most concentrated example of apodictic form, making it Alt's paradigm case.",
+      "source": "Ten Commandments",
+      "source_snippet": "You shall not murder! You shall not commit adultery! You shall not steal!",
+      "tags": ["Verse", "Unit_07", "apodictic_law", "ten_commandments"]
+    },
+    {
+      "type": "Contrast",
+      "front": "According to Alt, what is the difference in subject-matter domain between casuistic and apodictic law?",
+      "back": "Casuistic law typically governs civil and criminal matters (slavery, finances, capital cases), while apodictic law typically governs religious matters, addressed directly and categorically to the community.",
+      "context_logic": "This domain split is part of Alt's original typology and becomes a key point of contention in the next lecture's comparative discussion (why apodictic law seems ANE-absent, biblical-present).",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_07", "casuistic_law", "apodictic_law"]
+    }
+  ]
+}

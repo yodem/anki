@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "book": "Proverbs / Instruction of Amenemope",
+    "work": "Unit 09 — Biblical Wisdom in ANE Context",
+    "chapter": "9.6 The Biblical Words of the Wise and Egyptian Instructions of Amenemope — The Nature and Significance of the Parallels",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "09 Biblical Wisdom in ANE Context",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is the first indicator that the Hebrew scribe borrowed from the Egyptian Amenemope, rather than the reverse?",
+      "back": "The Hebrew text of the \"Words of the Wise\" was obscure and enigmatic in numerous places before the discovery of the Egyptian source — a pattern more consistent with the borrower's text being derivative and imperfectly transmitted/understood.",
+      "context_logic": "One of two arguments for the direction of literary dependence between the biblical and Egyptian wisdom collections.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Literary_Dependence", "Amenemope"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the second indicator supporting the Hebrew-borrowed-from-Egyptian direction of dependence?",
+      "back": "Several of the motifs and images in the biblical passage are prominently Egyptian in nature (e.g., the belly as seat of wisdom), which is more easily explained by Hebrew borrowing from Egypt than the reverse.",
+      "context_logic": "The second of two main arguments establishing the direction of influence, developed further with the belly-metaphor example that follows.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Literary_Dependence", "Egyptian_Wisdom"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Proverbs 22:18b say about memorizing the sage's advice?",
+      "back": "\"For it will be pleasant if you keep them in your belly, (that) they may all be secure on your lips\" — recommends internalizing ('keeping in the belly') the teaching for ready recall.",
+      "context_logic": "A specific Egyptian-motif example (the belly as seat of memory/wisdom) supporting the case for Egyptian-to-Hebrew borrowing.",
+      "source": "Proverbs 22:18b",
+      "source_snippet": "if you keep them in your belly",
+      "tags": ["Verse", "Unit_09", "Belly_Metaphor", "Words_of_the_Wise"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Amenemope 3:13 parallel the belly metaphor in Proverbs 22:18b?",
+      "back": "Amenemope: \"Let (my words) rest in the casket of your belly\" — the same belly-as-repository-of-wisdom image used for memorizing the sage's teaching.",
+      "context_logic": "Direct textual match confirming the belly-metaphor is a shared, borrowed motif rather than coincidence.",
+      "source": "Proverbs 22:18b; Amenemope 3:13",
+      "source_snippet": "Let (my words) rest in the casket of your belly",
+      "tags": ["Verse-Text_Relation", "Unit_09", "Belly_Metaphor", "Amenemope"]
+    },
+    {
+      "type": "Context",
+      "front": "Why is the \"belly\" as the seat of wisdom in Proverbs 22:18b considered evidence of Egyptian influence rather than native Hebrew idiom?",
+      "back": "Normal Hebrew idiom locates thought and consciousness in the heart, not the belly; the belly-notion is specifically Egyptian (cf. the ḥadrei beten idiom discussed in lecture 9.2), so its appearance here points to Egyptian influence on the biblical text.",
+      "context_logic": "Connects this specific case back to the broader linguistic argument from lecture 9.2, reinforcing the direction-of-borrowing thesis of this lecture.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_09", "Belly_Metaphor", "Egyptian_Wisdom"]
+    },
+    {
+      "type": "Verse",
+      "front": "What bird image does Proverbs 23:4–5 use for wealth that vanishes?",
+      "back": "\"...it will surely make itself wings like an eagle's and fly off to the sky\" — wealth is compared to an eagle that flies away.",
+      "context_logic": "Sets up a key example (contrasted with the Egyptian goose image) of the biblical author's cultural adaptation of a borrowed Egyptian motif.",
+      "source": "Proverbs 23:4–5",
+      "source_snippet": "wings like an eagle's and fly off to the sky",
+      "tags": ["Verse", "Unit_09", "Wealth_Motif", "Words_of_the_Wise"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the bird image in Proverbs 23:4–5 differ from its Egyptian parallel in Amenemope 9:10–10:4?",
+      "back": "The Hebrew proverb compares vanishing wealth to an eagle's flight, while the Egyptian parallel says wealth \"made itself wings like a goose and flown to the sky\" — the same image, but with a different bird.",
+      "context_logic": "A clear example that even close parallels show deliberate divergence, illustrating that borrowing was accompanied by adaptation, not mechanical copying.",
+      "source": "Proverbs 23:4–5; Amenemope 9:10–10:4",
+      "source_snippet": "wings like a goose and have flown to the sky",
+      "tags": ["Contrast", "Unit_09", "Wealth_Motif", "Amenemope"]
+    },
+    {
+      "type": "Context",
+      "front": "Why did the Hebrew author likely replace the Egyptian goose with an eagle in Proverbs 23:4–5?",
+      "back": "The goose is a water-bird characteristic of the Nile and the Egyptian landscape, while the eagle is common in the Land of Israel and thus more familiar to the Israelite reader — a deliberate localizing adaptation of the borrowed Egyptian image.",
+      "context_logic": "Illustrates the pattern (developed throughout this lecture) of small, deliberate adaptations made to fit borrowed Egyptian material to an Israelite audience.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_09", "Wealth_Motif", "Egyptian_Wisdom"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the divine agent of punishment differ between the boundary-stone warnings in Proverbs (22:28, 23:10–11) and Amenemope (7:19, 8:9–17)?",
+      "back": "Proverbs threatens that the orphans' \"redeemer is strong\" and \"will contend against you on their behalf,\" invoking the Hebrew go'el (redeemer) concept, whereas Amenemope threatens that the trespasser \"will be caught by the powers of the Moon\" — both supply divine retribution, but through culturally distinct agents.",
+      "context_logic": "A key example of theological adaptation: the same admonition and rationale structure (divine punishment for boundary violation) is filled with a distinctly Israelite versus Egyptian religious concept.",
+      "source": "Proverbs 22:28; 23:10–11; Amenemope 7:19; 8:9–17",
+      "source_snippet": "their redeemer is strong",
+      "tags": ["Contrast", "Unit_09", "Boundary_Stones", "Redeemer_Goel"]
+    },
+    {
+      "type": "Context",
+      "front": "How does the Hebrew \"redeemer\" (go'el) language in Proverbs 23:10–11 connect to the Levitical concept of land redemption?",
+      "back": "It reflects the biblical notion (grounded in Leviticus) that one's ancestral estate belongs to a person for life, so if forced to sell it, relatives must redeem it and restore it to him; Proverbs recasts this legal concept theologically, presenting God as the mighty redeemer personally pleading the case of oppressed orphans — a specific biblical concept introduced into the more general advice of the Egyptian original.",
+      "context_logic": "Shows how a borrowed Egyptian admonition was reworked using a specifically Israelite legal-theological framework (Levitical land redemption), the clearest case in this unit of ideological adaptation rather than mere translation.",
+      "source": "Proverbs 23:10–11",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_09", "Redeemer_Goel", "Boundary_Stones"]
+    },
+    {
+      "type": "Concept",
+      "front": "What other editorial technique did the Hebrew editor use elsewhere in the collection to adapt the Egyptian source?",
+      "back": "The Hebrew editor substitutes God for the names of Egyptian deities found in the source material — a small but consistent change to fit Israelite monotheism while leaving most of the material untouched.",
+      "context_logic": "A further, more general example (beyond the eagle/goose and redeemer/Moon cases) of the light editorial hand used to adapt the Egyptian source.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Amenemope", "Redaction"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is distinctive about the biblical editor's overall attitude toward the borrowed Egyptian material, compared to other ANE borrowings studied in the course?",
+      "back": "Unlike other cases in the course, the biblical editor here is not critical of the Egyptian source's ideas and content; he does not attempt to correct or censure it with a heavy hand, but treats borrowing from other wisdom traditions as a natural, acceptable convention requiring only small adaptations — in line with wisdom literature's universal, cosmopolitan character.",
+      "context_logic": "The course's closing observation for this unit, tying the specific Amenemope case back to the broader theme (from lecture 9.1) of wisdom literature's openness to foreign influence, and contrasting it with the more polemical borrowing patterns seen in other genres.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Egyptian_Wisdom", "Literary_Dependence"]
+    }
+  ]
+}

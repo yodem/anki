@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "book": "Ancient Near East (Mesopotamian history)",
+    "work": "Unit 01 — Historical & Cultural Introduction",
+    "chapter": "1.2 Introduction",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "01 Historical & Cultural Introduction",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "Why is the modern discovery of the ancient Near East described as a \"scientific revolution\" for biblical studies?",
+      "back": "Because scholarship has recovered detailed knowledge of the peoples, languages, gods, and daily life (food, drink, dress, worldview) of the ancient Near East. This body of knowledge illuminates and in many cases interprets the Bible, since the biblical text emerged from within that same cultural world.",
+      "context_logic": "Sets the methodological premise for the whole course: comparative ANE material is treated as a genuine interpretive resource for the Bible, not just background color.",
+      "source": "",
+      "source_snippet": "no less than a scientific revolution",
+      "tags": ["Context", "Unit_01", "ancient_Near_East", "comparative_method", "biblical_studies"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does this course focus specifically on Mesopotamian history rather than surveying all ancient Near Eastern civilizations?",
+      "back": "Mesopotamia is treated as the most fertile source of material relevant for understanding the Bible, both qualitatively (the depth/relevance of parallels) and quantitatively (the sheer volume of surviving textual evidence).",
+      "context_logic": "Justifies the course's structural choice and previews that most comparative material studied will be Mesopotamian rather than Egyptian, Hittite, etc.",
+      "source": "",
+      "source_snippet": "the most fertile source of material relevant for understanding the Bible",
+      "tags": ["Concept", "Unit_01", "Mesopotamia", "comparative_method"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the term \"Mesopotamia\" literally mean, and what is its etymology?",
+      "back": "\"Mesopotamia\" is a Greek term meaning \"between the rivers\" — referring to the land between the Euphrates and Tigris rivers.",
+      "context_logic": "Basic geographic-terminological orientation needed before discussing Sumerian and Akkadian civilization, which are located in this river valley.",
+      "source": "",
+      "source_snippet": "'between the rivers', that is, between the Euphrates and Tigris",
+      "tags": ["Concept", "Unit_01", "Mesopotamia", "geography"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Sumerian and Akkadian were both written in cuneiform script — how do they differ linguistically, and what is distinctive about Sumerian's classification?",
+      "back": "Despite sharing the cuneiform writing system, Sumerian and Akkadian are unrelated languages. Sumerian is a language isolate — it belongs to no known language family — and is considered the oldest written language in world history. Akkadian, by contrast, is a Semitic language, part of the same family as Hebrew, Aramaic, and Arabic.",
+      "context_logic": "A shared script can mask a total lack of linguistic relationship; this distinction matters for how each language can (or cannot) be compared to Hebrew.",
+      "source": "",
+      "source_snippet": "linguistically, they are very different from one another",
+      "tags": ["Contrast", "Unit_01", "Sumerian", "Akkadian", "cuneiform"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the significance of Akkadian belonging to the Semitic language family?",
+      "back": "Because Akkadian is Semitic, it is a linguistic relative of Hebrew, Aramaic, and Arabic — making Akkadian vocabulary, grammar, and literature directly useful for comparative philological and literary study of the Hebrew Bible.",
+      "context_logic": "Establishes why Akkadian texts (unlike Sumerian) can illuminate Hebrew word meanings and literary forms through genetic linguistic relationship, not just cultural contact.",
+      "source": "",
+      "source_snippet": "Akkadian is a relative of various Semitic languages such as Hebrew, Aramaic, and Arabic",
+      "tags": ["Concept", "Unit_01", "Akkadian", "Semitic_languages"]
+    },
+    {
+      "type": "Concept",
+      "front": "What were the two main dialects of Akkadian, and which empires did their speakers found?",
+      "back": "Akkadian had two main dialects: the Assyrian dialect, centered on the city of Assur in northern Mesopotamia, and the Babylonian dialect, originating in the city of Babylon in the south. Speakers of these dialects established the empires of Assyria and Babylonia respectively.",
+      "context_logic": "Maps the linguistic dialect split onto the political/historical map of Mesopotamia, setting up the later discussion of the Assyrian and Babylonian empires.",
+      "source": "",
+      "source_snippet": "established the famous empires of Assyria and Babylonia respectively",
+      "tags": ["Concept", "Unit_01", "Assyrian_dialect", "Babylonian_dialect"]
+    }
+  ]
+}

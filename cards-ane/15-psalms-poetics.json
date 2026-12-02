@@ -1,0 +1,417 @@
+{
+  "meta": {
+    "book": "Psalms 24;27 / Ugaritic, ANE hymns",
+    "work": "Unit 15 — The Psalms in their Ancient Near Eastern Context 1: Poetics, Imagery and Theology",
+    "chapter": "15 Psalms 1 — Poetics (Ps 24, 27)",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "15 Psalms 1 — Poetics (Ps 24, 27)",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "How does Psalm 24:1-2 depict the act of creation?",
+      "back": "God \"founds\" the earth upon the ocean and \"sets it on the nether streams\" — the earth is imagined as a building whose foundation is embedded in the sea.",
+      "context_logic": "This building/founding metaphor is the psalm's core image and sets up the comparison with more dramatic ANE and biblical combat imagery discussed later in the unit.",
+      "source": "Psalm 24:1-2",
+      "source_snippet": "For he founded it upon the ocean, set it on the nether streams",
+      "tags": ["Concept", "Unit_15", "Psalm_24", "creation", "cosmology"]
+    },
+    {
+      "type": "Concept",
+      "front": "What linguistic feature ties Psalm 24:1-2 together as a single literary unit?",
+      "back": "The pronouns \"it\" and \"its\" recur throughout both verses and all refer back to \"earth,\" binding the two verses both topically (creation of the earth) and grammatically.",
+      "context_logic": "Shows how close reading of pronoun reference, not just theme, establishes the boundaries of a poetic unit — a method used throughout the unit's analysis of parallelism.",
+      "source": "Psalm 24:1-2",
+      "source_snippet": "the world and its inhabitants... founded it upon the ocean, set it",
+      "tags": ["Concept", "Unit_15", "Psalm_24", "biblical_poetry", "close_reading"]
+    },
+    {
+      "type": "Context",
+      "front": "How does the creation imagery of Psalm 24:1-2 relate to the Genesis creation account?",
+      "back": "It mildly echoes Genesis, where God orders the waters into place before dry land appears — both texts involve God's creative act being bound up with controlling/founding upon the ocean.",
+      "context_logic": "Establishes that the God-and-ocean creation motif recurs across biblical texts, setting up the later, more dramatic combat version in Psalm 74 and its Ugaritic parallel.",
+      "source": "Psalm 24:1-2; Genesis",
+      "source_snippet": "a motif recurring throughout the Hebrew Bible in which creation of the earth involves God and the ocean",
+      "tags": ["Context", "Unit_15", "Psalm_24", "Genesis", "creation"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the divine-ocean encounter in Psalm 74:13-17 differ in tone from Psalm 24's creation imagery?",
+      "back": "Psalm 24 shows God calmly \"founding\" the earth upon the sea; Psalm 74:13-17 instead depicts a violent primordial combat — God driving back the sea and smashing the heads of sea monsters and Leviathan.",
+      "context_logic": "Introduces the combat-myth strand of biblical creation imagery, which the unit will connect directly to the Ugaritic Baal-Yam myth.",
+      "source": "Psalm 24:1-2; Psalm 74:13-17",
+      "source_snippet": "far more dramatic accounts of the encounter between God and the ocean at creation",
+      "tags": ["Contrast", "Unit_15", "Psalm_24", "Psalm_74", "combat_myth"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Psalm 74:13-14 say God did to the sea and to Leviathan?",
+      "back": "\"It was you who drove back the sea with your might, who smashed the heads of the sea monsters in the waters. It was you who crushed the heads of Leviathan, who left him as food for the denizens of the desert.\"",
+      "context_logic": "This is the key biblical combat-myth text the unit compares directly to the Ugaritic Baal-Yam narrative.",
+      "source": "Psalm 74:13-14",
+      "source_snippet": "crushed the heads of Leviathan, who left him as food for the denizens of the desert",
+      "tags": ["Verse", "Unit_15", "Psalm_74", "Leviathan", "combat_myth"]
+    },
+    {
+      "type": "Context",
+      "front": "Where does the divine combat with the sea fall relative to the creation of the earth in Psalm 74?",
+      "back": "The combat (vv. 13-16) precedes and leads into the fixing of the earth's boundaries in verse 17 — the battle with the sea is portrayed as a prelude to establishing cosmic order.",
+      "context_logic": "Clarifies that Psalm 74 frames combat-with-the-sea as part of a creation sequence, paralleling the Ugaritic pattern where Baal's victory over Yam establishes cosmic/political order.",
+      "source": "Psalm 74:13-17",
+      "source_snippet": "You fixed all the boundaries of the earth",
+      "tags": ["Context", "Unit_15", "Psalm_74", "creation", "combat_myth"]
+    },
+    {
+      "type": "Concept",
+      "front": "What translation nuance in Psalm 74:13 suggests \"Sea\" is being used as a proper name?",
+      "back": "The English \"the sea\" inserts a definite article absent in the Hebrew; the literal reading is \"drove back Sea,\" implying that \"Sea\" functions as the proper name of a personified entity rather than a common noun.",
+      "context_logic": "This grammatical observation is what opens the door to comparing biblical \"Sea\" with the Ugaritic god Yam, whose name also means \"sea/ocean.\"",
+      "source": "Psalm 74:13",
+      "source_snippet": "the English \"the sea\" adds a definite article absent in the Hebrew, which literally reads \"drove back Sea\"",
+      "tags": ["Concept", "Unit_15", "Psalm_74", "translation", "personification"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the Ugaritic Baal-Yam myth, and what is at stake in its outcome?",
+      "back": "A Ugaritic religious poem narrating a primordial combat between the god Baal and Yam (\"ocean/sea,\" cognate to Hebrew yam); by defeating Yam, Baal gains supremacy over the pantheon and becomes king of the gods.",
+      "context_logic": "Provides the ANE mythological parallel that the unit compares to Psalm 74's God-versus-Sea combat, while later contrasting the polytheistic stakes (kingship among gods) with Israel's monotheism.",
+      "source": "Ugaritic Baal Cycle (Baal-Yam combat)",
+      "source_snippet": "by defeating Yam, Baal gains supremacy over the pantheon and becomes king of the gods",
+      "tags": ["Context", "Unit_15", "Ugaritic", "Baal_Yam", "kingship"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the Ugaritic Baal-Yam combat narrative parallel Psalm 74:13-14's account of God defeating the sea?",
+      "back": "\"Baal drags and dismembers Yam, destroys Judge River... Yam is dead; Baal reigns\" closely mirrors God driving back \"Sea\" and crushing Leviathan's heads in Ps 74:13-14 — both depict a deity triumphing over a personified/divinized ocean.",
+      "context_logic": "This is the unit's central comparative claim: a shared ANE combat-myth pattern underlies both the Ugaritic and biblical texts, even as their theological implications differ.",
+      "source": "Psalm 74:13-14; Ugaritic Baal Cycle (Baal-Yam combat)",
+      "source_snippet": "Baal drags and dismembers Yam, destroys Judge River... Yam is dead; Baal reigns",
+      "tags": ["Verse-Text_Relation", "Unit_15", "Psalm_74", "Ugaritic", "Baal_Yam"]
+    },
+    {
+      "type": "Context",
+      "front": "According to Nahum Sarna, what fundamentally distinguishes the Hebrew Bible's sea-combat imagery from its Ugaritic parallel?",
+      "back": "Israel's thorough monotheism: there is one supreme sovereign God, his \"foes\" are not divine beings, and there are no titanic battles whose outcome is ever in doubt — unlike the polytheistic Ugaritic myth.",
+      "context_logic": "Anchors the unit's core comparative method: shared poetics/imagery alongside a real theological difference, cited to a named scholar rather than asserted generically.",
+      "source": "",
+      "source_snippet": "His foes are not divine beings. There are no titanic battles in which the outcome appears to be in doubt",
+      "tags": ["Context", "Unit_15", "Nahum_Sarna", "monotheism", "combat_myth"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the personification of \"Yam/Sea\" differ in function between Hebrew and Ugaritic poetry, despite similar imagery?",
+      "back": "In both traditions Yam/Sea is personified, but in Hebrew poetry it is never a rival god — the outcome is never in doubt and the sea is not a competing deity, whereas in the Ugaritic myth Yam is a genuine divine rival to Baal.",
+      "context_logic": "Distills the shared-imagery-but-different-theology thesis that structures the unit's treatment of Psalm 74 and the Baal Cycle.",
+      "source": "Psalm 74:13; Ugaritic Baal Cycle (Baal-Yam combat)",
+      "source_snippet": "the sea is never a rival god",
+      "tags": ["Contrast", "Unit_15", "Psalm_74", "Ugaritic", "monotheism"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is \"parallelism\" in biblical Hebrew poetry?",
+      "back": "The technique whereby each verse \"says everything twice\" — the same meaning is repeated in different words; medieval Jewish commentators described it as \"repeating the meaning with different words.\" It is the defining feature of biblical Hebrew poetry.",
+      "context_logic": "Parallelism is the unit's second major comparative axis (alongside theology/imagery) — a shared poetic technique between Hebrew and Ugaritic verse.",
+      "source": "",
+      "source_snippet": "a technique called parallelism, the defining feature of biblical Hebrew poetry",
+      "tags": ["Concept", "Unit_15", "biblical_poetry", "parallelism"]
+    },
+    {
+      "type": "Verse",
+      "front": "How does Psalm 24:1-2 exhibit parallelism?",
+      "back": "In v.1, \"the world\" parallels \"its inhabitants\"; in v.2, \"founded it\" parallels \"set it,\" and \"ocean\" (yamim) parallels \"nether streams\" (neharot).",
+      "context_logic": "Concrete demonstration of parallelism within the very psalm the unit opened with, preparing the comparison to the matching Ugaritic word pair.",
+      "source": "Psalm 24:1-2",
+      "source_snippet": "\"founded it\" parallels \"set it,\" and \"ocean\" (yamim) parallels \"nether streams\" (neharot)",
+      "tags": ["Verse", "Unit_15", "Psalm_24", "parallelism"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the Ugaritic line \"Baal drags and dismembers Yam, destroys Judge River\" demonstrate parallelism shared with Hebrew poetry?",
+      "back": "\"Drags and dismembers\" parallels \"destroys,\" and the epithets \"Yam\"/\"Judge River\" parallel each other — matching Hebrew yamim/neharot with Ugaritic Yam/Naharu as the very same traditional word pair.",
+      "context_logic": "Shows that Hebrew and Ugaritic poets shared not just the technique of parallelism but specific inherited word pairs, strengthening the claim of a common poetic tradition.",
+      "source": "Ugaritic Baal Cycle (Baal-Yam combat)",
+      "source_snippet": "yamim/neharot corresponding to Yam/Naharu, \"Judge River\"",
+      "tags": ["Verse-Text_Relation", "Unit_15", "Ugaritic", "parallelism", "word_pairs"]
+    },
+    {
+      "type": "Context",
+      "front": "What is a \"liturgy of entrance,\" and which two psalms exemplify it?",
+      "back": "A genre imagined as recited by people entering the temple, asking who may enter/ascend and describing the qualifications of the righteous person; exemplified by Psalm 15 and Psalm 24:3-6.",
+      "context_logic": "Names the scholarly genre category applied to this section of Psalm 24, connecting it to Psalm 15 as a comparandum within the Bible itself.",
+      "source": "Psalm 15; Psalm 24:3-6",
+      "source_snippet": "both Psalm 15 and Psalm 24:3-6 are called \"liturgy of entrance\"",
+      "tags": ["Context", "Unit_15", "Psalm_24", "Psalm_15", "liturgy_of_entrance"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Psalm 24:3-6 ask and describe?",
+      "back": "It asks who may ascend the mountain of the Lord, and describes how the righteous person shall carry away blessing from the Lord.",
+      "context_logic": "Sets up the \"humans arrive\" half of the arrival theme that the unit later pairs with God's arrival in vv. 7-10.",
+      "source": "Psalm 24:3-6",
+      "source_snippet": "asks who may ascend the mountain of the Lord and describes how the righteous person shall carry away blessing",
+      "tags": ["Concept", "Unit_15", "Psalm_24", "temple", "liturgy_of_entrance"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Psalm 24:9-10 depict, and who is identified as the \"King of Glory\"?",
+      "back": "A call for the temple gates to lift up and admit the arriving King of Glory: \"O gates, lift up your heads!... so the King of Glory may come in!... The Lord of hosts, He is the King of Glory.\"",
+      "context_logic": "The climactic verse of Psalm 24's concluding section, showing God's arrival at the temple gates in explicitly royal/kingship language.",
+      "source": "Psalm 24:9-10",
+      "source_snippet": "O gates, lift up your heads!... so the King of Glory may come in!",
+      "tags": ["Verse", "Unit_15", "Psalm_24", "divine_presence", "kingship"]
+    },
+    {
+      "type": "Concept",
+      "front": "What unifying theme connects Psalm 24:3-6 and Psalm 24:7-10?",
+      "back": "An \"arrival\" theme: first humans arrive at the temple (\"who may ascend the mountain,\" v.3), then God arrives (\"the King of Glory comes in,\" vv.7-10).",
+      "context_logic": "This structural observation ties the psalm's two concluding sections together and motivates the turn to the Ezekiel comparanda.",
+      "source": "Psalm 24:3-10",
+      "source_snippet": "these verses reveal a unifying theme of arrival across the psalm's final two sections",
+      "tags": ["Concept", "Unit_15", "Psalm_24", "temple", "divine_presence"]
+    },
+    {
+      "type": "Context",
+      "front": "What theological idea underlies God's \"arrival\" at the temple in Psalm 24, and where is it developed further in the Bible?",
+      "back": "The conception of the temple as God's house (Hebrew beit) — an idea whose implications are developed further in the book of Ezekiel.",
+      "context_logic": "Bridges Psalm 24 to the extended Ezekiel discussion that follows, framing the temple-as-house idea as the unifying theological concept.",
+      "source": "Psalm 24:7-10",
+      "source_snippet": "the conception of the temple as God's house (Hebrew beit)",
+      "tags": ["Context", "Unit_15", "Psalm_24", "Ezekiel", "temple"]
+    },
+    {
+      "type": "Context",
+      "front": "What vision opens the book of Ezekiel, and where does it recur?",
+      "back": "A vision of God riding a wheeled device (Ezek 1:19-20); the same vision reappears in chapter 8, this time seen within the temple itself.",
+      "context_logic": "Establishes the recurring \"wheeled\" divine-presence vision that Ezekiel later uses to narrate the presence departing from and returning to the temple.",
+      "source": "Ezekiel 1:19-20",
+      "source_snippet": "the book opens with a vision of God riding a wheeled device",
+      "tags": ["Context", "Unit_15", "Ezekiel", "divine_presence"]
+    },
+    {
+      "type": "Verse",
+      "front": "How does Ezekiel 10:4, 18-19 describe God's presence leaving the temple?",
+      "back": "The presence moves from the cherub to the platform, fills the house with cloud and the court with radiance, then leaves the platform, rises above the cherubs with their wheels, and departs through the temple's eastern gate.",
+      "context_logic": "Gives the specific textual basis for the claim that God's presence physically departs the temple through its gate — directly informing the reading of Psalm 24's gate imagery.",
+      "source": "Ezekiel 10:4; 10:18-19",
+      "source_snippet": "the cherubs lift their wings and rise from the earth with the wheels beside them as they departed",
+      "tags": ["Verse", "Unit_15", "Ezekiel", "divine_presence", "temple"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does God's presence depart from the temple according to Ezekiel?",
+      "back": "As a consequence of the people's sins — the departure is later reversed, with the presence's return serving as a sign of redemption.",
+      "context_logic": "Frames the theological logic (sin causes departure, redemption causes return) that structures the Ezekiel narrative used to illuminate Psalm 24.",
+      "source": "Ezekiel 10; Ezekiel 43",
+      "source_snippet": "the prophet sees God's presence travel away from the temple because of the people's sins, and later return as a sign of redemption",
+      "tags": ["Concept", "Unit_15", "Ezekiel", "divine_presence"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Ezekiel 43:1-5 describe?",
+      "back": "God's presence returning to the rebuilt temple, coming from the east and entering through the eastern gate \"with a roar like the roar of mighty waters,\" ultimately filling the inner court and temple.",
+      "context_logic": "Provides the return counterpart to the earlier departure vision, completing the departure-return arc used to interpret Psalm 24's arrival imagery.",
+      "source": "Ezekiel 43:1-5",
+      "source_snippet": "with a roar like the roar of mighty waters, was the presence of the God of Israel",
+      "tags": ["Verse", "Unit_15", "Ezekiel", "divine_presence", "temple"]
+    },
+    {
+      "type": "Context",
+      "front": "How do the Ezekiel departure-and-return passages illuminate the meaning of Psalm 24's language of God \"coming into\" the temple?",
+      "back": "They show that the Hebrew Bible conceives of God's temple-presence as something that can literally depart and return through the gate — so in Psalm 24's religious worldview, God's actual presence is what makes temple worship function.",
+      "context_logic": "This is the interpretive payoff of the extended Ezekiel excursus: it grounds Psalm 24's gate-arrival imagery in a concrete theology of divine presence.",
+      "source": "Ezekiel 10:4,18-19; Ezekiel 43:1-5; Psalm 24",
+      "source_snippet": "God's presence there was central to the psalm's religious worldview, and for religious practice to function, God has to actually be present",
+      "tags": ["Context", "Unit_15", "Psalm_24", "Ezekiel", "divine_presence"]
+    },
+    {
+      "type": "Context",
+      "front": "What archaeological find at Ain Dara (Syria) offers a visual parallel to divine arrival in Psalm 24?",
+      "back": "A temple with three entrance steps leading into the main chamber, carved with giant footprints striding inward — representing the deity's own stride into the temple, physically embodying the same \"arrival\" idea expressed poetically in Psalm 24's gate imagery.",
+      "context_logic": "Supplies material/archaeological evidence for the divine-arrival theme, complementing the textual (Ezekiel) parallel already discussed.",
+      "source": "",
+      "source_snippet": "giant footprints striding into the temple, representing the giant stride of the deity whose house the temple was",
+      "tags": ["Context", "Unit_15", "Ain_Dara", "archaeology", "divine_presence"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is an \"individual lament\" (or \"individual complaint\") psalm, and how does Psalm 27 exemplify it?",
+      "back": "A psalm genre in which a single first-person speaker (\"I,\" \"me,\" \"my\") addresses God with a complaint, often facing enemies seeking to harm them, prompting a turn to God; Psalm 27 — especially v.12's plea against foes — exemplifies this genre.",
+      "context_logic": "Names the form-critical category for Psalm 27, shifting the unit's focus from Psalm 24's temple-arrival theme to Psalm 27's individual-complaint structure.",
+      "source": "Psalm 27:12",
+      "source_snippet": "psalms in which a single speaker addresses God in the first person... with a complaint",
+      "tags": ["Concept", "Unit_15", "Psalm_27", "individual_lament"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Psalm 27:12 say in its standard (1985 NJPS) translation?",
+      "back": "\"Do not subject me to the will of my foes, for false witnesses and unjust accusers have appeared against me.\"",
+      "context_logic": "Gives the baseline translation that the unit will then revise using Akkadian and Ugaritic cognate evidence.",
+      "source": "Psalm 27:12",
+      "source_snippet": "Do not subject me to the will of my foes, for false witnesses and unjust accusers have appeared against me",
+      "tags": ["Verse", "Unit_15", "Psalm_27", "individual_lament"]
+    },
+    {
+      "type": "Context",
+      "front": "Why can cognate languages offer a richer reading of Psalm 27:12 than its standard translation?",
+      "back": "Two words in the verse — nephesh (\"will\") and yafeach (\"accusers\") — can be reinterpreted using Akkadian and Ugaritic cognates, yielding meanings beyond the standard 1985 NJPS translation.",
+      "context_logic": "Frames the comparative-philology method the unit uses in the next two paragraphs to reread Psalm 27:12 word by word.",
+      "source": "Psalm 27:12",
+      "source_snippet": "Two words in this verse can be reinterpreted using cognate languages, yielding richer readings",
+      "tags": ["Context", "Unit_15", "Psalm_27", "comparative_philology"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Psalm 69:2-3 support reinterpreting nephesh in Psalm 27:12 as \"throat\" rather than \"will\"?",
+      "back": "Psalm 69 uses nephesh in a clear drowning context — \"the waters have reached my neck [nephesh]... I am sinking\" — where nephesh is rendered \"neck,\" confirming its literal sense is \"throat.\"",
+      "context_logic": "This inner-biblical parallel is the first leg of the argument for reinterpreting Psalm 27:12's nephesh.",
+      "source": "Psalm 69:2-3; Psalm 27:12",
+      "source_snippet": "the waters have reached my neck... I have come into the watery depths",
+      "tags": ["Verse-Text_Relation", "Unit_15", "Psalm_27", "Psalm_69", "nephesh"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the Akkadian cognate napishtu reveal about the meaning of Hebrew nephesh?",
+      "back": "Napishtu means \"throat\" and also \"life,\" spanning the same semantic domains as Hebrew nephesh — confirming \"throat\" as nephesh's literal, underlying meaning.",
+      "context_logic": "Adds Akkadian comparative evidence to the Psalm 69 inner-biblical evidence, completing the philological case for the reinterpretation.",
+      "source": "Psalm 27:12",
+      "source_snippet": "the Akkadian cognate napishtu, meaning \"throat\" and, like Hebrew nephesh, also \"life\"",
+      "tags": ["Concept", "Unit_15", "Akkadian", "nephesh", "comparative_philology"]
+    },
+    {
+      "type": "Verse",
+      "front": "How does reading nephesh as \"throat\" change the meaning of Psalm 27:12?",
+      "back": "Rather than \"do not subject me to the will of my foes,\" the plea becomes \"do not put me into the throat (bi-nephesh) of my foes\" — i.e., do not let me be swallowed alive by them.",
+      "context_logic": "This is the payoff of the philological argument: a concrete, revised reading of the verse grounded in the Psalm 69 and Akkadian evidence just presented.",
+      "source": "Psalm 27:12",
+      "source_snippet": "the speaker asks God not to be put \"into the throat\" (bi-nephesh) of the foes",
+      "tags": ["Verse", "Unit_15", "Psalm_27", "nephesh"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the poetic structure of Psalm 27:12 support reinterpreting yafeach as a witness-term?",
+      "back": "Yafeach stands in poetic parallel to ed, \"witness,\" and is paired with the idiom kamu vi (\"appeared against me\"), a standard formula used for testifying witnesses.",
+      "context_logic": "Sets up the second cognate-based reinterpretation in Psalm 27:12, parallel in method to the nephesh case.",
+      "source": "Psalm 27:12",
+      "source_snippet": "\"accusers\" (Hebrew yafeach), which stands parallel to \"witnesses\" (Hebrew ed)... paired with the verb construction kamu vi",
+      "tags": ["Concept", "Unit_15", "Psalm_27", "witness_terminology"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "What biblical parallels confirm the pairing of ed and yafiach as \"witness\" terms?",
+      "back": "Proverbs 6:19 pairs ed with yafiach in \"a false witness testifying lies,\" and Proverbs 14:5 contrasts an honest witness (ed emunim) with the same false-witness phrase.",
+      "context_logic": "Provides the inner-biblical evidence (parallel to the Psalm 69 evidence for nephesh) that ed/yafiach is a recognized fixed word pair.",
+      "source": "Proverbs 6:19; Proverbs 14:5; Psalm 27:12",
+      "source_snippet": "Proverbs 14:5 contrasts an honest witness (ed emunim) with the same phrase for a false witness",
+      "tags": ["Verse-Text_Relation", "Unit_15", "Proverbs", "witness_terminology"]
+    },
+    {
+      "type": "Context",
+      "front": "How does Ugaritic confirm the Hebrew word pair ed/yafiach, and what larger pattern does this fit?",
+      "back": "Ugaritic has a cognate term, letter-for-letter equivalent to the Hebrew, used as its common word for \"witness\" — confirming ed/yafiach as a genuine Hebrew-Ugaritic parallel word pair, joining the growing catalogue that includes yamim/neharot and Yam/Naharu.",
+      "context_logic": "Ties the Psalm 27 witness-terminology case back to the unit's larger thesis about shared, inherited Hebrew-Ugaritic parallel word pairs.",
+      "source": "Psalm 27:12",
+      "source_snippet": "adding another entry to the growing catalogue of shared Hebrew-Ugaritic parallel word pairs",
+      "tags": ["Context", "Unit_15", "Ugaritic", "witness_terminology", "word_pairs"]
+    },
+    {
+      "type": "Verse",
+      "front": "What confidence does the speaker of Psalm 27:1-3 express, and on what basis?",
+      "back": "With God as refuge and \"the stronghold (ma'oz) of my life,\" the speaker declares no fear even if an army besieges or war comes.",
+      "context_logic": "Establishes the confident opening tone of Psalm 27 before the turn (v.4) toward the temple and the later complaint (v.12) against enemies.",
+      "source": "Psalm 27:1-3",
+      "source_snippet": "Should an army besiege me, my heart would have no fear; should war beset me, still would I be confident",
+      "tags": ["Verse", "Unit_15", "Psalm_27", "individual_lament"]
+    },
+    {
+      "type": "Context",
+      "front": "How does Psalm 27 transition from verses 1-3 to verse 4?",
+      "back": "From confident fearlessness before enemies to a longing for encounter with God in the temple.",
+      "context_logic": "Marks the structural pivot in Psalm 27 that leads into the temple-refuge theme compared to Psalm 61 and Mesopotamian votive practice.",
+      "source": "Psalm 27:1-4",
+      "source_snippet": "The psalm then turns to the speaker's longing for an encounter with God in the temple",
+      "tags": ["Context", "Unit_15", "Psalm_27", "temple"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Psalm 27:4 express as the speaker's one request of God?",
+      "back": "\"One thing I ask of the Lord, only that do I seek: to live in the house of the Lord all the days of my life, to gaze upon the beauty of the Lord, to frequent his temple.\"",
+      "context_logic": "This is the central verse the unit uses to develop the theme of hoped-for permanent presence in the temple, compared with Psalm 61 and Mesopotamian votive statues.",
+      "source": "Psalm 27:4",
+      "source_snippet": "to live in the house of the Lord all the days of my life, to gaze upon the beauty of the Lord",
+      "tags": ["Verse", "Unit_15", "Psalm_27", "temple"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Psalm 61:2-5 parallel Psalm 27:4's request to dwell in God's temple?",
+      "back": "Psalm 61 likewise seeks refuge in God's \"tent forever\" under God's \"protective wings,\" calling God \"a tower of strength against the enemy\" — both psalms express hope for permanent presence in God's temple as refuge.",
+      "context_logic": "Establishes the closest inner-biblical parallel to Psalm 27:4, which the unit then uses to introduce the Mesopotamian votive-statue comparison.",
+      "source": "Psalm 27:4; Psalm 61:2-5",
+      "source_snippet": "Oh, that I might dwell in your tent forever, take refuge under your protective wings",
+      "tags": ["Verse-Text_Relation", "Unit_15", "Psalm_27", "Psalm_61", "temple"]
+    },
+    {
+      "type": "Concept",
+      "front": "What shared hope do the speakers of Psalm 27 and Psalm 61 express about the temple?",
+      "back": "Both pray for permanent presence and protection in God's temple — Psalm 27:4's \"to live in the house of the Lord... to frequent his temple\" and Psalm 61:5's \"that I might dwell in your tent forever.\"",
+      "context_logic": "Summarizes the parallel between the two psalms before pivoting to the Mesopotamian material that will illuminate this shared hope materially.",
+      "source": "Psalm 27:4; Psalm 61:5",
+      "source_snippet": "both speakers pray for permanent presence in God's temple",
+      "tags": ["Concept", "Unit_15", "Psalm_27", "Psalm_61", "temple"]
+    },
+    {
+      "type": "Context",
+      "front": "What comparative material does the unit use to illuminate the psalmists' hope for permanent presence in God's temple?",
+      "back": "Mesopotamian votive sculpture — statues that worshippers deposited in temples to establish their own permanent presence before the gods.",
+      "context_logic": "Bridges from the textual (Psalm 27/61) comparison to the material/archaeological comparison that follows.",
+      "source": "",
+      "source_snippet": "can be illuminated by comparison with Mesopotamian votive sculpture",
+      "tags": ["Context", "Unit_15", "Mesopotamia", "votive_statues", "temple"]
+    },
+    {
+      "type": "Context",
+      "front": "What practice do Mesopotamian worshipper statues (e.g., from Eshnunna, Nippur, Girsu, and Mari) reflect?",
+      "back": "Worshippers deposited statues of themselves in temples to establish a permanent presence before the gods, with the statues' eyes gazing forward toward the deity's own statue.",
+      "context_logic": "Establishes the core material practice — permanent votive presence and gaze toward the deity — that parallels the psalmists' hope to \"dwell\" and \"gaze upon\" God in the temple.",
+      "source": "",
+      "source_snippet": "worshippers deposited statues of themselves in temples to establish their permanent presence before the gods",
+      "tags": ["Context", "Unit_15", "Mesopotamia", "votive_statues", "temple"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is significant about the votive statue of Ashurnasirpal II?",
+      "back": "An Assyrian royal statue (r. 883-859 BCE) originally deposited in the temple of the goddess Ishtar — a well-documented example of the worshipper-statue practice, even at the royal level.",
+      "context_logic": "Gives a concrete, dateable example of the votive-statue practice being discussed, grounding the general claim in specific archaeological evidence.",
+      "source": "",
+      "source_snippet": "a statue of the Assyrian king Ashurnasirpal II (r. 883-859 BCE), originally deposited in the temple of the goddess Ishtar",
+      "tags": ["Concept", "Unit_15", "Mesopotamia", "votive_statues", "Ashurnasirpal_II"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the Tell Brak \"eye idols,\" and why is that name misleading?",
+      "back": "Early 3rd-millennium-BCE objects from Tell Brak (northeastern Syria) with prominent, well-articulated eyes atop a simple body; despite the name, they are not idols or images of a deity — they represent the worshippers themselves, emphasizing an imagined visual encounter with the deity.",
+      "context_logic": "Shows the earliest known form of the worshipper-statue tradition and corrects a common misconception about what these objects depict.",
+      "source": "",
+      "source_snippet": "none of these objects are idols or representations of a deity — rather, they represent the worshippers themselves",
+      "tags": ["Concept", "Unit_15", "Tell_Brak", "votive_statues", "archaeology"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How do Mesopotamian worshipper statues illuminate the meaning of Psalm 27:4's \"to gaze upon the beauty of the Lord\"?",
+      "back": "The statues physically embody in stone what the psalmists express in words: a hope for ongoing visual contact and permanent encounter with the deity, just as the statues maintained perpetual eye contact with the god's image in the temple.",
+      "context_logic": "This is the interpretive payoff of the Mesopotamian comparison: it gives concrete, physical meaning to Psalm 27:4's otherwise abstract poetic request.",
+      "source": "Psalm 27:4",
+      "source_snippet": "the hope for visual contact and some form of ongoing encounter with a deity",
+      "tags": ["Verse-Text_Relation", "Unit_15", "Psalm_27", "votive_statues", "divine_presence"]
+    },
+    {
+      "type": "Concept",
+      "front": "What two major comparative points does the unit's reading of Psalm 24 and Psalm 27 against ANE material establish?",
+      "back": "(1) Parallelism — expressing similar ideas across parallel poetic lines, down to identical word pairs — was a technique shared by Hebrew and Ugaritic authors; (2) Hebrew and ANE cultures shared conceptions of temples as gods' homes, places to encounter the divine and receive protection.",
+      "context_logic": "This closing summary ties together the unit's two threads — shared poetics (parallelism/word pairs) and shared theology (temple as divine dwelling) — as previewed in the opening paragraph.",
+      "source": "Psalm 24; Psalm 27",
+      "source_snippet": "parallelism... was a poetic technique shared by Hebrew and Ugaritic authors... shared ways of thinking about gods and humanity's relationship with them",
+      "tags": ["Concept", "Unit_15", "Psalm_24", "Psalm_27", "parallelism", "temple"]
+    }
+  ]
+}

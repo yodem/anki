@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "book": "Genesis 11 / Mesopotamian ziggurats",
+    "work": "Unit 05 — Tower of Babel",
+    "chapter": "5.5 The Centrality of Babylon",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "05 Tower of Babel",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "What mythological composition provides background on the construction of Babylon's temple and ziggurat, and in what context does it place them?",
+      "back": "The Enuma Elish (Babylonian creation epic, quoted here in W.G. Lambert's translation) recounts that Babylon, its temple, and its ziggurat were built by the gods at the dawn of history, as a gift to Marduk after his victory over the sea-goddess Tiamat.",
+      "context_logic": "Introduces the textual source used to reconstruct the mostly-destroyed ziggurat of Babylon from the previous lecture.",
+      "source": "Enuma Elish",
+      "source_snippet": "the city of Babylon, its temple and its ziggurat were built by the gods",
+      "tags": ["Context", "Unit_05", "enuma_elish", "babylon"]
+    },
+    {
+      "type": "Verse",
+      "front": "What do the Anunnaki gods offer Marduk in the Enuma Elish passage quoted in this lecture?",
+      "back": "'Let us make a shrine of great renown' — the gods propose to build Marduk a temple in gratitude for establishing their freedom from Tiamat.",
+      "context_logic": "Provides the direct textual evidence for Babylon's temple being a divine, not human, project.",
+      "source": "Enuma Elish (W.G. Lambert, Babylonian Creation Myths, p. 113)",
+      "source_snippet": "Let us make a shrine of great renown",
+      "tags": ["Verse", "Unit_05", "enuma_elish", "marduk"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Marduk command the gods to build, according to the Enuma Elish quotation in this lecture?",
+      "back": "'Build Babylon, the task you have sought. Let bricks for it be moulded, and raise the shrine!' — Marduk commands the construction of the city of Babylon itself, using bricks.",
+      "context_logic": "Shows Marduk directly authorizing Babylon's construction, reinforcing the city's divine origin.",
+      "source": "Enuma Elish (W.G. Lambert, Babylonian Creation Myths, p. 113)",
+      "source_snippet": "Build Babylon, the task you have sought",
+      "tags": ["Verse", "Unit_05", "enuma_elish", "marduk"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "What theological claim about Babylon do these Enuma Elish quotations establish?",
+      "back": "That Babylon and its cultic buildings were not merely human constructions but divinely commissioned works undertaken at the very beginning of history.",
+      "context_logic": "Draws the interpretive conclusion needed to later read the biblical tower as engaging this Babylonian theological claim.",
+      "source": "Enuma Elish (W.G. Lambert, Babylonian Creation Myths, p. 113)",
+      "source_snippet": "not merely human constructions but divinely commissioned works",
+      "tags": ["Verse-Text_Relation", "Unit_05", "enuma_elish", "babylon"]
+    },
+    {
+      "type": "Concept",
+      "front": "How long did the mythical construction of Babylon take according to Enuma Elish, and what happened in each year?",
+      "back": "Two years: the first year was devoted to making sufficient bricks; in the second year the gods used those bricks to build the temple (Esagil) and the ziggurat.",
+      "context_logic": "Ties Babylon's mythical construction narrative back to the brick-making technology discussed earlier in the unit.",
+      "source": "Enuma Elish",
+      "source_snippet": "The building project itself took two years to complete",
+      "tags": ["Concept", "Unit_05", "enuma_elish", "esagila"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does the Enuma Elish passage say the gods built in the second year, and to what does it compare the temple's peak?",
+      "back": "'They raised the peak of Esagil, a replica of the Apsu... built the lofty temple tower of the Apsu, and for Anu, Enlil, Ea and him they established it as a dwelling.'",
+      "context_logic": "Provides the direct source for the divine names and the Apsu symbolism developed in the next paragraph.",
+      "source": "Enuma Elish (W.G. Lambert, Babylonian Creation Myths, p. 113)",
+      "source_snippet": "they raised the peak of Esagil, a replica of the Apsu",
+      "tags": ["Verse", "Unit_05", "enuma_elish", "esagila"]
+    },
+    {
+      "type": "Context",
+      "front": "Who are the deities named as recipients of the temple built in this Enuma Elish passage?",
+      "back": "Anu, Enlil, Ea, and Marduk ('him') are named as those for whom the temple/ziggurat was established as a dwelling.",
+      "context_logic": "Identifies the major deities associated with Babylon's temple complex in the myth.",
+      "source": "Enuma Elish",
+      "source_snippet": "for Anu, Enlil, Ea and him they established it as a dwelling",
+      "tags": ["Context", "Unit_05", "enuma_elish", "esagila"]
+    },
+    {
+      "type": "Concept",
+      "front": "What do the names Esagila and 'Apsu Tower' mean, and what do they signify about Babylon's temple and ziggurat?",
+      "back": "Esagila means 'House whose top is lofty' (the temple); the ziggurat, called the 'Apsu Tower,' is linked to the Apsu, the freshwater deep believed to lie beneath the earth — casting the ziggurat as a cosmic axis between the subterranean waters and the sky.",
+      "context_logic": "Explains the mythological logic behind the ziggurat's name and cosmic symbolism.",
+      "source": "",
+      "source_snippet": "House whose top is lofty",
+      "tags": ["Concept", "Unit_05", "esagila", "apsu"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to Lambert, what cosmic status does Enuma Elish assign to the Babylonian temple?",
+      "back": "Lambert argues Enuma Elish presents the Babylonian temple as the center of the universe, situated between heaven and earth — an idea echoed elsewhere and in the ziggurat's Sumerian name, 'House, foundation platform of the heaven and the underworld.'",
+      "context_logic": "Summarizes the scholarly (Lambert's) claim about Babylon's cosmological self-conception, essential for reading Genesis 11:4.",
+      "source": "Enuma Elish",
+      "source_snippet": "the center of the universe, lying between heaven and earth",
+      "tags": ["Concept", "Unit_05", "lambert", "cosmology"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the Enuma Elish background help interpret 'a tower with its top in the heavens' in Genesis 11:4?",
+      "back": "It suggests the tower is most probably the ziggurat of Babylon, and that 'top in the heavens' echoes the Mesopotamian conception of the ziggurat as the cosmic point of contact between heaven and earth.",
+      "context_logic": "This is the pivotal comparative move of the lecture, using Enuma Elish to explain the biblical phrase.",
+      "source": "Genesis 11:4; Enuma Elish",
+      "source_snippet": "the point of contact between heaven and earth",
+      "tags": ["Verse-Text_Relation", "Unit_05", "genesis_11", "ziggurat"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why do scholars identify the biblical tower of Genesis 11 specifically with the ziggurat of Babylon rather than a generic structure?",
+      "back": "Because Mesopotamian mythology (Enuma Elish) describes Babylon's own ziggurat as reaching toward or reflecting the heavens, matching the biblical description of a tower 'with its top in the heavens.'",
+      "context_logic": "Reinforces why the identification is not arbitrary but grounded in a specific textual parallel.",
+      "source": "Genesis 11:4",
+      "source_snippet": "The tower described here is most probably the ziggurat of the city of Babylon",
+      "tags": ["Concept", "Unit_05", "genesis_11", "ziggurat"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the name and description of Esagila ('House whose top is lofty') support reading Genesis 11:4 as also referencing the temple complex, not only the ziggurat?",
+      "back": "Since Enuma Elish says the gods 'raised the peak of Esagil' and the name itself means 'house whose top is lofty,' the biblical phrase 'top in the heavens' may allude to the whole temple compound, not only the ziggurat.",
+      "context_logic": "Extends the comparative claim to include the temple, not just the tower structure, broadening the parallel.",
+      "source": "Genesis 11:4; Enuma Elish",
+      "source_snippet": "the name Esagila means 'House whose top is lofty'",
+      "tags": ["Concept", "Unit_05", "esagila", "genesis_11"]
+    },
+    {
+      "type": "Context",
+      "front": "What does the parallel between Esagila's name and Genesis 11:4 suggest about the biblical author's engagement with Babylonian theology?",
+      "back": "It suggests the Genesis 11 narrative directly engages with Babylon's own theological claims about its cosmic centrality, rather than merely describing a generic ancient building.",
+      "context_logic": "Draws the broader conclusion about the polemical/engaged nature of the biblical text's use of Babylonian material, setting up the next lecture on the name Babel.",
+      "source": "Genesis 11:4",
+      "source_snippet": "engages directly with the theological claims Babylon made about its own centrality",
+      "tags": ["Context", "Unit_05", "genesis_11", "babylon_theology"]
+    }
+  ]
+}

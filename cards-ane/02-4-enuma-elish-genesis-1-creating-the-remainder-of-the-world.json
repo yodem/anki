@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "book": "Genesis 1 / Enuma Elish",
+    "work": "Unit 02 — Biblical Creation Traditions",
+    "chapter": "2.4 Enuma Elish and Genesis 1 — Creating the Remainder of the World",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "02 Biblical Creation Traditions",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What elements of the natural world does Marduk fashion from Tiamat's corpse in Enuma Elish?",
+      "back": "Marduk sets up constellations, fixes the year and its divisions, gathers Tiamat's foam into clouds, lets the Euphrates and Tigris flow from her eyes, heaps up mountains on her breasts, and makes the rest of her body into the firm earth.",
+      "context_logic": "Illustrates how thoroughly the physical world is constructed from the slain deity's body — a highly mythological mode of world-formation.",
+      "source": "Enuma Elish",
+      "source_snippet": "From her two eyes he let the Euphrates and Tigris flow",
+      "tags": ["Concept", "Unit_02", "Enuma_Elish", "Marduk", "Tiamat"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does this portion of Enuma Elish (creation of stars, weather, rivers, mountains from Tiamat's body) not parallel Genesis 1 closely?",
+      "back": "Genesis 1 has 'apart from general parallels' little correspondence here — it does not describe rivers, mountains, or weather as fashioned from a divine corpse, since Genesis 1 admits no such mythological substrate.",
+      "context_logic": "Marks where the comparison breaks down, preparing for the unit's later discussion of demythologization.",
+      "source": "Enuma Elish",
+      "source_snippet": "this description is not very similar to Genesis 1, apart from general parallels",
+      "tags": ["Context", "Unit_02", "Enuma_Elish", "Genesis_1", "limits_of_parallel"]
+    },
+    {
+      "type": "Verse",
+      "front": "What role do the heavenly lights play according to Genesis 1:14-15?",
+      "back": "'Let there be lights in the firmament of the heaven to separate day from night; they shall be for signs, and for seasons, and for days, and years... to shine upon the earth.' The lights are created on the fourth day to mark time and the calendar.",
+      "context_logic": "The calendrical function of the lights is the specific point of comparison with Enuma Elish's heavenly stations.",
+      "source": "Genesis 1:14-15",
+      "source_snippet": "they shall be for signs, and for seasons, and for days, and years",
+      "tags": ["Verse", "Unit_02", "Genesis_1", "luminaries", "calendar"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Enuma Elish's account of the heavenly lights parallel Genesis 1's fourth day?",
+      "back": "Marduk 'fashioned heavenly stations for the great gods, / And set up constellations... appointed the year, marked off divisions' — the same calendrical function Genesis 1:14-15 assigns to the lights of the firmament ('for signs, and for seasons, and for days, and years').",
+      "context_logic": "A concrete parallel that survives even in a section otherwise dissimilar, showing shared cosmological logic about timekeeping.",
+      "source": "Genesis 1:14-15; Enuma Elish",
+      "source_snippet": "He appointed the year, marked off divisions",
+      "tags": ["Verse-Text_Relation", "Unit_02", "Genesis_1", "Enuma_Elish", "calendar"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the last act Marduk performs in Enuma Elish's creation sequence, and how does this parallel Genesis 1?",
+      "back": "After creating lights, precipitation, and mountains, and being crowned king of the gods, Marduk finally creates a human being — the very last item of creation, just as in Genesis 1 the creation of man occurs at the very end, 'as a kind of climax.'",
+      "context_logic": "Shared narrative sequencing — humanity as the climactic final creation — is one of the clearest structural parallels between the two accounts.",
+      "source": "Enuma Elish",
+      "source_snippet": "Marduk is crowned king of the gods and finally adds one more item to creation — a human being",
+      "tags": ["Concept", "Unit_02", "Enuma_Elish", "Genesis_1", "creation_of_man"]
+    }
+  ]
+}

@@ -121,7 +121,8 @@ async function main() {
         totalParagraphs: doc.paragraphsWithExtra.length,
         meta: doc.meta,
         filename: doc.filename,
-        extraCards: paraData.extraCards
+        extraCards: paraData.extraCards,
+        subDeck: paraData.subDeck
       };
     })
     .filter((p): p is NonNullable<typeof p> => p !== null);
@@ -169,18 +170,44 @@ async function main() {
         paragraph: para.paragraph,
         meta: para.meta,
         extraCards: para.extraCards,
+        subDeck: para.subDeck,
         flashcards,
         timestamp: new Date().toISOString()
       }, null, 2));
       logger.debug(`  💾 Cached to ${cacheFilename}`);
-      
+
+      // Determine effective parent deck:
+      // 1. If parent-deck is in meta, use that
+      // 2. Else if it's a bible doc with course, use course
+      // 3. Otherwise use PARENT_DECK env var
+      const effectiveDeck = para.meta.parentDeck
+        ? para.meta.parentDeck
+        : (para.meta.domain === 'bible' && para.meta.course)
+          ? para.meta.course
+          : PARENT_DECK;
+
       // Ensure deck exists before adding notes
-      const fullDeckName = getSubdeckName(para.meta, PARENT_DECK);
+      // When parent-deck is specified in meta, we ONLY use subdeck markers
+      // We NEVER fall back to thinker-work naming scheme
+      let fullDeckName: string;
+      if (para.meta.parentDeck) {
+        // Must have a subdeck when using parent-deck
+        if (!para.subDeck) {
+          logger.error(`Paragraph ${para.paragraphIndex} has parent-deck but no subdeck marker`);
+          throw new Error(`Missing subdeck marker for paragraph ${para.paragraphIndex}`);
+        }
+        fullDeckName = `${effectiveDeck}::${para.subDeck}`;
+      } else {
+        // Legacy mode: use thinker-work or custom subdeck
+        fullDeckName = para.subDeck
+          ? `${effectiveDeck}::${para.subDeck}`
+          : getSubdeckName(para.meta, effectiveDeck);
+      }
       await ensureDeck(fullDeckName);
-      
+
       // Add to Anki
       for (const card of flashcards) {
-        const note = flashcardToNote(card, para.meta, PARENT_DECK, para.paragraph);
+        const note = flashcardToNote(card, para.meta, effectiveDeck, para.paragraph, para.subDeck);
         const result = await addNote(note);
         
         if (result.success) {

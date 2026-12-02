@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "book": "Genesis 1 / Enuma Elish",
+    "work": "Unit 02 — Biblical Creation Traditions",
+    "chapter": "2.2 Enuma Elish and Genesis 1 — Primeval Waters",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "02 Biblical Creation Traditions",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "According to the opening of Enuma Elish, what existed before creation began?",
+      "back": "Only two bodies of water: fresh water and sea water, each personified as a deity — the fresh water as the god Apsu and the sea as the goddess Tiamat, whose waters had 'mingled together.'",
+      "context_logic": "Sets up the core Mesopotamian conception that the world begins from a primeval watery state, the point of comparison with Genesis 1:1-2.",
+      "source": "Enuma Elish",
+      "source_snippet": "There was Apsu, the first in order, their begetter, / And demiurge Tiamat, who gave birth to them all",
+      "tags": ["Concept", "Unit_02", "Enuma_Elish", "Apsu", "Tiamat", "primeval_waters"]
+    },
+    {
+      "type": "Concept",
+      "front": "Who are Apsu and Tiamat, and what do they personify in Enuma Elish?",
+      "back": "Apsu personifies the fresh water and Tiamat personifies the sea; both are 'demiurge' figures who exist before the gods are formed and before any destinies are decreed.",
+      "context_logic": "Distinguishes the two primeval waters by type (fresh vs. salt), a distinction not preserved in Genesis 1's single term tehom.",
+      "source": "Enuma Elish",
+      "source_snippet": "When not one of the gods had been formed / Or had come into being, when no destinies had been decreed",
+      "tags": ["Concept", "Unit_02", "Enuma_Elish", "Apsu", "Tiamat"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Genesis 1:1-2 say about the state of the world before creation?",
+      "back": "'In the beginning God created heaven and earth. And the world was unformed and void, with darkness upon the face of the deep water (tehom), and a wind from God sweeping over the water.' Verse 1 functions as a general title for the whole account; creation proceeds chronologically only from verse 2, starting from a world of darkness, ancient waters (tehom), and wind.",
+      "context_logic": "Establishes the biblical primeval state as, like Enuma Elish, a watery chaos preceding ordered creation.",
+      "source": "Genesis 1:1-2",
+      "source_snippet": "darkness upon the face of the deep water (tehom), and a wind from God",
+      "tags": ["Verse", "Unit_02", "Genesis_1", "tehom", "primeval_waters"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Genesis 1:1-2's picture of the primeval world relate to the opening of Enuma Elish?",
+      "back": "Both traditions open with a world consisting only of a large body of water preceding all other creation — Enuma Elish with Apsu and Tiamat mingled together, Genesis 1 with darkness over the face of tehom — a 'strikingly similar notion.'",
+      "context_logic": "Direct comparative payoff: identical structural starting point (world = primeval water) in both texts.",
+      "source": "Genesis 1:1-2; Enuma Elish",
+      "source_snippet": "As in Enuma Elish, the primeval material preceding the world is a large body of water",
+      "tags": ["Verse-Text_Relation", "Unit_02", "Genesis_1", "Enuma_Elish", "primeval_waters"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the etymological relationship between Hebrew tehom and Akkadian Tiamat?",
+      "back": "Tehom is likely etymologically related to Tiamat — both traditions name the primeval body of water with essentially the same ancient word, a similarity considered 'too striking to be coincidental.'",
+      "context_logic": "The linguistic link is the strongest single piece of evidence for a shared ancient tradition behind both creation accounts.",
+      "source": "Genesis 1:1-2",
+      "source_snippet": "the Hebrew word tehom is likely etymologically related to the Akkadian Tiamat",
+      "tags": ["Concept", "Unit_02", "tehom", "Tiamat", "etymology"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What grammatical difference exists between Hebrew tehom and Akkadian Tiamat despite their shared origin?",
+      "back": "Tiamat is grammatically feminine (matching its personification as a goddess), while the cognate Hebrew tehom is grammatically masculine — a linguistic divergence even as both name the same primeval water.",
+      "context_logic": "Shows the terms are cognates rather than one being a direct copy of the other, supporting a shared-ancestor rather than direct-borrowing explanation.",
+      "source": "Genesis 1:1-2",
+      "source_snippet": "the Akkadian word is grammatically feminine while the Hebrew word is masculine",
+      "tags": ["Contrast", "Unit_02", "tehom", "Tiamat", "grammatical_gender"]
+    }
+  ]
+}

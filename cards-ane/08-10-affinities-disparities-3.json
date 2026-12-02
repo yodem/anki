@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "book": "Prophets / Mari & Neo-Assyrian prophecy",
+    "work": "Unit 08 — ANE & Biblical Prophecy",
+    "chapter": "8.10 ANE & Biblical Prophecy: Affinities and Disparities, Part III",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "08 ANE & Biblical Prophecy",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What evidence indicates Mari prophets received material payment for delivering their oracles?",
+      "back": "A prophetess of Dagan of Terqa is recorded demanding, and receiving, a laḫarûm-garment and a nose-ring after delivering her message; several administrative texts independently confirm palace officials paying prophets for their work.",
+      "context_logic": "Establishes the fee-for-prophecy theme as a documented institutional practice at Mari, not an isolated anecdote, before connecting it to biblical critique.",
+      "source": "",
+      "source_snippet": "Evidence of palace officials paying prophets for their work is found in several administrative texts",
+      "tags": ["Concept", "Unit_08", "prophet_fee", "Mari"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does the Mari evidence of prophets being paid connect to the earlier theme of court prophecy and royal favor?",
+      "back": "It shows prophets operated within an economic relationship with the palace, which could create an incentive to deliver messages pleasing to whoever paid them — a dynamic later criticized explicitly in biblical prophecy.",
+      "context_logic": "Bridges the Mari fee evidence to the biblical critique of paid prophets that follows, making the connection between economics and message content explicit.",
+      "source": "",
+      "source_snippet": "Evidence of palace officials paying prophets for their work is found in several administrative texts",
+      "tags": ["Context", "Unit_08", "prophet_fee", "royal_favor"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Micah 3:5 accuse certain prophets of doing based on payment?",
+      "back": "It accuses prophets of crying 'Peace' for those who feed them, but declaring war (doom) against whoever puts nothing in their mouths — tailoring their message to what they are paid.",
+      "context_logic": "Gives the direct biblical parallel to the Mari fee-for-prophecy evidence, showing the Bible explicitly critiques the corrupting potential of paid prophecy.",
+      "source": "Micah 3:5",
+      "source_snippet": "who cry 'Peace' when they have something to eat, but declare war against him who puts nothing into their mouths",
+      "tags": ["Verse", "Unit_08", "Micah_3", "paid_prophets"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Micah 3:5's critique of paid prophets connect to the Mari evidence of prophets receiving fees like the garment and nose-ring?",
+      "back": "Both traditions attest prophets receiving material payment for their oracles; Micah mockingly implies this economic relationship could shape the content of prophecy (peace for payment, doom for none) — a dynamic visible, though not itself criticized, in the Mari fee examples.",
+      "context_logic": "Makes explicit the comparative point: the same institutional practice (paid prophecy) is attested in both cultures, but only biblical prophecy turns it into a target of moral critique.",
+      "source": "Micah 3:5",
+      "source_snippet": "who cry 'Peace' when they have something to eat, but declare war against him who puts nothing into their mouths",
+      "tags": ["Verse-Text Relation", "Unit_08", "Micah_3", "Mari_fee_parallel"]
+    },
+    {
+      "type": "Concept",
+      "front": "What counter-evidence complicates the claim that only biblical prophecy dared criticize or pressure the king?",
+      "back": "The Mari 'gate-letter' shows a prophet expressing anger and threatening future disaster if the king failed to build a temple gate, and the official who reported it did not protest the prophet's boldness — indicating Mari prophets, too, could confront and pressure the king.",
+      "context_logic": "Directly qualifies Malamat's doom-vs-reassurance contrast developed in the previous two lectures by pointing to a genuine counter-example within the Mari corpus.",
+      "source": "Mari gate-letter (see 8.5)",
+      "source_snippet": "the gate-letter... describing the prophet's wrath when he insisted a gate be built for the temple, even threatening future disaster",
+      "tags": ["Concept", "Unit_08", "Mari_gate_letter", "prophetic_criticism"]
+    },
+    {
+      "type": "Context",
+      "front": "What methodological question does the gate-letter counter-example raise about the surviving Mesopotamian prophetic corpus?",
+      "back": "Whether the extant, mostly optimistic prophecies are a representative sample, or whether many Mesopotamian prophecies calling for social justice or criticizing the king simply did not survive — a question that cannot be answered with certainty from current evidence.",
+      "context_logic": "States explicitly the survivorship-bias problem that undercuts any confident claim that biblical prophecy was uniquely critical of royal power.",
+      "source": "",
+      "source_snippet": "is it possible that many Mesopotamian prophecies calling for social justice or criticizing the king simply did not survive? We cannot answer this with certainty",
+      "tags": ["Context", "Unit_08", "survivorship_bias", "methodology"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the lecture ultimately characterize the relationship between biblical and Mesopotamian prophecy?",
+      "back": "As one of evolution rather than revolution — the typical hallmarks of biblical prophecy (rich poetic language, criticism of people and palace, a theology of social justice) appear here and there in Mesopotamian prophecy, but come to full blossom only in the Bible.",
+      "context_logic": "This is the unit's capstone thesis, synthesizing all the earlier affinity/disparity comparisons into a single interpretive claim about continuity and development.",
+      "source": "",
+      "source_snippet": "the relationship between biblical and Mesopotamian prophecy is probably best described in terms of evolution rather than revolution",
+      "tags": ["Concept", "Unit_08", "evolution_not_revolution", "synthesis"]
+    },
+    {
+      "type": "Context",
+      "front": "What broader historical claim about Israelite prophecy's origins and eventual status closes the unit?",
+      "back": "Israelite prophecy arose as part of a broader ancient Near Eastern phenomenon, but in Israel it developed into a sophisticated form and became the central platform for Israelite theological and literary creativity during the First Temple period.",
+      "context_logic": "Provides the unit's final framing statement, situating Israelite prophecy within, yet ultimately distinct in achievement from, its ANE background.",
+      "source": "",
+      "source_snippet": "Israelite prophecy arose as part of a broader ancient Near Eastern phenomenon, but in Israel it took on a sophisticated form",
+      "tags": ["Context", "Unit_08", "First_Temple_period", "synthesis"]
+    }
+  ]
+}

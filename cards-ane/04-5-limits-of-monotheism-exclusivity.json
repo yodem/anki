@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "book": "Genesis / Kaufmann",
+    "work": "Unit 04 — The Creating God — Theology",
+    "chapter": "4.5 The Limits of Monotheism: How Exclusive is God?",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "04 The Creating God — Theology",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "Which scholars share Kaufmann's approach of using comparison to highlight the Bible's essential theological differences from the ANE?",
+      "back": "Cassuto's reading of the creation and Flood stories rests on Kaufmann's model, and scholars such as Nahum Sarna, Yochanan Muffs, and G. Ernest Wright pursue a similar agenda: treating similarities to extra-biblical traditions mainly as a foil that exposes Israelite religion's essential differences and innovations.",
+      "context_logic": "Identifies the 'difference school' as a broader scholarly camp (not just Kaufmann alone) before the unit pivots to its critics, whose challenge begins with Kaufmann's claim of God's absolute exclusiveness.",
+      "source": "",
+      "source_snippet": "a similar agenda: the Bible's ideas fundamentally differ from the polytheistic world",
+      "tags": ["Context", "Unit_04", "Kaufmann", "Cassuto", "Sarna"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Micah 4:5 imply about the existence of other nations' gods?",
+      "back": "\"For all the peoples walk each in the names of its gods, but we will walk in the name of the Lord our God forever and ever\" (Mic 4:5) implicitly acknowledges that other peoples have their own gods whom they legitimately follow, while Israel follows its God — a statement in tension with Kaufmann's claim of absolute Israelite exclusivity.",
+      "context_logic": "First of three biblical texts used to challenge Kaufmann's principle that Israelite religion recognizes no real existence of other gods.",
+      "source": "Micah 4:5",
+      "source_snippet": "we will walk in the name of the Lord our God forever and ever",
+      "tags": ["Verse", "Unit_04", "other_gods", "Micah"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Jephthah's statement to the king of Ammon (Judg 11:24) reflect the idea of territorial/national deities?",
+      "back": "Jephthah says: \"Is it not right that whatever your god Chemosh expropriates for you, you should possess; and that everything that Yahweh our God expropriates for us, we should possess?\" — treating Chemosh's claim to Ammonite territory as parallel and legitimate to Yahweh's claim to Israelite territory, implying each national god governs its own people's land.",
+      "context_logic": "Illustrates the ANE concept (shared, on this reading, by biblical authors) that deities are tied to specific peoples and territories — directly challenging strict monotheistic exclusivity.",
+      "source": "Judges 11:24",
+      "source_snippet": "whatever your god Chemosh expropriates for you, you should possess",
+      "tags": ["Verse-Text_Relation", "Unit_04", "Chemosh", "territorial_deities"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "What does David's complaint in 1 Samuel 26:19 suggest about leaving the Land of Israel?",
+      "back": "David laments being driven from \"sharing in Yahweh's estate,\" told to \"go serve other gods\" — read literally, this implies that whoever leaves the Land of Israel passes out of Yahweh's territorial domain and must worship the local deity there instead, reflecting the same territorial-deity concept seen with Chemosh.",
+      "context_logic": "A second, independent biblical witness to the territorial-god concept, reinforcing that this is not an isolated anomaly but a recurring assumption in biblical texts.",
+      "source": "1 Samuel 26:19",
+      "source_snippet": "they have driven me out today from sharing in Yahweh's estate",
+      "tags": ["Verse-Text_Relation", "Unit_04", "territorial_deities", "David"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does the Song of the Sea's rhetorical question in Exodus 15:11 concede about other gods?",
+      "back": "\"Who is like you among the gods, O Lord?\" (Exod 15:11) presumes the existence of other gods while ranking Yahweh above them — acknowledging other deities but asserting Yahweh's superiority, rather than denying their existence outright.",
+      "context_logic": "Shows that even celebratory, victorious biblical poetry can assume other gods exist, complicating Kaufmann's picture of absolute monotheistic exclusivity from the earliest period.",
+      "source": "Exodus 15:11",
+      "source_snippet": "Who is like you among the gods, O Lord?",
+      "tags": ["Verse", "Unit_04", "Song_of_the_Sea", "other_gods"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "Who are the 'sons of gods' (bene elim) addressed in Psalm 29:1, and why is the verse significant for the monotheism debate?",
+      "back": "Psalm 29:1 calls on \"sons of gods\" to praise the Lord; their exact nature is unclear — perhaps semi-divine beings like angels, or, as many modern scholars think, minor gods subordinate to Yahweh. Either reading implies a divine council beneath God, challenging Kaufmann's claim of Israelite religion's dogmatic, absolute monotheism.",
+      "context_logic": "Together with Exod 15:11, this verse rounds out the challenge to Kaufmann: not only do other gods appear, they may populate a subordinate divine assembly, a concept foreign to strict Kaufmannian monotheism.",
+      "source": "Psalm 29:1",
+      "source_snippet": "Give to the Lord, O sons of gods, give to the Lord glory and strength",
+      "tags": ["Verse-Text_Relation", "Unit_04", "divine_council", "Psalm_29"]
+    }
+  ]
+}

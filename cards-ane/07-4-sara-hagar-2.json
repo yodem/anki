@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "book": "Exodus–Deuteronomy / Hammurabi; Genesis 16;21",
+    "work": "Unit 07 — Biblical Law Literature in Its Ancient Near Eastern Context, Part II",
+    "chapter": "7.4 Sara and Hagar, Part II",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "07 Biblical Law II",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "What does the Old Assyrian marriage contract of Lāqīpum and Hatala stipulate about childlessness?",
+      "back": "It states that Lāqīpum took Hatala in marriage, and if within 2 years she has not procured him offspring, she herself may buy a maidservant.",
+      "context_logic": "An Old Assyrian parallel (beyond Hammurabi's nadītu-specific law) showing the slave-girl-for-childlessness custom applied more broadly to ordinary marriages.",
+      "source": "Old Assyrian marriage contract (Lāqīpum/Hatala; J. Lewy, HUCA 27 [1956], 9–10)",
+      "source_snippet": "If within 2 years she has not procured offspring for him, she herself may buy a maid-servant",
+      "tags": ["Context", "Unit_07", "Old_Assyrian", "marriage_contract"]
+    },
+    {
+      "type": "Concept",
+      "front": "What ambiguity does the Lāqīpum-Hatala contract raise about whose interest the slave-girl custom serves?",
+      "back": "It allows two readings: either the wife is entitled to provide a slave-girl in her own interest (to obtain children she can call her own), or the husband is entitled to a slave-girl with the wife merely handling the purchase on his behalf.",
+      "context_logic": "This ambiguity foreshadows the lecture's larger point that different sources reflect different — even opposing — views on whose interest the custom protects.",
+      "source": "Old Assyrian marriage contract (Lāqīpum/Hatala)",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "Old_Assyrian", "marriage_contract"]
+    },
+    {
+      "type": "Context",
+      "front": "What broader point does the Lāqīpum-Hatala contract, alongside Hammurabi §146, establish about the slave-girl custom?",
+      "back": "It shows that bringing a slave-girl into the household to solve childlessness was a common Mesopotamian custom found across different times and places, not confined to the special nadītu case.",
+      "context_logic": "Extends the Sarah-Hagar background beyond Hammurabi's nadītu-specific law, showing the custom's wider applicability to ordinary wives.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_07", "comparative_method", "Sarah_Hagar"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Sarah's statement in Genesis 16:2 reflect the 'wife's-interest' view of the slave-girl custom found in Hammurabi §146?",
+      "back": "Sarah says, \"It may be that I shall obtain children by her\" (Gen 16:2) — expressing the same idea as Hammurabi §146, where a nadītu's slave-girl's children count as the (childless) wife's own.",
+      "context_logic": "Direct verbal/conceptual parallel showing the biblical text assumes the same legal-social logic as the Hammurabi provision: the slave-girl's offspring belong to the mistress.",
+      "source": "Genesis 16:2; Code of Hammurabi §146",
+      "source_snippet": "It may be that I shall obtain children by her",
+      "tags": ["Verse-Text Relation", "Unit_07", "Sarah_Hagar", "Hammurabi"]
+    },
+    {
+      "type": "Verse",
+      "front": "How does Genesis 30 (Rachel, Leah, and Jacob) reflect the same 'wife's-interest' social concept as Genesis 16?",
+      "back": "Rachel and Leah each give their servants to Jacob to bear children on their behalf, and the resulting sons are considered the mistresses' own — the same custom underlying Sarah's arrangement with Hagar in Genesis 16.",
+      "context_logic": "Shows the custom is not a one-off in Genesis 16 but a recognized social pattern reflected elsewhere in the patriarchal narratives.",
+      "source": "Genesis 30",
+      "source_snippet": "",
+      "tags": ["Verse", "Unit_07", "Genesis_30", "Rachel_Leah"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the underlying legal-social principle common to Hammurabi §146 and the Genesis 16 / Genesis 30 stories?",
+      "back": "A slave-woman's children, born to a childless mistress's husband on her behalf, are legally/socially reckoned as the mistress's own children.",
+      "context_logic": "This principle is the conceptual thread linking Hammurabi's nadītu law to two separate patriarchal narratives, reinforcing that it reflects genuine ANE social custom rather than a biblical invention.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "slave_girl_custom"]
+    },
+    {
+      "type": "Context",
+      "front": "What does the Old Assyrian Ištar-lamassi contract show about the 'husband's-right' view of the slave-girl custom?",
+      "back": "It states that if Ištar-lamassi does not produce an infant within 3 years, the husband will buy a maidservant and take her as concubine — here the choice and initiative belong to the husband, protecting his right to offspring, unlike the wife-initiated Lāqīpum-Hatala contract.",
+      "context_logic": "Provides a counter-example to the 'wife's-interest' reading, showing Mesopotamian sources disagree on whose interest the custom served.",
+      "source": "Old Assyrian contract (Ištar-lamassi; J. Lewy, HUCA 27 [1956], 6–8)",
+      "source_snippet": "he will buy a maid-servant and take her (as concubine)",
+      "tags": ["Context", "Unit_07", "Old_Assyrian", "husbands_right"]
+    },
+    {
+      "type": "Context",
+      "front": "What does the Nuzi marriage contract of Kelim-ninu and Shennima stipulate if the bride does not bear children?",
+      "back": "If Kelim-ninu does not bear children, she herself must acquire a woman of the land of Lullu as a (secondary) wife for Shennima, and she may not send away that woman's offspring.",
+      "context_logic": "A third Mesopotamian source (from Nuzi, 15th-14th c. BCE) on the childlessness custom, notable for its explicit protection of the second woman's children from expulsion.",
+      "source": "Nuzi marriage contract (Kelim-ninu/Shennima; Pritchard & Fleming, ANE Anthology, 188)",
+      "source_snippet": "Kelim-ninu (the bride) may not send the offspring away",
+      "tags": ["Context", "Unit_07", "Nuzi", "marriage_contract"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How do the Old Assyrian and Nuzi contracts differ in whose interest the slave-girl/second-wife custom is said to serve?",
+      "back": "The Old Assyrian Ištar-lamassi contract protects the husband's right to offspring (his initiative if the wife fails to conceive), while the Nuzi Kelim-ninu contract, though initiated by the wife's obligation, protects the resulting children from expulsion by the wife.",
+      "context_logic": "Highlights that Mesopotamian sources are not uniform — some protect the husband's interest in obtaining offspring, others protect the second woman's/children's interests, which matters for judging Sarah's later actions.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_07", "Old_Assyrian", "Nuzi"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Sarah demand in Genesis 21:10, and how does this go beyond her earlier treatment of Hagar in Genesis 16?",
+      "back": "Sarah demands, \"Cast out this slave woman with her son, for the son of this slave woman shall not share in the inheritance with my son Isaac\" (Gen 21:10) — full banishment of both Hagar and Ishmael, beyond the harsh treatment of Genesis 16 that merely caused Hagar to run away.",
+      "context_logic": "Marks an escalation from mistreatment (Gen 16) to permanent expulsion and disinheritance (Gen 21), which is judged against the Nuzi contract's protective clause.",
+      "source": "Genesis 21:10",
+      "source_snippet": "Cast out this slave woman with her son...shall not share in the inheritance with my son Isaac",
+      "tags": ["Verse", "Unit_07", "Sarah_Hagar", "Genesis_21"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Sarah's banishment of Hagar and Ishmael (Gen 21:10) relate to the protective clause in the Nuzi Kelim-ninu contract?",
+      "back": "The Nuzi contract explicitly forbids the wife from sending away the second woman's offspring, yet Sarah does exactly that — demanding Hagar and Ishmael's expulsion — meaning Sarah's action runs counter to (rather than in accordance with) the Nuzi custom.",
+      "context_logic": "This is the key interpretive tension of the lecture: unlike Hammurabi §146 (which can be read as justifying Sarah's earlier harshness), the Nuzi contract condemns her later banishment.",
+      "source": "Genesis 21:10; Nuzi marriage contract (Kelim-ninu/Shennima)",
+      "source_snippet": "",
+      "tags": ["Verse-Text Relation", "Unit_07", "Sarah_Hagar", "Nuzi"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How do the Hammurabi and Nuzi sources differ in their implicit judgment of Sarah's conduct toward Hagar?",
+      "back": "Hammurabi §146 seems to justify Sarah's harsh treatment of Hagar (marking inferior status is an accepted right of the mistress), while the Nuzi contract's protection-of-offspring clause condemns Sarah's later banishment of Hagar and Ishmael.",
+      "context_logic": "Shows that the Mesopotamian evidence offers no single verdict on Sarah — different sources support opposite moral readings of her actions.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_07", "Hammurabi", "Nuzi", "Sarah_Hagar"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the overall conclusion these Mesopotamian sources supply about the Sarah-Hagar relationship?",
+      "back": "They show Sarah acted according to accepted social convention in giving Hagar to Abraham, that Hagar's arrogance toward her mistress follows a known pattern, and that Sarah's later demand for banishment follows a common but contested sanction — though no source can settle whether her behavior was morally or legally justified.",
+      "context_logic": "Summarizes the lecture's cumulative point: ANE sources supply social-legal context for each stage of the story, but disagree among themselves and cannot adjudicate Sarah's culpability.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "Sarah_Hagar", "comparative_method"]
+    },
+    {
+      "type": "Context",
+      "front": "Why can't the Mesopotamian sources determine whether Sarah's behavior was morally or legally justified?",
+      "back": "Because there was no single prevailing Mesopotamian rule on whether a mistress could mistreat her slave or cast out her offspring, and even whose interest the slave-girl custom served varied by time, place, and circumstance.",
+      "context_logic": "Caps the lecture's methodological caution: comparative background illuminates but does not resolve normative questions embedded in the biblical narrative itself.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_07", "comparative_method", "limitations"]
+    }
+  ]
+}

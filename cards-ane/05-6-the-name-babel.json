@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "book": "Genesis 11 / Mesopotamian ziggurats",
+    "work": "Unit 05 — Tower of Babel",
+    "chapter": "5.6 The Name Babel",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "05 Tower of Babel",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "What new angle on interpreting the Tower of Babel story is introduced in this lecture?",
+      "back": "The focus shifts to the Akkadian language itself — specifically, how the name 'Babylon' was written and understood in Mesopotamia, and how Genesis 11 reinterprets that same name.",
+      "context_logic": "Frames the lecture's linguistic approach as distinct from the archaeological/mythological approach of earlier lectures.",
+      "source": "",
+      "source_snippet": "the focus shifts to the Akkadian language itself",
+      "tags": ["Context", "Unit_05", "akkadian", "name_babel"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is a logogram in the Akkadian writing system?",
+      "back": "A sign that represents an entire word rather than a sound, usually derived from a graphic depiction of that word (e.g., signs for 'water,' 'head,' 'hand,' 'bread').",
+      "context_logic": "Provides the technical background needed to understand how the name Babylon was written.",
+      "source": "",
+      "source_snippet": "A logogram is a sign that expresses an entire word",
+      "tags": ["Concept", "Unit_05", "logogram", "akkadian"]
+    },
+    {
+      "type": "Concept",
+      "front": "How could a single Akkadian word like 'water' be represented in cuneiform writing?",
+      "back": "Either syllabically (spelled out phonetically, as in English) or via a logogram — a sign evolved from a graphic depiction of the word's meaning, such as flowing water.",
+      "context_logic": "Illustrates the dual writing options (syllabic vs. logographic) that will matter for how 'Babylon' itself was spelled.",
+      "source": "",
+      "source_snippet": "the word for 'water' in Akkadian could be spelled syllabically...but it could also be represented via a logogram",
+      "tags": ["Concept", "Unit_05", "logogram", "akkadian"]
+    },
+    {
+      "type": "Context",
+      "front": "Why is understanding Akkadian logographic writing necessary background for interpreting the name 'Babylon'?",
+      "back": "Because the name Babylon (Bābili) was conventionally written not syllabically but with two logograms, so understanding how logograms work is a prerequisite for understanding that spelling choice.",
+      "context_logic": "Bridges the general explanation of logograms to the specific case of Babylon's name in the next paragraph.",
+      "source": "",
+      "source_snippet": "essential background for understanding how the name of the city of Babylon itself was written",
+      "tags": ["Context", "Unit_05", "logogram", "babylon"]
+    },
+    {
+      "type": "Concept",
+      "front": "How was the name 'Babylon' (Bābili) typically written by Akkadian scribes?",
+      "back": "Not syllabically, but with two logograms — one signifying 'gate' and the other 'god' — yielding the meaning 'Gate of the God' or 'Gate of the Gods.'",
+      "context_logic": "Establishes the core Mesopotamian etymology that the biblical text will later subvert.",
+      "source": "",
+      "source_snippet": "written using two logograms: one signifying 'gate,' and the second signifying 'god'",
+      "tags": ["Concept", "Unit_05", "babili", "etymology"]
+    },
+    {
+      "type": "Concept",
+      "front": "What do the Akkadian elements bāb and ili mean, and what composite meaning do they give the name Babylon?",
+      "back": "Bāb means 'gate' and ili means 'of the god,' together yielding 'Gate of the God/Gods' as the scribal interpretation of the city's name.",
+      "context_logic": "Gives the precise linguistic breakdown underlying the Mesopotamian etymology of Bābili.",
+      "source": "",
+      "source_snippet": "bāb in Akkadian means 'gate,' and ili means 'of the god'",
+      "tags": ["Concept", "Unit_05", "babili", "etymology"]
+    },
+    {
+      "type": "Context",
+      "front": "Is it certain that the 'Gate of the God' etymology reflects the original meaning of the name Babylon?",
+      "back": "No — it is unknown whether this etymology reflects the name's original meaning or is a secondary scribal reinterpretation, but either way it conveys Babylon's self-perceived centrality as the gateway between the divine and human realms.",
+      "context_logic": "Adds appropriate scholarly caution about the certainty of the etymology while preserving its interpretive significance.",
+      "source": "",
+      "source_snippet": "it is unknown whether this etymology reflects the original meaning of the name",
+      "tags": ["Context", "Unit_05", "babili", "etymology"]
+    },
+    {
+      "type": "Verse",
+      "front": "How does Genesis 11:9 explain the origin of the name Babel?",
+      "back": "'Therefore is the name of it called Babel; because there the LORD confounded (balal) the language of the whole earth; and from there the LORD scattered them abroad upon the face of the whole earth.'",
+      "context_logic": "Gives the exact biblical text whose etymology is being contrasted with the Akkadian one.",
+      "source": "Genesis 11:9",
+      "source_snippet": "because there the Lord confounded (balal) the language of the whole earth",
+      "tags": ["Verse", "Unit_05", "genesis_11", "babel"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the Hebrew wordplay in Genesis 11:9 subvert the Akkadian etymology of Bābili?",
+      "back": "It reinterprets Bābili ('Gate of the God') via the similar-sounding Hebrew root balal ('to confound'), turning a name associated with divine splendor and centrality into one associated with linguistic chaos and confusion.",
+      "context_logic": "This is the central linguistic argument of the lecture — the pun that reframes Babylon's own etymology.",
+      "source": "Genesis 11:9",
+      "source_snippet": "turns Bābili, 'Gate of the God,' into Babel, linked instead to the root balal",
+      "tags": ["Verse-Text_Relation", "Unit_05", "babel_wordplay", "genesis_11"]
+    },
+    {
+      "type": "Concept",
+      "front": "What contrast does the biblical etymology of Babel draw compared to the Mesopotamian self-understanding of the city's name?",
+      "back": "Mesopotamian scribal tradition read Bābili as marking divine presence and centrality ('Gate of the God'); the biblical text instead associates the same name with chaos — the confusion of languages and the collapse of a unified civilization.",
+      "context_logic": "Summarizes the ideological contrast between the two etymological traditions.",
+      "source": "",
+      "source_snippet": "Rather than splendor and centrality, the name implies chaos",
+      "tags": ["Concept", "Unit_05", "babel_wordplay", "polemic"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why is the reinterpretation of Babylon's name central to understanding the Tower of Babel narrative's overall message?",
+      "back": "Because the Bible deliberately subverts the Mesopotamian etymology that glorified Babylon as 'gate of the gods,' replacing it with a pun recasting the city as the site of divine judgment and human confusion — a polemical move central to the story's meaning.",
+      "context_logic": "Sets up the following lecture's broader discussion of the story's overall message and interpretive debate.",
+      "source": "",
+      "source_snippet": "the Bible deliberately subverts the Mesopotamian etymology",
+      "tags": ["Concept", "Unit_05", "babel_wordplay", "story_message"]
+    }
+  ]
+}

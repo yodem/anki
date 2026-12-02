@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "book": "Exodus–Deuteronomy / Hammurabi; Genesis 16;21",
+    "work": "Unit 07 — Biblical Law II",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "07 Biblical Law II::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What are the two big-picture topics this unit uses ANE legal material for, and how do they differ in method?",
+      "back": "Unit 07 applies comparative ANE law in two distinct ways: (1) analyzing the FORM of biblical law (casuistic vs. apodictic patterns, comparing legal codes to legal codes), and (2) reading a biblical NARRATIVE (Sarah and Hagar, Gen 16 and 21) against ANE legal and social custom, using legal texts to illuminate a story rather than another law collection.",
+      "context_logic": "This is the organizing frame of the whole unit: it moves from comparing law-to-law (form/genre) to comparing law-to-narrative (social background), which is a distinct comparative method students must recognize on an exam.",
+      "source": "",
+      "tags": ["overview", "Unit_07", "method", "casuistic-apodictic", "law-in-narrative"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the structural difference between casuistic and apodictic law, and which is the shared ANE inheritance vs. the (debated) Israelite innovation?",
+      "back": "Casuistic law is conditional, 'if/when... then...' (e.g., Exod 21:7; goring-ox law), attentive to case detail, and dominates Mesopotamian codes (Lipit-Ishtar §2, Hammurabi §3, Middle Assyrian Laws §7) — it is the general ANE legal inheritance. Apodictic law is a direct, unconditional command (e.g., 'You shall not permit a sorceress to live!,' the Ten Commandments) and, per Albrecht Alt (1934), is largely absent from Mesopotamian law codes, leading Alt to argue it is an Israelite innovation.",
+      "context_logic": "This is the central structural comparison of the unit and the necessary foundation for every other point about apodictic law's meaning and its critique.",
+      "source": "Exod 21:7; Exod 22:17; Lipit-Ishtar §2; Hammurabi §3; Middle Assyrian Laws §7",
+      "tags": ["overview", "Unit_07", "casuistic-apodictic", "Alt"]
+    },
+    {
+      "type": "Argument",
+      "front": "What theological significance did Alt and Shalom Paul attach to apodictic law being (supposedly) unique to Israel?",
+      "back": "Alt linked apodictic law's direct, unconditional style to a distinctive Israelite 'I-Thou' relationship between God and the community. Shalom Paul developed this: apodictic law is prescriptive/absolute ('what ought to be'), not descriptive/relative like casuistic law ('what is'); it is personal ('Thou shalt not') rather than impersonal ('If a man...'), and its purpose is to shape a society by expressing God's direct will, not merely to state cases and remedies.",
+      "context_logic": "This shows how a formal/structural distinction (casuistic vs apodictic) gets loaded with theological meaning — a move students must be able to explain, not just the raw form distinction.",
+      "source": "",
+      "tags": ["overview", "Unit_07", "casuistic-apodictic", "Shalom-Paul", "I-Thou"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is the main critique of Alt's/Paul's claim that apodictic law is a uniquely Israelite invention?",
+      "back": "Critics argue Alt's database was too narrow: while apodictic phrasing is rare in ANE LAW CODES, it is common in other ANE genres — diplomatic treaties between kings and vassals ('Do not do evil against My Majesty!') and wisdom instructions ('Do not speak arrogantly to your mother!'). This suggests the Bible may have borrowed the apodictic form from these non-legal genres rather than inventing it outright, paralleling the earlier critique of Greenberg's uniqueness claims (previous unit).",
+      "context_logic": "This is the central scholarly debate of the first half of the unit and mirrors a recurring pattern in the course: uniqueness claims followed by 'the database was too limited' critiques.",
+      "source": "",
+      "tags": ["overview", "Unit_07", "casuistic-apodictic", "critique", "Greenberg-parallel"]
+    },
+    {
+      "type": "Concept",
+      "front": "Even if apodictic law's form was borrowed from treaties/wisdom literature, why does the unit still call its use in the Bible significant?",
+      "back": "Regardless of the form's origin, the Bible's adoption of apodictic law as a LEGAL form is significant: it fits the broader biblical tendency to present God as the direct source of law and obligation. So biblical law's distinctiveness may lie not in inventing a new form but in repurposing an existing form (from treaty/wisdom genres) specifically for law — while still remaining, overall, part of the general ANE legal legacy.",
+      "context_logic": "This nuanced middle position (borrowed form, still meaningful use) is an easy point to lose if students only remember 'uniqueness debunked' — it is the unit's actual synthesis on this question.",
+      "source": "",
+      "tags": ["overview", "Unit_07", "casuistic-apodictic", "synthesis"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the biblical case study used to demonstrate 'law-in-narrative,' and what is its basic plot?",
+      "back": "The case study is Sarah, Hagar, and Abraham in Genesis 16:1-6 and 21:8-10: barren Sarai gives her Egyptian slave-girl Hagar to Abram to bear children; once pregnant, Hagar looks with contempt on her mistress; Sarai treats her harshly and Hagar flees (Gen 16). Later, after Isaac's birth, Sarah demands Abraham 'cast out this slave woman with her son' so Ishmael will not share the inheritance with Isaac (Gen 21:10).",
+      "context_logic": "This narrative is the anchor for the whole second half of the unit; a student must be able to state its plot precisely before applying any legal parallel to it.",
+      "source": "Gen 16:1-6; Gen 21:10",
+      "tags": ["overview", "Unit_07", "Sarah-Hagar", "narrative"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does Hammurabi §146 parallel Sarah's treatment of Hagar in Gen 16 — and what limits that parallel?",
+      "back": "Hammurabi §146 addresses a nadītu (a priestess who cannot bear children) whose slave-girl, given to her husband, bears children and then 'aspires to equal status' with her mistress; the law forbids the mistress from selling her but permits marking her as a slave and 'reckoning her with the slave women' — closely paralleling Hagar's contempt and Sarah's harsh treatment. The key limitation: §146 applies specifically to the special legal category of nadītu (a woman outside the ordinary patriarchal family structure), not to ordinary wives, so it cannot be applied wholesale to justify Sarah's actions as an ordinary wife.",
+      "context_logic": "Students must hold both the similarity (contempt/harsh treatment pattern) AND the key qualifying difference (nadītu ≠ ordinary wife) — a classic exam trap is citing §146 as a direct, unqualified parallel.",
+      "source": "Code of Hammurabi §146 (trans. Roth); Gen 16:2-6",
+      "tags": ["overview", "Unit_07", "Sarah-Hagar", "Hammurabi-146", "nadituu"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the Nuzi marriage contract (Kelim-ninu/Shennima) both parallel AND contradict the Sarah-Hagar story, and where does the contradiction bite?",
+      "back": "The Nuzi contract parallels Genesis by having a barren bride obligated to supply her husband a substitute woman if she bears no children — matching the general custom behind Gen 16. But it explicitly protects the substitute's offspring: 'the bride... may not send the offspring away.' This directly contradicts Genesis 21, where Sarah demands exactly that: expelling Hagar's son Ishmael so he will not inherit alongside Isaac. So Nuzi supports the practice of Gen 16 but would condemn Sarah's action in Gen 21.",
+      "context_logic": "This is the unit's sharpest similarity/difference pairing and a prime exam item: one Nuzi document both grounds and undercuts different parts of the same biblical story.",
+      "source": "Nuzi marriage contract (Kelim-ninu/Shennima; Pritchard & Fleming); Gen 21:10",
+      "tags": ["overview", "Unit_07", "Sarah-Hagar", "Nuzi", "contrast"]
+    },
+    {
+      "type": "Concept",
+      "front": "Beyond Hammurabi §146 and the Nuzi contract, what does the wider set of marriage contracts (Old Assyrian: Lāqīpum/Hatala, Ištar-lamassi) show about this custom?",
+      "back": "Multiple Old Assyrian and Nuzi contracts show that giving a slave-girl to a husband as a remedy for childlessness was a widespread, recurring ANE custom, not a one-off parallel to Hammurabi. But the sources disagree on WHOSE interest the custom serves: some (Hammurabi §146; Lāqīpum/Hatala one reading; Gen 16 itself, and Rachel/Leah in Gen 30) frame it as serving the barren WIFE's interest (the children count as hers); others (Ištar-lamassi contract) frame it as the HUSBAND's right to secure offspring.",
+      "context_logic": "This shows the comparative background is not a single monolithic custom but a spectrum of legal arrangements — important for not over-simplifying 'the ANE custom' into one rule.",
+      "source": "Old Assyrian contracts (Lāqīpum/Hatala; Ištar-lamassi, trans. J. Lewy); Gen 16:2; Gen 30",
+      "tags": ["overview", "Unit_07", "Sarah-Hagar", "wife-vs-husband-interest"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is the Gordon/Speiser 'historicity' argument from the Nuzi parallels, and how did Van Seters refute it?",
+      "back": "Cyrus Gordon and E.A. Speiser argued that since patriarchal customs (slave-heir adoption, Sarah/Hagar, Esau's birthright sale, Jacob-Laban dealings) parallel 2nd-millennium BCE Nuzi texts specifically, this proves the patriarchal narratives authentically reflect that early (2nd-millennium) period. John Van Seters refuted this by showing the same slave-girl custom appears in a 7th-century BCE Neo-Assyrian marriage contract (Ṣubetu), proving the custom persisted into the 1st millennium — so its presence in Genesis cannot date the text to the 2nd millennium; Van Seters concluded the patriarchal narratives could have been composed much later.",
+      "context_logic": "This is the unit's central scholarly debate on dating, requiring both named positions (Gordon/Speiser vs. Van Seters) and the specific textual evidence each side used.",
+      "source": "Gen 15:3; Gen 25:31-35; Nuzi contract; Neo-Assyrian marriage contract (Ṣubetu)",
+      "tags": ["overview", "Unit_07", "Gordon", "Speiser", "Van-Seters", "dating-debate"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the unit's final methodological verdict on using comparative legal custom to date the patriarchal narratives?",
+      "back": "The unit concludes that dating the patriarchal narratives from comparative legal custom is 'far-fetched': because the slave-girl custom is attested across many centuries (2nd through 1st millennium BCE, from Old Assyrian and Nuzi texts to Neo-Assyrian ones), no single period can be pinned as most prevalent. The comparative material therefore supplies rich SOCIAL/CULTURAL BACKGROUND for the narrative, but cannot serve as evidence for dating the text.",
+      "context_logic": "This is a key exam takeaway and a recurring methodological caution in the course: comparative parallels illuminate background but do not settle historical-critical questions like dating.",
+      "source": "",
+      "tags": ["overview", "Unit_07", "method", "dating-limits", "exam-focus"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does 'law-in-narrative' mean as a comparative method, and what can it NOT tell us?",
+      "back": "'Law-in-narrative' means reading a biblical story (not a biblical law code) against ANE legal/social texts to recover the social conventions the narrative presupposes — e.g., Sarah's actions in Gen 16 and 21 each match known, if varying, ANE customs regarding barren wives and slave-concubines. But since the Mesopotamian sources themselves disagree on whether a mistress may mistreat or expel a slave-wife's son, they cannot tell us whether Sarah's conduct was morally or legally right — that judgment, if the text offers one, must be sought within the biblical narrative itself, not imported from the comparative material.",
+      "context_logic": "This is the unit's core methodological lesson and best 'so what' exam card: comparative law explains background/plausibility, not moral verdicts embedded (or not) in the narrative.",
+      "source": "",
+      "tags": ["overview", "Unit_07", "method", "law-in-narrative", "exam-focus"]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "book": "Ancient Near East (Mesopotamian history)",
+    "work": "Unit 01 — Historical & Cultural Introduction",
+    "chapter": "1.9 The Babylonian Empire",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "01 Historical & Cultural Introduction",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "Why are historical sources for the Babylonian Empire fewer than those for the Assyrian Empire?",
+      "back": "Babylonian royal inscriptions favored a different rhetorical emphasis: Babylonian kings used them mainly to celebrate building projects (temples, palaces) rather than to record military campaigns in detail, unlike Assyrian inscriptions which foreground conquest. This stylistic choice leaves historians with less narrative detail about Babylon's military expansion.",
+      "context_logic": "Explains why reconstructing Neo-Babylonian political/military history depends on a narrower and different source base than for Assyria, setting up why the Babylonian Chronicles become so important.",
+      "source": "",
+      "source_snippet": "the rulers of Babylon used their royal inscriptions to emphasize building projects more than military campaigns",
+      "tags": ["Concept", "Unit_01", "Neo-Babylonian_Empire", "historiography", "royal_inscriptions"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the Babylonian Chronicles, and why are they historically valuable?",
+      "back": "The Babylonian Chronicles are texts that list key political events in a dry, laconic (terse) style. Because Babylonian royal inscriptions rarely detail military campaigns, the Chronicles become the primary tool historians use to reconstruct the stages of the Neo-Babylonian Empire's expansion.",
+      "context_logic": "Shows how a plain administrative-style record, rather than royal propaganda, becomes the backbone source for reconstructing Neo-Babylonian political history.",
+      "source": "",
+      "source_snippet": "The Babylonian Chronicles enable historians to reconstruct the empire's history",
+      "tags": ["Concept", "Unit_01", "Babylonian_Chronicles", "historiography", "Neo-Babylonian_Empire"]
+    },
+    {
+      "type": "Context",
+      "front": "Given the gap in Babylonian royal inscriptions, how do historians compensate when reconstructing the empire's expansion?",
+      "back": "Because royal inscriptions emphasize building over campaigns, historians rely primarily on the Babylonian Chronicles — laconic king-by-king listings of political events — to fill in the stages of imperial expansion that the inscriptions omit.",
+      "context_logic": "Ties together the source-limitation problem and its main solution, reinforcing the methodological point about how Neo-Babylonian history is reconstructed.",
+      "source": "",
+      "source_snippet": "our knowledge of the stages of the empire's expansion is relatively limited",
+      "tags": ["Context", "Unit_01", "Babylonian_Chronicles", "historiography"]
+    },
+    {
+      "type": "Concept",
+      "front": "Who was Nabopolassar, and how did he rise to the Babylonian throne?",
+      "back": "Nabopolassar ascended the Babylonian throne at the end of the seventh century BCE. He was probably not a member of the existing royal dynasty but rather an army officer who seized the throne. After consolidating his rule in southern Mesopotamia, he attacked central Assyrian cities, beginning Babylon's rise against Assyria.",
+      "context_logic": "Establishes the founder of the Neo-Babylonian Empire and the military basis of his legitimacy, setting the stage for his son Nebuchadnezzar II's further conquests.",
+      "source": "",
+      "source_snippet": "Nabopolassar was probably not a member of the royal dynasty but rather an army officer who occupied the throne",
+      "tags": ["Concept", "Unit_01", "Nabopolassar", "Neo-Babylonian_Empire", "Assyria"]
+    },
+    {
+      "type": "Concept",
+      "front": "What was the Battle of Carchemish (605 BCE), and what was its significance?",
+      "back": "The Battle of Carchemish (605 BCE) was Nebuchadnezzar II's decisive military victory that made Babylon's regional dominance clear, cementing the transition of imperial power from Assyria to the Neo-Babylonian Empire under Nebuchadnezzar.",
+      "context_logic": "Marks the key turning point where Babylonian supremacy in the ancient Near East becomes established, directly setting up Nebuchadnezzar's subsequent involvement with Judah.",
+      "source": "",
+      "source_snippet": "the 'Battle of Carchemish' in 605 BCE",
+      "tags": ["Concept", "Unit_01", "Nebuchadnezzar_II", "Battle_of_Carchemish", "Neo-Babylonian_Empire"]
+    },
+    {
+      "type": "Context",
+      "front": "How does Nebuchadnezzar II's rise relate to his father Nabopolassar's earlier campaigns against Assyria?",
+      "back": "Nabopolassar first established Babylonian rule in southern Mesopotamia and attacked central Assyrian cities, weakening Assyrian power. His heir, Nebuchadnezzar II, then completed this shift in regional dominance by decisively defeating the Egyptian-Assyrian coalition at Carchemish in 605 BCE.",
+      "context_logic": "Connects two generations of Neo-Babylonian kings to show a continuous process of imperial ascendance over Assyria.",
+      "source": "",
+      "source_snippet": "Nabopolassar's heir, the famous Nebuchadnezzar II (604-562 BCE), made the dominance of Babylon clear",
+      "tags": ["Context", "Unit_01", "Nabopolassar", "Nebuchadnezzar_II", "Neo-Babylonian_Empire"]
+    },
+    {
+      "type": "Concept",
+      "front": "What were Nebuchadnezzar II's main building achievements in Babylon?",
+      "back": "Nebuchadnezzar II restored and beautified the empire's temples, with special development of the city of Babylon itself: he restored the temple and ziggurat of Babylon and built a splendid royal palace.",
+      "context_logic": "Illustrates the Babylonian historiographic pattern noted earlier (inscriptions emphasize building projects), showing Nebuchadnezzar as the paradigmatic builder-king alongside his military fame.",
+      "source": "",
+      "source_snippet": "The temple and ziggurat of Babylon were restored, and a splendid royal palace was built",
+      "tags": ["Concept", "Unit_01", "Nebuchadnezzar_II", "Babylon", "ziggurat"]
+    },
+    {
+      "type": "Context",
+      "front": "What is Nebuchadnezzar II's central significance in biblical history?",
+      "back": "In biblical history, Nebuchadnezzar II is known as the king responsible for the destruction of Judah and Jerusalem, an event recorded in 2 Kings 24:12-16 and 2 Kings 25.",
+      "context_logic": "Bridges the Mesopotamian historical narrative to its biblical counterpart, the destruction of the First Temple, which is central to the course's comparative framework.",
+      "source": "2 Kings 24:12-16; 2 Kings 25",
+      "source_snippet": "the king responsible for the destruction of Judah and Jerusalem",
+      "tags": ["Context", "Unit_01", "Nebuchadnezzar_II", "Destruction_of_Jerusalem", "2_Kings"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does 2 Kings 24:12-16 record about Nebuchadnezzar's dealings with Judah?",
+      "back": "2 Kings 24:12-16 describes King Jehoiachin's surrender to Nebuchadnezzar and the first major deportation of Judah's elite (king, royal family, officials, craftsmen) to Babylon, prior to the final destruction of Jerusalem.",
+      "context_logic": "Provides the specific biblical citation underlying the paragraph's claim about Nebuchadnezzar's role in Judah's downfall, distinguishing the earlier surrender/deportation from the later full destruction in 2 Kings 25.",
+      "source": "2 Kings 24:12-16",
+      "source_snippet": "the destruction of Judah and Jerusalem (2 Kings 24:12-16; 2 Kings 25)",
+      "tags": ["Verse", "Unit_01", "Nebuchadnezzar_II", "2_Kings", "Jehoiachin"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does 2 Kings 25 record about Nebuchadnezzar's actions against Jerusalem?",
+      "back": "2 Kings 25 recounts the final Babylonian siege and destruction of Jerusalem, including the burning of the Temple and the royal palace and a further deportation of the population — the culminating event of Nebuchadnezzar's campaigns against Judah.",
+      "context_logic": "Cites the specific biblical chapter naming Nebuchadnezzar's ultimate act against Jerusalem, complementing 2 Kings 24:12-16's account of the earlier surrender/deportation.",
+      "source": "2 Kings 25",
+      "source_snippet": "the destruction of Judah and Jerusalem (2 Kings 24:12-16; 2 Kings 25)",
+      "tags": ["Verse", "Unit_01", "Nebuchadnezzar_II", "2_Kings", "Destruction_of_Jerusalem"]
+    },
+    {
+      "type": "Concept",
+      "front": "Who was Awil-Marduk (Evil-Merodach), and how did his reign end?",
+      "back": "Awil-Marduk was Nebuchadnezzar II's son who ruled Babylon for only two years (561-560 BCE) before being assassinated by his nephew.",
+      "context_logic": "Shows the instability of the Neo-Babylonian succession after Nebuchadnezzar's long, powerful reign, foreshadowing the empire's eventual collapse.",
+      "source": "",
+      "source_snippet": "Awil-Marduk who ruled for two years only (561-560 BCE) until assassinated by his nephew",
+      "tags": ["Concept", "Unit_01", "Awil-Marduk", "Neo-Babylonian_Empire", "succession"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does 2 Kings 25:27 relate to the Babylonian king Awil-Marduk?",
+      "back": "2 Kings 25:27 records that Awil-Marduk (called Evil-Merodach in the Bible) eased the imprisonment conditions of the exiled Judean king Jehoiachin in Babylon, corroborating from the biblical side a brief, otherwise poorly attested Babylonian reign.",
+      "context_logic": "Demonstrates a direct convergence between a biblical notice and Mesopotamian royal chronology, showing how the Bible can supplement scant Babylonian sources on Awil-Marduk's short reign.",
+      "source": "2 Kings 25:27",
+      "source_snippet": "Awil-Marduk is mentioned in the Bible as having eased Jehoiachin's conditions of imprisonment in Babylon (2 Kings 25:27)",
+      "tags": ["Verse-Text Relation", "Unit_01", "Awil-Marduk", "Jehoiachin", "2_Kings"]
+    },
+    {
+      "type": "Concept",
+      "front": "Who was Nabonidus, and how did his reign mark the end of the Babylonian Empire?",
+      "back": "Nabonidus (556-539 BCE) was the last king of Babylon. He was defeated by Cyrus the Great, founder of the Persian Empire, in 539 BCE — a defeat that ended the Neo-Babylonian Empire.",
+      "context_logic": "Closes the Neo-Babylonian dynastic sequence and marks the historical transition to Persian rule, which is the backdrop for the biblical return from exile discussed in later units.",
+      "source": "",
+      "source_snippet": "Nabonidus was defeated by Cyrus the Great...in the year 539 BCE. This defeat signaled the end of the Babylonian Empire",
+      "tags": ["Concept", "Unit_01", "Nabonidus", "Cyrus_the_Great", "Neo-Babylonian_Empire"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does this course exclude a detailed treatment of the Persian Empire despite its relevance to biblical studies?",
+      "back": "Although Persian history is relevant to comparative study of the Bible (e.g., the end of exile), Persia itself is geographically, linguistically, and culturally not part of Mesopotamia, so it falls outside this course's Mesopotamian focus; students are directed to separate reading recommendations instead.",
+      "context_logic": "Clarifies the geographic/cultural scope of the unit, explaining why Persia is bracketed out even though it directly follows the Babylonian narrative just covered.",
+      "source": "",
+      "source_snippet": "Persia itself is not part of Mesopotamia in terms of geography, language and culture",
+      "tags": ["Context", "Unit_01", "Persian_Empire", "Mesopotamia", "course_scope"]
+    }
+  ]
+}

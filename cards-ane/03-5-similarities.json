@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "book": "Genesis 6–9 / Atrahasis, Gilgamesh XI",
+    "work": "Unit 03 — Biblical Flood Story",
+    "chapter": "3.5 Mesopotamian and Biblical Flood Traditions — Similarities",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "03 Biblical Flood Story",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Verse-Text Relation",
+      "front": "What core storyline element do Genesis 6:13–20 and the Mesopotamian flood accounts share regarding the survivor and the animals?",
+      "back": "Both traditions describe a hero saved from the flood by an ark or boat, who brings into it two of every kind of living creature (male and female) so that they can be kept alive — matching the 'two by two' boarding detail found in Gilgamesh XI, the Ark Tablet, and Atrahasis.",
+      "context_logic": "This is one of the clearest, most specific general-storyline parallels: an ark, a chosen survivor, and paired animals, forming the backbone of the comparative case for direct literary contact.",
+      "source": "Genesis 6:13-20",
+      "source_snippet": "two of every sort into the ark to keep them alive with you",
+      "tags": ["Verse-Text Relation", "Unit_03", "ark", "two-by-two"]
+    },
+    {
+      "type": "Verse",
+      "front": "According to Genesis 8:4, where does Noah's ark come to rest, and on what date?",
+      "back": "The ark comes to rest on the mountains of Ararat, in the seventh month, on the seventeenth day of the month.",
+      "context_logic": "Provides the precise biblical date/place detail that parallels the Mesopotamian mountain-landing motif (Mount Nimush in Gilgamesh XI), while 'Ararat' itself will later be shown to point toward a Mesopotamian-adjacent geography (Urartu).",
+      "source": "Genesis 8:4",
+      "source_snippet": "the ark came to rest on the mountains of Ararat",
+      "tags": ["Verse", "Unit_03", "Ararat", "mountain-landing"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Noah's sending of birds (Genesis 8:9–12) parallel the bird-sending scene in the Mesopotamian flood tradition?",
+      "back": "In both traditions, after the flood the survivor sends out birds — including a dove and a raven — to determine whether the waters have receded; Noah's raven goes to and fro without returning conclusively, while his dove returns empty, then with an olive leaf, then does not return at all once the earth is dry.",
+      "context_logic": "Shared use of specific bird species (dove, raven) as a device to test the earth's dryness is one of the most granular and hard-to-dismiss-as-coincidence parallels between the traditions.",
+      "source": "Genesis 8:9-12",
+      "source_snippet": "in her mouth was a plucked off olive leaf",
+      "tags": ["Verse-Text Relation", "Unit_03", "bird-sending", "dove"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "What does Noah do immediately upon leaving the ark (Genesis 8:20), and how does this parallel the Mesopotamian flood accounts?",
+      "back": "Noah builds an altar and offers burnt offerings of every clean animal and bird, paralleling Utnapishtim's post-flood sacrifice in Gilgamesh XI, to which the gods are drawn by its savour — in both traditions the survivor's first act on dry land is sacrifice.",
+      "context_logic": "The shared 'sacrifice upon disembarking' motif is another clear structural parallel, though the next unit will show the theological meaning of the smelled offering differs sharply between the traditions.",
+      "source": "Genesis 8:20",
+      "source_snippet": "offered burnt offerings on the altar",
+      "tags": ["Verse-Text Relation", "Unit_03", "sacrifice", "post-flood"]
+    },
+    {
+      "type": "Concept",
+      "front": "What overall conclusion does this lecture draw about the scale of similarity between the Mesopotamian and biblical flood traditions?",
+      "back": "The general storyline is basically the same in both traditions, and beyond the major shared elements (ark/boat, paired animals, mountain landing, bird-sending, post-flood sacrifice) there are further significant and minor parallels noted while reviewing the individual Mesopotamian sources — though a full comparative treatment goes beyond this lecture's scope.",
+      "context_logic": "Summarizes the cumulative case built across the unit's earlier lectures before the next lecture turns to the historical question of how and when this contact occurred.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_03", "comparative-summary"]
+    }
+  ]
+}

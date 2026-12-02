@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "book": "Genesis / Kaufmann",
+    "work": "Unit 04 — The Creating God — Theology",
+    "chapter": "4.2 Kaufmann's Theological Model, Part 1",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "04 The Creating God — Theology",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "According to Yehezkel Kaufmann, is the difference between monotheism and polytheism quantitative or qualitative?",
+      "back": "Qualitative, not quantitative. For Kaufmann it is not simply a matter of one god versus many gods; monotheism is a fundamentally different, non-idolatrous perception of reality — 'a deep-rooted, fundamental contrast to idolatry.'",
+      "context_logic": "This is the foundational move of Kaufmann's entire model in The History of the Israelite Faith: it reframes the comparison from a numbers game to a difference in the basic conception of divinity and reality.",
+      "source": "",
+      "source_snippet": "Monotheism is a unique creation, fruit of a special revelation … it is a non-idolatrous perception of reality",
+      "tags": ["Concept", "Unit_04", "Kaufmann", "monotheism_vs_polytheism"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does Kaufmann consistently use the term 'idolatry' rather than 'polytheism' to describe non-Israelite religion?",
+      "back": "Because for Kaufmann the essential difference is not about the number of gods but about a fundamental, qualitative contrast with Israelite monotheism — 'idolatry' captures this as non-idolatry's direct opposite, whereas 'polytheism' would frame the issue merely as a quantitative one (many gods vs. one).",
+      "context_logic": "Terminology signals theoretical commitment; this choice of words is itself part of Kaufmann's qualitative thesis and is later contrasted (Unit 4.8) with scholars who prefer the neutral term 'polytheism.'",
+      "source": "",
+      "source_snippet": "Kaufmann consistently uses the term \"idolatry\" rather than \"polytheism\"",
+      "tags": ["Context", "Unit_04", "Kaufmann", "terminology"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why, according to Kaufmann, could the Mesopotamian gods not stop the Flood they themselves unleashed?",
+      "back": "Because in idolatrous belief the gods are not the ultimate source of existence — they are themselves subject to a prior, 'super-divine' realm of eternal natural laws. Divine life is bound up with material existence, so the gods lack absolute sovereign control over nature, including the flood.",
+      "context_logic": "Connects back to the earlier unit's observation that Mesopotamian gods become victims of the Flood; Kaufmann explains this narrative detail as a direct consequence of idolatry's theological structure.",
+      "source": "",
+      "source_snippet": "There is a former, super-divine existence in which the deity is rooted and to the laws of which it is subject",
+      "tags": ["Argument", "Unit_04", "Kaufmann", "Flood", "divine_limitation"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Kaufmann explain the human-like weaknesses of Mesopotamian gods (needing food and drink, quarreling, acting impulsively)?",
+      "back": "As a consequence of idolatry's deification of natural phenomena: since divine life is dependent on material existence and the vital forces within it, the gods share life's needs and frailties just as humans and nature do — 'the gods too need food and drink, on which their force of life depends.'",
+      "context_logic": "Illustrates the qualitative gap Kaufmann posits: because Mesopotamian gods are embedded in nature, they inherit nature's limitations, whereas the transcendent Israelite God does not.",
+      "source": "",
+      "source_snippet": "the gods too need food and drink, on which their force of life depends",
+      "tags": ["Concept", "Unit_04", "Kaufmann", "anthropomorphism", "Mesopotamian_gods"]
+    }
+  ]
+}

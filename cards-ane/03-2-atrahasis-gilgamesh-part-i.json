@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "book": "Genesis 6–9 / Atrahasis, Gilgamesh XI",
+    "work": "Unit 03 — Biblical Flood Story",
+    "chapter": "3.2 Atrahasis and Gilgamesh Part I",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "03 Biblical Flood Story",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "How do the settings of Atrahasis and Gilgamesh compare to their descriptions of the flood itself?",
+      "back": "The overall settings of the two epics are very different (Atrahasis is a primeval history; Gilgamesh is a hero's adventure), but their descriptions of the flood episode itself are very similar, down to small details.",
+      "context_logic": "Establishes the key methodological point of the unit: despite different literary frames, the flood 'chapter' embedded in each work is nearly identical, supporting a shared, stable oral/literary tradition.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_03", "Atrahasis", "Gilgamesh"]
+    },
+    {
+      "type": "Context",
+      "front": "How old are the Atrahasis tablets, and what does this imply about the flood story's transmission?",
+      "back": "They date to the Old Babylonian period, the seventeenth century BCE, showing the flood story survived in roughly the same form for well over a thousand years before its final canonical versions.",
+      "context_logic": "Highlights the remarkable stability of the Mesopotamian flood tradition over time, relevant to questions of when and how it could have reached the biblical authors.",
+      "source": "Atrahasis",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_03", "Atrahasis", "dating"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the name 'Atrahasis' mean, and what is the overall content of the myth?",
+      "back": "'Atrahasis' means 'Most Wise.' The myth describes the beginning of history, including the creation of humankind, followed by the flood.",
+      "context_logic": "Basic orientation to the epic's protagonist and scope before detailing the plot that leads to the flood.",
+      "source": "Atrahasis",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_03", "Atrahasis"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why did the Mesopotamian gods, in Atrahasis, first try to reduce humanity's numbers?",
+      "back": "Twelve hundred years after creation, humanity had multiplied so much that the noise they made disturbed the sleep of Enlil, chief god of the pantheon, who sought to diminish their numbers.",
+      "context_logic": "The 'noise' motif is the driving cause of divine action against humanity in Atrahasis — a contrast point developed later against the Bible's moral rationale for the flood.",
+      "source": "Atrahasis",
+      "source_snippet": "the noise made by humans disturbed the sleep of Enlil",
+      "tags": ["Concept", "Unit_03", "Atrahasis", "Enlil", "noise-motif"]
+    },
+    {
+      "type": "Concept",
+      "front": "What sequence of three failed attempts did the gods make to reduce humanity before deciding on the flood in Atrahasis?",
+      "back": "First a plague, then a drought, then a blocking of water sources — each time the god of wisdom Ea secretly advised Atrahasis on how to help humanity survive, undermining the plan.",
+      "context_logic": "Shows a graduated escalation of divine punishment culminating in total annihilation, and establishes Ea's recurring role as covert helper of humanity, paralleling his role in warning Atrahasis about the flood itself.",
+      "source": "Atrahasis",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_03", "Atrahasis", "Ea"]
+    },
+    {
+      "type": "Concept",
+      "front": "After three failed attempts, how did Enlil try to ensure his flood plan would succeed, and how did Ea circumvent it?",
+      "back": "Enlil decided on total annihilation by flood and bound all the gods by oath to secrecy; Ea nonetheless found an indirect way to warn Atrahasis and told him to build a boat to survive.",
+      "context_logic": "The 'indirect warning despite an oath of secrecy' motif reappears explicitly in Gilgamesh XI, where Ea warns Utnapishtim by speaking to a reed wall rather than to him directly — a detail worth tracking across sources.",
+      "source": "Atrahasis",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_03", "Atrahasis", "Ea", "divine-oath"]
+    },
+    {
+      "type": "Context",
+      "front": "In most early versions of the Gilgamesh legend, was the flood story originally part of the plot?",
+      "back": "No — in most early versions the Gilgamesh story did not include the flood; it was integrated only later, into what is considered the canonical Epic of Gilgamesh.",
+      "context_logic": "Important for understanding that the flood episode is a later literary insertion into the Gilgamesh cycle, borrowed from the separate Atrahasis-type tradition.",
+      "source": "Gilgamesh",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_03", "Gilgamesh", "textual-history"]
+    },
+    {
+      "type": "Context",
+      "front": "Who compiled the canonical Epic of Gilgamesh, and what does his name mean?",
+      "back": "Sîn-lēqi-unninni ('Sîn the moon god, accept my prayer'), who combined many earlier texts into the twelve-tablet canonical version, in which the flood story appears on Tablet XI, near the epic's end.",
+      "context_logic": "Identifies the specific editor/compiler responsible for the version of Gilgamesh that contains the flood story quoted throughout this unit.",
+      "source": "Gilgamesh XI",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_03", "Gilgamesh", "Sin-leqi-unninni"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does Gilgamesh set out on a quest for eternal life after the events at the Cedar Forest?",
+      "back": "Following the tragic death of his close friend Enkidu (after their joint fight with the monster Humbaba in the Cedar Forest), Gilgamesh could find no rest, disturbed by the terror of the death awaiting him, and so sought eternal life.",
+      "context_logic": "Explains the narrative motivation that leads Gilgamesh to seek out the flood's survivor — the quest for immortality, not curiosity about the flood itself, drives the plot.",
+      "source": "Gilgamesh",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_03", "Gilgamesh", "Enkidu"]
+    },
+    {
+      "type": "Concept",
+      "front": "Who is Ut-Napishtim in the canonical Gilgamesh epic, and what does his name probably mean?",
+      "back": "Ut-Napishtim (probably meaning 'long life') is the legendary hero of the ancient flood who was granted eternal life by the gods after surviving it — the object of Gilgamesh's search.",
+      "context_logic": "Notes that the Gilgamesh tradition renames the flood hero (versus 'Atrahasis' in the Old Babylonian epic), a naming variation worth distinguishing from the Sumerian 'Ziusudra.'",
+      "source": "Gilgamesh",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_03", "Utnapishtim", "Gilgamesh"]
+    },
+    {
+      "type": "Concept",
+      "front": "What did Gilgamesh discover upon finally reaching Ut-Napishtim across the Sea of Death?",
+      "back": "To his disappointment, eternal life had been granted to Ut-Napishtim alone as a unique, unrepeatable gift from the gods, unattainable by any other mortal.",
+      "context_logic": "This anticlimax — immortality as a one-time exception, not a repeatable reward — sets up why Ut-Napishtim must instead explain his special case by narrating the flood story.",
+      "source": "Gilgamesh",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_03", "Utnapishtim", "Gilgamesh"]
+    }
+  ]
+}

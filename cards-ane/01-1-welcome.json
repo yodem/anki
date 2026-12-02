@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "book": "Ancient Near East (Mesopotamian history)",
+    "work": "Unit 01 — Historical & Cultural Introduction",
+    "chapter": "1.1 Welcome",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "01 Historical & Cultural Introduction",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is \"comparative research\" as used in this course on the Bible and the ancient Near East?",
+      "back": "The scholarly approach that examines the Bible's relationship to the neighboring cultures of Israel during the biblical period, reading biblical texts alongside ancient Near Eastern parallels rather than in isolation.",
+      "context_logic": "States the course's core methodology up front, framing everything that follows as comparative rather than purely internal biblical exegesis.",
+      "source": "",
+      "source_snippet": "the 'comparative research' that examines the Bible's relation to these cultures",
+      "tags": ["Concept", "Unit_01", "comparative_method"]
+    },
+    {
+      "type": "Context",
+      "front": "Why was the Bible interpreted in isolation from its surrounding cultural world before the modern era?",
+      "back": "Not by choice but by necessity: until archaeology recovered the ancient Near East in the modern era, there was simply no access to or knowledge of the Bible's original cultural context, so it could only be read within itself or through later religious tradition.",
+      "context_logic": "Explains the historical constraint that made pre-modern exegesis non-comparative, setting up the contrast with the modern, archaeology-based approach.",
+      "source": "",
+      "source_snippet": "the world had no knowledge of, or access to, this original context until the modern era",
+      "tags": ["Context", "Unit_01", "comparative_method", "archaeology"]
+    },
+    {
+      "type": "Concept",
+      "front": "How did pre-modern religious exegetes conceive of the Bible's nature and uniqueness?",
+      "back": "As a sacred book delivered directly by God and, by definition, utterly unique and self-contained (\"an isolated, one-off work\") — a view that left no room for reading it against a broader ancient cultural background.",
+      "context_logic": "Captures the traditional theological premise that comparative method later challenges and complicates without necessarily negating the Bible's distinctiveness.",
+      "source": "",
+      "source_snippet": "a sacred book, delivered by God, and – by definition – utterly unique",
+      "tags": ["Concept", "Unit_01", "comparative_method", "biblical_studies"]
+    },
+    {
+      "type": "Context",
+      "front": "What development allowed the modern world to recover knowledge of the ancient Near East after millennia of the Bible being read in isolation?",
+      "back": "The development of archaeology, which over roughly two centuries has unearthed a vast body of knowledge about lost ancient Near Eastern peoples and languages.",
+      "context_logic": "Identifies archaeology as the historical turning point that made comparative biblical study possible.",
+      "source": "",
+      "source_snippet": "with the development of archaeology in the modern era, the world discovered...a treasure trove of knowledge",
+      "tags": ["Context", "Unit_01", "archaeology", "comparative_method"]
+    },
+    {
+      "type": "Concept",
+      "front": "Which ancient Near Eastern peoples were \"brought back to life\" through archaeological excavation?",
+      "back": "Among others: the Sumerians, Hittites, Hurrians, Elamites, and the Ugaritic culture.",
+      "context_logic": "Gives concrete examples of the civilizations recovered by archaeology that comparative biblical study draws on.",
+      "source": "",
+      "source_snippet": "the Sumerians, Hittites, Hurrians, Elamites, Ugaritic culture, and many others",
+      "tags": ["Concept", "Unit_01", "archaeology", "Mesopotamia"]
+    },
+    {
+      "type": "Concept",
+      "front": "Which biblical stories does the lecture cite as best understood in light of parallel ancient Near Eastern mythologies?",
+      "back": "The creation account, the Flood story, and the Tower of Babel narrative, among others — each has close mythological counterparts in neighboring cultures that illuminate its meaning.",
+      "context_logic": "Previews the specific biblical narratives (creation, Flood, Babel) that the course will treat comparatively, several of which recur later in the syllabus.",
+      "source": "",
+      "source_snippet": "the creation, Flood, Tower of Babel, and many others",
+      "tags": ["Concept", "Unit_01", "comparative_method", "creation_myth"]
+    },
+    {
+      "type": "Concept",
+      "front": "Which biblical literary genres are said to have ancient Near Eastern counterparts that clarify and contextualize them?",
+      "back": "Prophecy, law, cultic instructions, and wisdom literature all have ancient counterparts in neighboring cultures that help explain their form and content.",
+      "context_logic": "Extends the comparative method beyond individual stories to entire genres, setting up later units on law and wisdom literature.",
+      "source": "",
+      "source_snippet": "Biblical genres such as prophecy, law, cultic instructions, and wisdom – have ancient counterparts",
+      "tags": ["Concept", "Unit_01", "comparative_method", "biblical_studies"]
+    },
+    {
+      "type": "Argument",
+      "front": "According to the comparative approach, through what two opposite patterns did biblical thought respond to the beliefs of surrounding ancient Near Eastern cultures?",
+      "back": "Biblical theology sometimes absorbed and was inspired by surrounding ideas, and in many other cases rejected them outright, proposing novel or revolutionary alternatives instead. Both influence and polemical rejection shaped biblical thought, which in turn became foundational to Western culture.",
+      "context_logic": "This is the methodological crux of the course: ANE parallels illuminate the Bible whether the biblical text is borrowing from or arguing against its neighbors — similarity and difference are both meaningful.",
+      "source": "",
+      "source_snippet": "In some cases, biblical theology was influenced and inspired by these ideas. In many other cases, it rejected them",
+      "tags": ["Argument", "Unit_01", "comparative_method", "polemic"]
+    },
+    {
+      "type": "Context",
+      "front": "What role does the British Museum play as the course's starting point for studying the ancient Near East?",
+      "back": "It houses one of the world's most important collections for ANE study — tens of thousands of artefacts and monuments from the biblical world, including a department where ancient cuneiform tablets are deciphered and studied on an ongoing basis.",
+      "context_logic": "Establishes the physical, institutional anchor (a real museum collection) behind the course's comparative claims, before turning to specifics of the tablet collection.",
+      "source": "",
+      "source_snippet": "the British Museum, where findings from the ancient Near East are kept and studied",
+      "tags": ["Context", "Unit_01", "British_Museum", "archaeology"]
+    },
+    {
+      "type": "Context",
+      "front": "What is notable about the room in the British Museum's Middle East department where cuneiform tablets are stored and studied?",
+      "back": "It is an arched room dating to about 1840, one of the few parts of the museum still in its original condition, originally built as part of what was then the British Library. Its ground floor now holds wooden trays full of cuneiform tablets, making it, in effect, an ancient library housed inside a historic library building.",
+      "context_logic": "A concrete physical detail illustrating how the museum functions as both an archive and an active study space for cuneiform texts.",
+      "source": "",
+      "source_snippet": "this used to be what we would now call the British Library...these trays are full of cuneiform tablets",
+      "tags": ["Context", "Unit_01", "British_Museum", "cuneiform"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the term \"Mesopotamia\" literally mean, and in which language does it originate?",
+      "back": "\"Mesopotamia\" means \"the land between the rivers.\" The name is Greek in origin, referring to the land between the Euphrates and Tigris rivers.",
+      "context_logic": "Basic terminological/geographic orientation the course relies on before discussing Mesopotamian history and civilizations.",
+      "source": "",
+      "source_snippet": "Mesopotamia means 'the land between the rivers'",
+      "tags": ["Concept", "Unit_01", "Mesopotamia", "Fertile_Crescent"]
+    },
+    {
+      "type": "Context",
+      "front": "To which modern countries does the ancient region of Mesopotamia roughly correspond?",
+      "back": "Mesopotamia broadly corresponds to modern Iraq, along with important parts of modern Syria.",
+      "context_logic": "Anchors the ancient geographic term to a modern map, which matters for later discussions of Mesopotamian history and archaeology.",
+      "source": "",
+      "source_snippet": "essentially what we now call Iraq, but also important parts of what we now call Syria",
+      "tags": ["Context", "Unit_01", "Mesopotamia", "geography"]
+    },
+    {
+      "type": "Context",
+      "front": "Roughly how many cuneiform tablets does the British Museum hold, and what time span do they cover?",
+      "back": "About 140,000 tablets, spanning an enormous range of time from roughly 3000 BCE to the 1st century AD.",
+      "context_logic": "Conveys the sheer scale and chronological depth of the primary source base that underlies comparative Mesopotamian-biblical study.",
+      "source": "",
+      "source_snippet": "we have about 140,000 in our collection. They range from about 3000 BC to the first century AD",
+      "tags": ["Context", "Unit_01", "cuneiform", "British_Museum"]
+    },
+    {
+      "type": "Concept",
+      "front": "What material were cuneiform tablets actually made from, and why was a specific moisture level essential?",
+      "back": "Tablets were made from river silt (not refined potter's clay), deposited abundantly by the Tigris and Euphrates near the cities built along them. The silt had to be moist enough to take a clear impression from a stylus, but not so wet that the impression would blur, nor so dry that a stylus could not be pressed into it.",
+      "context_logic": "Explains the practical material basis of cuneiform writing, showing how the technology depended directly on Mesopotamia's river geography.",
+      "source": "",
+      "source_snippet": "it's actually silt...you need clay that is moist...that sweet middle spot",
+      "tags": ["Concept", "Unit_01", "cuneiform", "Mesopotamia"]
+    },
+    {
+      "type": "Concept",
+      "front": "What was a cuneiform stylus made of, and how was it shaped?",
+      "back": "A stylus was made from a reed (from southern Iraq), cut to a manageable length and then cut lengthwise to create a tool suited for impressing wedge-shaped marks into clay.",
+      "context_logic": "Explains the tool behind the technology, again tied to a locally abundant river-valley resource (reeds), paralleling the clay's local origin.",
+      "source": "",
+      "source_snippet": "it's a piece of reed from south Iraq...you cut it lengthwise",
+      "tags": ["Concept", "Unit_01", "cuneiform", "Mesopotamia"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the physical technique of writing cuneiform differ from writing with a pen and ink?",
+      "back": "Cuneiform was not drawn or dragged across a surface like ink writing; it was pressed into moist clay repeatedly and lifted away, more like a kind of printing than drawing.",
+      "context_logic": "Highlights that cuneiform is fundamentally an impression technology, not a drawn script, which affects how signs are shaped (wedges, not continuous lines).",
+      "source": "",
+      "source_snippet": "it's not actually a stylus...it's essentially pressing and lifting. We are not dragging across the surface",
+      "tags": ["Contrast", "Unit_01", "cuneiform"]
+    },
+    {
+      "type": "Concept",
+      "front": "How were finished cuneiform tablets dried, and why does that method matter for their long-term preservation?",
+      "back": "Tablets were left to air-dry rather than being dried in direct sun, a process that allowed them to remain crisp and legible for thousands of years.",
+      "context_logic": "Explains the final production step and why so many cuneiform tablets have survived intact to be studied today.",
+      "source": "",
+      "source_snippet": "just leave it in the air to dry – not in the sun but in the air – and it will remain as crisp and clear...for thousands of years",
+      "tags": ["Concept", "Unit_01", "cuneiform"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the \"Fertile Crescent,\" and where is the Land of Israel positioned within it?",
+      "back": "The Fertile Crescent is the broader arc-shaped region of fertile land that includes Mesopotamia (the land between the Euphrates and Tigris); the Land of Israel lies at its center, geographically situated amid the ancient Near Eastern cultures the course will study.",
+      "context_logic": "Closes the introductory unit by locating Israel geographically within the wider Fertile Crescent, motivating the comparative study of Mesopotamian history that follows.",
+      "source": "",
+      "source_snippet": "part of the region known as the 'Fertile Crescent'. The Land of Israel lies in its center",
+      "tags": ["Context", "Unit_01", "Fertile_Crescent", "Mesopotamia"]
+    }
+  ]
+}

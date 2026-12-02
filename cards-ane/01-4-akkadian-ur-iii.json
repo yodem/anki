@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "book": "Ancient Near East (Mesopotamian history)",
+    "work": "Unit 01 — Historical & Cultural Introduction",
+    "chapter": "1.4 Akkadian Empire and Ur III",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "01 Historical & Cultural Introduction",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What major political development took place in Mesopotamia at the end of the third millennium BCE?",
+      "back": "The first large, centralized kingdoms emerged, marked by increasing organization and centralization of power — a shift toward empire-level rule.",
+      "context_logic": "Sets the historical stage for the two empires (Akkadian, then Ur III) that the course uses as backdrop for ANE-biblical comparisons of kingship, law, and bureaucracy.",
+      "source": "",
+      "source_snippet": "witnessed the emergence of the first large kingdoms",
+      "tags": ["Concept", "Unit_01", "Mesopotamian_history", "centralization", "chronology"]
+    },
+    {
+      "type": "Context",
+      "front": "Which two kingdoms rose successively in Mesopotamia at the end of the third millennium BCE, and where/when was each centered?",
+      "back": "First the Akkadian Empire, centered in northern Mesopotamia (flourished 24th–23rd centuries BCE); then, in the 21st century BCE, a Sumerian kingdom centered in the south (Ur III).",
+      "context_logic": "Establishes the chronological and geographic framework (north-then-south) for the rest of the unit's material on Sargon and Ur-Nammu.",
+      "source": "",
+      "source_snippet": "The Akkadian Empire...flourished during the 24th and 23rd centuries BCE",
+      "tags": ["Context", "Unit_01", "Akkadian_Empire", "Ur_III", "chronology"]
+    },
+    {
+      "type": "Concept",
+      "front": "Who founded the Akkadian Empire, and what city did he choose as its capital?",
+      "back": "Sargon (Sargon the Great) founded the Akkadian Empire and made Akkad his capital. Akkad's exact location is still unknown, though it lay somewhere in northern Mesopotamia.",
+      "context_logic": "Sargon is the paradigmatic empire-founder figure in Mesopotamian history, useful for comparison with biblical founder-king narratives.",
+      "source": "",
+      "source_snippet": "The founder of the Akkadian Empire was king Sargon",
+      "tags": ["Concept", "Unit_01", "Sargon", "Akkadian_Empire", "Akkad"]
+    },
+    {
+      "type": "Context",
+      "front": "How did Sargon project and record his military power?",
+      "back": "He built a large, organized standing army and had his military campaigns recorded in royal inscriptions.",
+      "context_logic": "Royal inscriptions as a genre of self-presentation recur throughout ANE royal ideology, relevant to comparisons with biblical royal/prophetic rhetoric.",
+      "source": "",
+      "source_snippet": "In his royal inscriptions he describes the military operations",
+      "tags": ["Context", "Unit_01", "Sargon", "royal_inscriptions", "Mesopotamian_bureaucracy"]
+    },
+    {
+      "type": "Concept",
+      "front": "What bureaucratic innovations did the Akkadian Empire introduce to govern its large territory?",
+      "back": "Uniform weights and measures across the empire, and fixed 'year names' set by the palace and used empire-wide to date events.",
+      "context_logic": "Illustrates how imperial scale forced administrative standardization — a template for later Mesopotamian statecraft.",
+      "source": "",
+      "source_snippet": "uniform measurements and weights were established",
+      "tags": ["Concept", "Unit_01", "Akkadian_Empire", "Mesopotamian_bureaucracy", "year_names"]
+    },
+    {
+      "type": "Concept",
+      "front": "What major linguistic shift occurred under the Akkadian Empire?",
+      "back": "Akkadian became the empire's formal written language for the first time, displacing Sumerian, which had previously been the dominant language of writing in Mesopotamia.",
+      "context_logic": "Marks the point at which Akkadian rises to become the dominant Mesopotamian scribal language for centuries, the linguistic backdrop for many ANE texts compared to the Bible.",
+      "source": "",
+      "source_snippet": "the empire's formal language became Akkadian",
+      "tags": ["Concept", "Unit_01", "Akkadian_language", "Sumerian", "Mesopotamian_bureaucracy"]
+    },
+    {
+      "type": "Concept",
+      "front": "Where does the name of the Akkadian language come from, and what writing system did it adopt?",
+      "back": "The language is named after the city of Akkad, the first major center of Akkadian speakers. Cuneiform script — originally created to write Sumerian — was adapted to write Akkadian, which became the language of official documents and royal inscriptions.",
+      "context_logic": "Shows cuneiform's adaptability across unrelated languages (Sumerian, a language isolate, vs. Akkadian, a Semitic language), parallel to how writing systems cross linguistic boundaries elsewhere in the ANE.",
+      "source": "",
+      "source_snippet": "the name of the language, Akkadian, is derived from the city of Akkad",
+      "tags": ["Concept", "Unit_01", "Akkadian_language", "cuneiform", "Akkad"]
+    },
+    {
+      "type": "Concept",
+      "front": "What title did Akkadian kings at their empire's peak use for themselves, and what did it claim?",
+      "back": "They called themselves 'kings of the four corners of the earth' — i.e., kings of the entire universe. Some also portrayed themselves as gods.",
+      "context_logic": "A key data point for comparative discussions of ANE royal ideology and self-deification, relevant background for biblical polemics against kings claiming divine/universal status.",
+      "source": "",
+      "source_snippet": "kings of 'the four corners of earth'",
+      "tags": ["Concept", "Unit_01", "Akkadian_Empire", "royal_ideology", "self-deification"]
+    },
+    {
+      "type": "Context",
+      "front": "How and under whom did the Akkadian Empire come to an end?",
+      "back": "A combination of internal rebellions and external threats destroyed the empire during the reign of King Shar-Kali-Sharri — whose name, ironically, means 'King of all Kings.'",
+      "context_logic": "The irony of the collapse under a king named 'King of all Kings' is a memorable illustration of imperial overreach/decline, useful alongside biblical themes of hubris and downfall.",
+      "source": "",
+      "source_snippet": "a combination of internal rebellions and external threats brought the Akkadian kingdom to an end",
+      "tags": ["Context", "Unit_01", "Akkadian_Empire", "Shar-Kali-Sharri", "imperial_collapse"]
+    },
+    {
+      "type": "Concept",
+      "front": "At its height, how much territory did the Akkadian Empire control, and what else flourished during this peak?",
+      "back": "At its peak the Akkadian Empire ruled over all of Mesopotamia, and this period also saw great development in art and literature.",
+      "context_logic": "Establishes the scale of Akkadian achievement before its sudden internal/external collapse, useful backdrop for later comparisons of art/literature production.",
+      "source": "",
+      "source_snippet": "At its peak, the Akkadian empire ruled over all of Mesopotamia",
+      "tags": ["Concept", "Unit_01", "Akkadian_Empire", "art_and_literature", "Mesopotamian_history"]
+    },
+    {
+      "type": "Concept",
+      "front": "Who founded the Ur III kingdom, and what title did he claim?",
+      "back": "Ur-Nammu founded the Kingdom of the Third Dynasty of Ur (Ur III), ruled over all of Mesopotamia, and called himself 'King of Sumer and Akkad.'",
+      "context_logic": "Ur-Nammu is also credited with the earliest known Mesopotamian law code, so establishing his role as empire-founder here sets up the later law-code card.",
+      "source": "",
+      "source_snippet": "he thus referred to himself as the 'King of Sumer and Akkad'",
+      "tags": ["Concept", "Unit_01", "Ur_III", "Ur_Nammu", "kingship"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How did the Ur III kingdom differ from the Akkadian Empire in formal language and administrative durability?",
+      "back": "Ur III's formal language was Sumerian (versus Akkadian under the Akkadian Empire), and it developed an even more sophisticated bureaucracy, which allowed it to last longer than its Akkadian predecessor.",
+      "context_logic": "Highlights how each empire's choice of prestige language and administrative sophistication shaped its longevity — a direct language/bureaucracy contrast between the two dynasties.",
+      "source": "",
+      "source_snippet": "It developed a sophisticated bureaucracy that enabled it to rule for longer",
+      "tags": ["Contrast", "Unit_01", "Ur_III", "Akkadian_Empire", "Mesopotamian_bureaucracy"]
+    },
+    {
+      "type": "Context",
+      "front": "How large and how tightly dated is the surviving bureaucratic archive from the Ur III period?",
+      "back": "Roughly 150,000 documents survive from a very short window — at most about a hundred years, and mostly within a single generation — representing an extraordinary flourishing of administrative documentation.",
+      "context_logic": "The sheer density of Ur III archival material (rather than any single named text) is itself the notable historical fact, illustrating how bureaucratized this 'early empire' was.",
+      "source": "",
+      "source_snippet": "something like 150,000 documents from a very short window of time",
+      "tags": ["Context", "Unit_01", "Ur_III", "Mesopotamian_bureaucracy", "archives"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the Ur III bureaucratic archive allow historians to reconstruct?",
+      "back": "Because the documents record in detail the movement of commodities, products, and people (e.g., textile production and labor), historians can reconstruct much of the ancient economy from these tablets.",
+      "context_logic": "Demonstrates how administrative/economic texts — not just royal inscriptions or literature — are a major source for ANE history, complementing the literary/legal texts discussed elsewhere in the unit.",
+      "source": "",
+      "source_snippet": "you can actually reconstruct from these tablets a lot of the ancient economy",
+      "tags": ["Concept", "Unit_01", "Ur_III", "ancient_economy", "Mesopotamian_bureaucracy"]
+    },
+    {
+      "type": "Context",
+      "front": "What made the Ur III period notable for the production and study of texts?",
+      "back": "It left tens of thousands of texts (some still being deciphered today), and scribal schools were established throughout the kingdom, becoming the main centers for producing and distributing literature.",
+      "context_logic": "Scribal schools as institutions of literary production are key to understanding how genres like royal hymns and law codes (see next cards) were composed and transmitted.",
+      "source": "",
+      "source_snippet": "Schools for scribes were established throughout the kingdom",
+      "tags": ["Context", "Unit_01", "Ur_III", "scribal_schools", "Mesopotamian_bureaucracy"]
+    },
+    {
+      "type": "Concept",
+      "front": "What new literary genre first appears in the Ur III period, praising the king?",
+      "back": "Royal hymns — poetic texts praising the king and his virtues — appear for the first time in Mesopotamia during Ur III.",
+      "context_logic": "Royal hymns are a genre of royal self-praise comparable to certain biblical royal psalms, useful for later genre comparisons.",
+      "source": "",
+      "source_snippet": "the first royal hymns, that is, poetic texts praising the king",
+      "tags": ["Concept", "Unit_01", "Ur_III", "royal_hymns", "genre"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the significance of the law code from the Ur III period, and who is it attributed to?",
+      "back": "It is the first known Mesopotamian law code, covering both civil and criminal law, and is ascribed to the dynasty's founder, Ur-Nammu. (Note: this predates and is distinct from the later, much better-known Code/Laws of Hammurabi.)",
+      "context_logic": "Forward-pointing: the course returns to this text in the legal-literature lesson, where it will likely be compared to biblical law collections; important not to conflate it with the much later Hammurabi code.",
+      "source": "Laws of Ur-Nammu",
+      "source_snippet": "This law code is ascribed to the founder of the dynasty, Ur-Nammu",
+      "tags": ["Context", "Unit_01", "Ur_Nammu", "law_code", "legal_literature"]
+    },
+    {
+      "type": "Context",
+      "front": "What major building type did Ur III rulers construct at Ur, and why is it significant for this course later on?",
+      "back": "They built the ziggurat at Ur, a sacred stepped temple-tower; the course later connects ziggurats to the biblical Tower of Babel story.",
+      "context_logic": "Forward-pointing context card flagging the ziggurat-Tower of Babel connection to be developed in a future lesson, without inventing a verse reference here.",
+      "source": "",
+      "source_snippet": "the sacred building known as the 'ziggurat' in the city of Ur",
+      "tags": ["Context", "Unit_01", "ziggurat", "Ur_III", "Tower_of_Babel"]
+    },
+    {
+      "type": "Concept",
+      "front": "How and when did the Ur III kingdom (and Sumerian cultural flourishing) come to an end?",
+      "back": "In 2004 BCE, the kingdom of Ur was destroyed by an attack from Elam together with nomadic tribes of Amorite origin, marking the end of Sumerian cultural flourishing.",
+      "context_logic": "Parallels the earlier Akkadian collapse (internal rebellion + external threat) with Ur III's collapse via external attack, closing the unit's arc from Akkad to Ur III.",
+      "source": "",
+      "source_snippet": "the kingdom of Ur was destroyed as the result of an attack by the kingdom of Elam",
+      "tags": ["Concept", "Unit_01", "Ur_III", "Elam", "destruction_of_Ur"]
+    },
+    {
+      "type": "Context",
+      "front": "How was the destruction of Ur commemorated in Mesopotamian literature?",
+      "back": "The catastrophe was commemorated in five large literary laments documenting the destruction.",
+      "context_logic": "These Sumerian laments are a distinct literary genre mourning a city's fall, a useful comparandum for biblical lament literature (e.g., the book of Lamentations) discussed elsewhere in the course.",
+      "source": "Sumerian city laments",
+      "source_snippet": "commemorated in five large literary laments that document the catastrophe",
+      "tags": ["Context", "Unit_01", "destruction_of_Ur", "Sumerian_laments", "lament_literature"]
+    }
+  ]
+}

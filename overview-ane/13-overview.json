@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "book": "Jeremiah / Babylonian Chronicles",
+    "work": "Unit 13 — Comparative Method — Jeremiah",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "13 Comparative Method — Jeremiah::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is the central thesis of this unit about the comparative method applied to Jeremiah?",
+      "back": "That ANE royal administrative records (the Babylonian Chronicles) can serve as an independent, externally-dated historical control that resolves chronological and narrative puzzles internal to a biblical book — here, why a cluster of Jeremiah's prophecies cluster in Jehoiakim's 4th year, and why an unscheduled fast erupts in his 5th.",
+      "context_logic": "This is the unit's organizing claim: comparative research is not only about culture/literature/theology (the course's usual focus) but can also do historical reconstruction, using external sources to anchor and explain the Bible's own chronology.",
+      "source": "",
+      "tags": ["overview", "Unit_13", "comparative_method", "historical_reconstruction"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the key similarity and the key difference between Jeremiah's prophetic dating and the Babylonian Chronicles' record-keeping?",
+      "back": "Similarity: both are precise, year-by-year (and even month-by-month) records of the same real events — Jeremiah dates his oracles to specific regnal years, and the Chronicles record Babylonian campaigns by regnal year and month, allowing the two to be cross-synchronized (e.g., Jehoiakim's 4th year = Nebuchadnezzar's 1st year). Difference: Jeremiah's text is theological and rhetorical, framing events as divine judgment and prophetic vindication, while the Chronicles are terse, matter-of-fact administrative records with no interest in Judah at all — Judah is never even mentioned; its relevance is inferred entirely from chronological alignment.",
+      "context_logic": "The core comparative payoff: two genre-different sources (prophetic literature vs. royal chronicle) can be triangulated because they share a precise dating system, even though only one of them cares about the subject the other illuminates.",
+      "source": "Jeremiah 25:1-5; Babylonian Chronicles",
+      "tags": ["overview", "Unit_13", "comparative_method", "Babylonian_Chronicles", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Concept",
+      "front": "What single external event does the unit argue explains the cluster of Jeremiah prophecies dated to Jehoiakim's 4th year (Jeremiah 25, 46, 36, 45)?",
+      "back": "The Battle of Carchemish (605 BCE), in which Nebuchadnezzar decisively crushed Egypt's army, permanently ending Assyria as an empire and Egypt's ability to threaten Babylon. This single battle is the hinge that makes sense of why Jeremiah, in that same year, summarized 23 years of failed prophetic activity, wrote his political oracle against Egypt (46:2), commissioned the 'summation scroll' (ch. 36), and comforted a despairing Baruch (ch. 45).",
+      "context_logic": "This is the unit's central case: one externally-attested battle retroactively explains an otherwise puzzling coincidence of internal biblical dates.",
+      "source": "Jeremiah 25:1-5; Jeremiah 46:2; Jeremiah 36; Jeremiah 45",
+      "tags": ["overview", "Unit_13", "Battle_of_Carchemish", "Jehoiakim", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Argument",
+      "front": "How does the Battle of Carchemish function as vindication for Jeremiah's political stance, according to the unit?",
+      "back": "Jeremiah had long argued that Judah's alliance with Egypt (via Jehoiakim, whom the Egyptians had installed) and rebellion against Babylon was a fatal miscalculation, and had urged submission to Babylon instead — for which he was persecuted. Carchemish proved this correct: Egypt's power collapsed decisively and permanently, and Babylon emerged as the region's uncontested hegemon, confirming that Jeremiah's 23 years of warnings had been accurate all along.",
+      "context_logic": "This is the exam-critical causal chain linking geopolitics (Carchemish) to theology/prophecy (Jeremiah's vindicated warnings) — the unit's central 'so what.'",
+      "source": "Jeremiah 25:1-5",
+      "tags": ["overview", "Unit_13", "Battle_of_Carchemish", "Jehoiakim", "prophetic_career"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the central methodological/scholarly point the unit makes about the reliability of royal inscriptions like the Babylonian Chronicles?",
+      "back": "Royal inscriptions typically exaggerate their king's victories and are therefore not automatically trustworthy at face value; but a historian can judge a specific claim reliable when it is corroborated by independent consequences — here, the claim of Egypt's total defeat at Carchemish is corroborated by the fact that Assyria permanently ceased to exist as an empire and Egypt never again seriously threatened Babylon. Reliability is thus established through external corroboration, not source genre alone.",
+      "context_logic": "This is the unit's key methodological lesson for historical-comparative work: treat ANE royal texts as valuable but self-interested evidence, to be checked against independent consequences before being trusted.",
+      "source": "Babylonian Chronicles",
+      "tags": ["overview", "Unit_13", "historical_reconstruction", "Babylonian_Chronicles", "method"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the second historical puzzle the unit solves, and what is the Chronicles' answer?",
+      "back": "Why an unscheduled fast was suddenly proclaimed in Jerusalem in the 9th month of Jehoiakim's 5th year, and why officials who had once been hostile to Jeremiah were suddenly terrified by his scroll. The Babylonian Chronicles answer: in that same month (Kislev, 604 BCE) Nebuchadnezzar captured, plundered, and destroyed the nearby Philistine city of Ashkelon — a rebellious vassal like Judah — making its fate a vivid, terrifying warning of what awaited Jerusalem if it continued to defy Babylon.",
+      "context_logic": "The unit's second worked example of the same method: an internal biblical gap (an unexplained fast) filled by an external, independently dated event (Ashkelon's fall).",
+      "source": "Jeremiah 36:9-10; Babylonian Chronicles",
+      "tags": ["overview", "Unit_13", "Babylonian_Chronicles", "Book_of_Jeremiah", "historical_reconstruction"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does the unit call the Ashkelon/9th-month synchronism an unusually strong example of comparative historical method?",
+      "back": "Most comparative correlations only establish general historical background (the same rough period or year). Here, the Chronicles and Jeremiah agree not just on the year but on the very same month (the ninth month/Kislev), giving an unusually high-resolution reconstruction — a rare case where the external source pins down the precise trigger for a specific, otherwise unexplained biblical detail.",
+      "context_logic": "Exam-relevant methodological superlative: this is presented as the high point of precision achievable by comparative historical reconstruction in the whole unit.",
+      "source": "Jeremiah 36:9-10; Babylonian Chronicles",
+      "tags": ["overview", "Unit_13", "historical_reconstruction", "comparative_method", "Babylonian_Chronicles"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does King Jehoiakim's response to vindicated prophecy contrast with what a rational political actor might be expected to do, and why does this matter?",
+      "back": "Even after Carchemish confirmed Jeremiah's warnings and Ashkelon's destruction terrified his own officials, Jehoiakim burned the prophetic scroll and intensified his opposition rather than changing course. This shows that empirical/historical vindication of a prophetic-political warning did not translate into policy change — underscoring that Jehoiakim's continued rebellion was a stubborn ideological/political miscalculation, not a lack of available evidence.",
+      "context_logic": "Distinguishes the historical facts (which the Chronicles establish) from the human/political drama of the Bible (Jehoiakim's refusal to act on them) — a key exam point about the unit's 'tragedy' framing.",
+      "source": "Jeremiah 36",
+      "tags": ["overview", "Unit_13", "Jehoiakim", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does this unit teach, as a methodological model, about using comparative ANE evidence for historical reconstruction in general?",
+      "back": "That external ANE administrative/royal sources are most powerful for historical reconstruction when they (1) share a precise, cross-checkable dating system with the biblical text (regnal years, months), (2) describe events independently of any interest in Israel/Judah (making their testimony non-biased toward the biblical narrative), and (3) can be checked for reliability via corroborating downstream consequences rather than taken at face value.",
+      "context_logic": "This is the unit's transferable methodological takeaway, distinct from its literary/theological comparative units, and central to any exam question asking 'what does this unit teach about comparative method.'",
+      "source": "",
+      "tags": ["overview", "Unit_13", "comparative_method", "historical_reconstruction", "method"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the exam-level chain of reasoning a student must be able to reproduce for this unit?",
+      "back": "Jehoiakim's 4th year = Nebuchadnezzar's 1st year (Jeremiah 25) → that year is 605 BCE, the year of the Battle of Carchemish (Jeremiah 46:2; confirmed by the Babylonian Chronicles) → Egypt's total defeat there vindicates Jeremiah's anti-Egypt, pro-submission policy, prompting the 'summation scroll' (Jeremiah 36) → one year later (5th year, 9th month/Kislev, 604 BCE), the Chronicles record Nebuchadnezzar's destruction of Ashkelon → this explains the sudden fast and officials' terror in Jeremiah 36:9-10 → despite all this, Jehoiakim burns the scroll and persists in rebellion, a policy later proven fatal.",
+      "context_logic": "This is the single most exam-testable synthesis of the unit: the full causal/chronological chain linking Jeremiah's internal dates to two external Babylonian Chronicle events.",
+      "source": "Jeremiah 25:1-5; Jeremiah 46:2; Jeremiah 36; Jeremiah 36:9-10; Babylonian Chronicles",
+      "tags": ["overview", "Unit_13", "exam_focus", "Battle_of_Carchemish", "Babylonian_Chronicles"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why does this unit's case study matter for the course as a whole, even though historical reconstruction is 'not the central focus' of the course?",
+      "back": "It demonstrates that the comparative method's value extends beyond cultural, literary, and theological parallels to a fourth register — recovering real historical chronology and causation behind biblical texts — showing that ANE sources can serve not only to illuminate meaning but to establish fact, and that biblical prophecy, once anchored in real events, gains a verifiable historical dimension rather than remaining purely theological rhetoric.",
+      "context_logic": "Positions this single-lecture case study within the broader logic of the course, explaining its inclusion despite being a methodological outlier relative to the other units.",
+      "source": "",
+      "tags": ["overview", "Unit_13", "comparative_method", "exam_focus"]
+    }
+  ]
+}

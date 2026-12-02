@@ -1,0 +1,435 @@
+{
+  "meta": {
+    "book": "Jeremiah / Babylonian Chronicles",
+    "work": "Unit 13 — Comparative Method — Jeremiah",
+    "chapter": "13 Comparative Method — Jeremiah",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "13 Comparative Method — Jeremiah",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "Beyond cultural, literary, and theological comparison, what other kind of insight can comparative ANE research offer the study of the Bible?",
+      "back": "Historical reconstruction of the biblical period. ANE royal inscriptions, administrative documents, and other texts with clear historical implications can illuminate events and chronology that, before modern archaeology, were known almost exclusively through the Bible itself.",
+      "context_logic": "Frames the whole unit's method: using an external, independently dated ANE source (the Babylonian Chronicles) to anchor and clarify a biblical narrative (Jeremiah) in real historical time.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_13", "historical_reconstruction", "Babylonian_Chronicles", "comparative_method"]
+    },
+    {
+      "type": "Context",
+      "front": "Why is the book of Jeremiah, read alongside the Babylonian Chronicles, chosen as the case study for historical-reconstruction methodology?",
+      "back": "Jeremiah describes the years leading to the destruction of Jerusalem and the Temple, a period of intense political and international upheaval. Properly understanding the surrounding historical events (illuminated by the Babylonian Chronicles) is necessary to assess Jeremiah accurately within its historical context.",
+      "context_logic": "Sets up the case study: a biblical book whose internal dating puzzles can only be resolved by an external Mesopotamian source.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_13", "Book_of_Jeremiah", "historical_reconstruction", "Babylonian_Chronicles"]
+    },
+    {
+      "type": "Verse",
+      "front": "According to the opening of Jeremiah 25:1–5, how does the fourth year of King Jehoiakim relate to the reign of Nebuchadnezzar?",
+      "back": "The fourth year of King Jehoiakim of Judah is explicitly equated with the first year of King Nebuchadnezzar of Babylon, giving a precise cross-synchronism between the Judean and Babylonian royal chronologies.",
+      "context_logic": "This double-dating is the linchpin that lets the lecture tie multiple Jeremiah prophecies, and eventually the Babylonian Chronicles, to a single fixed year.",
+      "source": "Jeremiah 25:1-5",
+      "source_snippet": "in the fourth year of King Jehoiakim... which was the first year of King Nebuchadnezzar of Babylon",
+      "tags": ["Verse", "Unit_13", "Jehoiakim", "Nebuchadnezzar", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Jeremiah characterize his own prophetic career in Jeremiah 25:1–5, and what tone does this summary carry?",
+      "back": "He states he has spoken persistently for twenty-three years (from the thirteenth year of Josiah until that day), calling the people to turn from evil — but they have not listened. The tone is deeply pessimistic: his prophetic mission, as of that year, appears to have failed.",
+      "context_logic": "This self-assessment of failure, dated to the fourth year of Jehoiakim, signals to the lecturer that something significant was happening in that specific year, prompting the investigation of what it was.",
+      "source": "Jeremiah 25:1-5",
+      "source_snippet": "For twenty-three years... I have spoken persistently to you, but you have not listened",
+      "tags": ["Concept", "Unit_13", "Book_of_Jeremiah", "Jehoiakim", "prophetic_career"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does the lecture treat the fact that several Jeremiah prophecies share the same date (fourth year of Jehoiakim) as historically significant?",
+      "back": "Multiple, independent prophecies (Jeremiah 25, 46, 36, 45) are all dated to this single year, suggesting it was a real turning point that prompted Jeremiah to reassess his mission — the puzzle the lecture sets out to solve using external evidence.",
+      "context_logic": "The repetition of the date across otherwise unrelated prophecies is the internal biblical clue that something historically decisive happened in that year — later identified as the Battle of Carchemish.",
+      "source": "Jeremiah 25:1-5",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_13", "Jehoiakim", "Book_of_Jeremiah", "historical_reconstruction"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Jeremiah 46:2 say happened to Pharaoh's army, and where?",
+      "back": "Pharaoh's army, stationed by the Euphrates at Carchemish, was defeated there by King Nebuchadnezzar of Babylon — in the fourth year of King Jehoiakim.",
+      "context_logic": "Locates the same fourth-year date at a specific place (Carchemish) and event (a Babylonian victory over Egypt), giving the lecture's chronological puzzle a geographic and military anchor.",
+      "source": "Jeremiah 46:2",
+      "source_snippet": "which King Nebuchadnezzar of Babylon defeated in the fourth year of King Jehoiakim",
+      "tags": ["Verse", "Unit_13", "Battle_of_Carchemish", "Nebuchadnezzar", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Jeremiah 46:2 anchor its prophecy to a datable historical event outside the Bible?",
+      "back": "By naming Carchemish, Nebuchadnezzar, and the fourth year of Jehoiakim together, the verse ties directly to the Battle of Carchemish (605 BCE), a battle also independently documented in the Babylonian Chronicles.",
+      "context_logic": "This is the verse-to-external-event link that lets the lecturer later cross-check Jeremiah's dating against the Babylonian Chronicles' account of Carchemish.",
+      "source": "Jeremiah 46:2",
+      "source_snippet": "",
+      "tags": ["Verse-Text Relation", "Unit_13", "Battle_of_Carchemish", "Babylonian_Chronicles", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Context",
+      "front": "Why is it notable that Pharaoh's army in Jeremiah 46:2 was fighting at the Euphrates, near Carchemish?",
+      "back": "The Euphrates is far beyond Egypt's own borders, deep in Mesopotamian territory — showing Egypt was campaigning offensively far from home when Nebuchadnezzar struck it, underscoring the scale of the confrontation between the two powers.",
+      "context_logic": "Highlights how far the Egypt–Babylon rivalry extended geographically, setting up the broader Assyria/Babylon/Egypt power struggle discussed later.",
+      "source": "Jeremiah 46:2",
+      "source_snippet": "which was by the river Euphrates at Carchemish",
+      "tags": ["Context", "Unit_13", "Battle_of_Carchemish", "Egypt", "Nebuchadnezzar"]
+    },
+    {
+      "type": "Concept",
+      "front": "In Jeremiah 36, what does God command Jeremiah to do in the fourth year of Jehoiakim, and why?",
+      "back": "To take a scroll and write down all the words spoken against Israel, Judah, and the nations since the days of Josiah, in the hope that the house of Judah, hearing of the disasters intended for them, would turn from evil and be forgiven.",
+      "context_logic": "This scroll is essentially an early edition of the book of Jeremiah — a summation project undertaken in the same pivotal fourth year, reinforcing the sense that the year marked a moment of reckoning.",
+      "source": "Jeremiah 36",
+      "source_snippet": "Take a scroll and write on it all the words that I have spoken to you against Israel and Judah",
+      "tags": ["Concept", "Unit_13", "Book_of_Jeremiah", "Baruch", "Jehoiakim"]
+    },
+    {
+      "type": "Concept",
+      "front": "Who is Baruch son of Neriah, and what role does Jeremiah assign him in Jeremiah 36?",
+      "back": "Baruch is Jeremiah's scribe and confidant. Jeremiah dictates the scroll to him and instructs him to read it aloud in the Temple on a fasting day, when the people gather.",
+      "context_logic": "Baruch becomes the operative figure through whom the scroll's message actually reaches the public and the court, driving the rest of the chapter's drama.",
+      "source": "Jeremiah 36",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_13", "Baruch", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Context",
+      "front": "What tone does the fourth-year scroll-writing project in Jeremiah 36 share with Jeremiah 25:1-5?",
+      "back": "Both share an atmosphere of summation and self-assessment: Jeremiah is compiling everything he has prophesied since the start of his career, mirroring the retrospective, pessimistic tone of the twenty-three-year summary in Jeremiah 25.",
+      "context_logic": "Reinforces that the fourth year of Jehoiakim was treated by Jeremiah himself as a moment demanding reckoning and reassessment, strengthening the case that something major had just happened.",
+      "source": "Jeremiah 25:1-5; Jeremiah 36",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_13", "Book_of_Jeremiah", "Jehoiakim", "prophetic_career"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does the personal oracle to Baruch in Jeremiah 45 say in response to his complaint of sorrow and weariness?",
+      "back": "God tells Baruch not to seek great things for himself, since disaster is coming upon all flesh; but Baruch's own life will be spared as \"a prize of war\" wherever he goes.",
+      "context_logic": "A rare personal, emotional oracle addressed to a secondary figure rather than the nation — showing the human cost and anxiety surrounding the political crisis of that year.",
+      "source": "Jeremiah 45",
+      "source_snippet": "do you seek great things for yourself? Do not seek them... I will give you your life as a prize of war",
+      "tags": ["Verse", "Unit_13", "Baruch", "Book_of_Jeremiah", "Jehoiakim"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does Jeremiah 45's oracle to Baruch matter for reconstructing the mood of the fourth year of Jehoiakim?",
+      "back": "It reveals Baruch's own despair (\"Woe is me... I find no rest\") in the same year as the other fourth-year prophecies, evidencing that this was a year of acute anxiety even among Jeremiah's closest associates, not just a literary dating coincidence.",
+      "context_logic": "Personal, incidental details like Baruch's emotional state corroborate that the fourth year was a genuine historical crisis point, not merely a narrative device.",
+      "source": "Jeremiah 45",
+      "source_snippet": "Woe is me, for the Lord has added sorrow to my pain",
+      "tags": ["Context", "Unit_13", "Baruch", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the significance of God's warning to Baruch in Jeremiah 45 that He is \"breaking down what I have built and plucking up what I have planted\"?",
+      "back": "It signals impending national catastrophe — the reversal of the covenantal promises of building and planting the land — reinforcing that the crisis of that year was understood as existential for the whole nation, not only political.",
+      "context_logic": "Ties the personal oracle to the same nationwide theme of destruction found in the other fourth-year prophecies (Jeremiah 25, 46, 36).",
+      "source": "Jeremiah 45",
+      "source_snippet": "I am going to break down what I have built and pluck up what I have planted",
+      "tags": ["Concept", "Unit_13", "Book_of_Jeremiah", "Baruch"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Jeremiah 36:9–10 report happening in the fifth year of Jehoiakim, in the ninth month?",
+      "back": "A fast was proclaimed before the Lord by all the people in Jerusalem and those who had come from the towns of Judah, and Baruch read Jeremiah's scroll aloud in the Temple, in the hearing of all the people.",
+      "context_logic": "This is the event whose timing (an unscheduled fast, the ninth month) the lecture treats as a puzzle to be solved via the Babylonian Chronicles.",
+      "source": "Jeremiah 36:9-10",
+      "source_snippet": "in the ninth month, a fast was proclaimed before the Lord",
+      "tags": ["Verse", "Unit_13", "Baruch", "Book_of_Jeremiah", "Jehoiakim"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why does the lecture treat the fast in Jehoiakim's fifth year (Jeremiah 36:9–10) as a historical puzzle requiring outside evidence?",
+      "back": "The fast appears unscheduled and unexplained within the biblical text itself — nothing in Jeremiah states directly why the people fasted that particular month, prompting the search for an external cause.",
+      "context_logic": "This is the pivot from close reading of Jeremiah to the comparative method: an internal biblical gap that only the Babylonian Chronicles can fill.",
+      "source": "Jeremiah 36:9-10",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_13", "historical_reconstruction", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Concept",
+      "front": "How do the officials in the Jeremiah 36 narrative react upon first hearing Baruch read the scroll, and what do they do?",
+      "back": "They are gripped by fear, turn to one another in alarm, and insist the matter must be reported to the king; they also warn Baruch and Jeremiah to go into hiding.",
+      "context_logic": "Their sudden alarm is puzzling given their earlier hostility toward Jeremiah, and becomes a key data point the lecture later explains via the Babylonian Chronicles.",
+      "source": "",
+      "source_snippet": "we certainly must report all these words to the king",
+      "tags": ["Concept", "Unit_13", "Book_of_Jeremiah", "Baruch"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What contrast does the lecture draw between the officials' reaction to the scroll and their earlier treatment of Jeremiah?",
+      "back": "Only a few years earlier, these same officials had been hostile to Jeremiah and punished him harshly for his prophecies about the Babylonian threat; now they react with fear and urge him and Baruch to hide, implying their attitude had shifted.",
+      "context_logic": "This behavioral shift is itself evidence of a changed political reality between the two periods — precisely the kind of shift the Babylonian Chronicles help explain.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_13", "Book_of_Jeremiah", "Baruch", "Jehoiakim"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does King Jehoiakim react when the scroll is read to him, and what does he do to it?",
+      "back": "As Jehudi reads three or four columns at a time, the king cuts them off with a penknife and throws them into the brazier fire, until the entire scroll is consumed — showing neither alarm nor grief.",
+      "context_logic": "The king's cold, deliberate destruction of the scroll, column by column, dramatizes his rejection of Jeremiah's message despite mounting political danger.",
+      "source": "",
+      "source_snippet": "the king would cut them off with a penknife and throw them into the fire in the brazier",
+      "tags": ["Concept", "Unit_13", "Jehoiakim", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the contrast between the officials' response and King Jehoiakim's response to hearing the scroll read aloud?",
+      "back": "Some officials (Elnathan, Delaiah, Gemariah) urge the king not to burn it, and none present tear their garments in alarm as one might expect — yet the king remains unmoved and orders Baruch and Jeremiah arrested (though they are hidden by God).",
+      "context_logic": "This contrast between official concern and royal defiance is central to the chapter's drama and foreshadows the disastrous outcome of Jehoiakim's policy.",
+      "source": "",
+      "source_snippet": "neither the king nor any of his servants who heard all these words was alarmed",
+      "tags": ["Contrast", "Unit_13", "Jehoiakim", "Book_of_Jeremiah", "Baruch"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Jeremiah do after King Jehoiakim burns the first scroll?",
+      "back": "Jeremiah dictates a second, expanded scroll to Baruch containing all the words of the first plus many additional words, including a specific oracle against Jehoiakim.",
+      "context_logic": "The king's attempt to destroy the prophetic message backfires — it results in an even larger written record, ironically increasing rather than erasing Jeremiah's testimony.",
+      "source": "Jeremiah 36",
+      "source_snippet": "many similar words were added to them",
+      "tags": ["Concept", "Unit_13", "Jehoiakim", "Book_of_Jeremiah", "Baruch"]
+    },
+    {
+      "type": "Concept",
+      "front": "What specific punishment does the oracle against Jehoiakim (in the second scroll) pronounce?",
+      "back": "That he will have no one to sit on the throne of David after him, and his dead body will be cast out, exposed to heat by day and frost by night.",
+      "context_logic": "A direct royal curse tied to the very act of burning the scroll — presented as poetic justice for rejecting the prophetic warning.",
+      "source": "Jeremiah 36",
+      "source_snippet": "he shall have no one to sit upon the throne of David, and his dead body shall be cast out",
+      "tags": ["Concept", "Unit_13", "Jehoiakim", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why does the king's burning of the scroll, according to the second-scroll oracle, particularly anger God?",
+      "back": "Because the king dared to burn a scroll that predicted, accurately, that the king of Babylon would come and destroy the land and cut off its people and animals — rejecting a true warning rather than a false one.",
+      "context_logic": "Frames the destruction of the scroll not as mere defiance but as rejection of an accurate political warning, which the Babylonian Chronicles later confirm.",
+      "source": "Jeremiah 36",
+      "source_snippet": "why have you written in it that the king of Babylon will certainly come and destroy this land",
+      "tags": ["Argument", "Unit_13", "Jehoiakim", "Book_of_Jeremiah", "Babylonian_Chronicles"]
+    },
+    {
+      "type": "Concept",
+      "front": "What two puzzles from Jeremiah 36 does the lecture say can only be resolved using the Babylonian Chronicles?",
+      "back": "(1) Why an unscheduled fast was proclaimed in Jehoiakim's fifth year, and (2) why the reading of Jeremiah's prophecies suddenly provoked fear among officials who had previously been hostile to him.",
+      "context_logic": "These two puzzles are the concrete motivating questions that the rest of the lecture answers using the Chronicles.",
+      "source": "Jeremiah 36:9-10",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_13", "historical_reconstruction", "Babylonian_Chronicles", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Context",
+      "front": "What are the Babylonian Chronicles, and what kind of information do they typically record?",
+      "back": "Royal records describing, concisely and matter-of-factly, the Babylonian king's actions year by year — each year in a few lines or a short paragraph covering military campaigns, temple restorations, and occasionally economic data such as market prices.",
+      "context_logic": "Establishes the nature of the primary source that will be used to corroborate and date the events described in Jeremiah.",
+      "source": "Babylonian Chronicles",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_13", "Babylonian_Chronicles", "historical_reconstruction"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why are the Babylonian Chronicles well-suited to clarifying puzzles in the last years of the kingdom of Judah?",
+      "back": "As concise, year-by-year royal records of military campaigns and other events, they provide an independent, datable external framework against which the internal (and sometimes cryptic) chronology of Jeremiah's prophecies can be checked.",
+      "context_logic": "Justifies the comparative method: an external administrative record complements and disambiguates gaps in the biblical narrative.",
+      "source": "Babylonian Chronicles",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_13", "Babylonian_Chronicles", "historical_reconstruction"]
+    },
+    {
+      "type": "Context",
+      "front": "What was the geopolitical situation in the Fertile Crescent when Jeremiah began his prophetic career, roughly twenty years before the fourth-year prophecies?",
+      "back": "Assyria was still the dominant power, having destroyed the kingdom of Israel about a century earlier and threatened Judah too, while Babylon was a rising new power challenging Assyrian dominance.",
+      "context_logic": "Establishes the backdrop against which Judah's later diplomatic dilemma (Egypt vs. Babylon) must be understood.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_13", "Babylonian_Chronicles", "historical_reconstruction"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why did Egypt align itself with Assyria as Babylon grew stronger?",
+      "back": "Egypt viewed the rising power of Babylon as a rival, so it allied with the weakening Assyrian Empire against their common Babylonian threat.",
+      "context_logic": "This Egypt–Assyria alliance against Babylon is the geopolitical context for the Battle of Carchemish, where Egypt fought on the (defeated) Assyrian side.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_13", "Battle_of_Carchemish", "historical_reconstruction"]
+    },
+    {
+      "type": "Context",
+      "front": "Why was Judah's geographic position between Mesopotamia and Egypt diplomatically dangerous?",
+      "back": "Lying in the Fertile Crescent between the two major regional powers, Judah was forced into a narrow diplomatic corridor: aligning with the rising Babylonian power necessarily meant opposing Egypt, and vice versa.",
+      "context_logic": "This structural squeeze explains why Jehoiakim's foreign-policy choice (Egypt vs. Babylon) had existential stakes for the kingdom.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_13", "Jehoiakim", "historical_reconstruction"]
+    },
+    {
+      "type": "Context",
+      "front": "How did King Jehoiakim come to the throne, and what does this explain about his foreign policy?",
+      "back": "The Egyptians placed Jehoiakim on the throne in Jerusalem and acted as his political patrons, which explains why he chose an anti-Babylon, pro-Egypt policy — it amounted to loyalty to the power that had installed him.",
+      "context_logic": "Jehoiakim's dependence on Egypt for his own kingship explains his otherwise risky rebellion against the rising power of Babylon.",
+      "source": "",
+      "source_snippet": "it is the Egyptians who place him on the throne in Jerusalem and function as his political patrons",
+      "tags": ["Context", "Unit_13", "Jehoiakim", "Egypt"]
+    },
+    {
+      "type": "Argument",
+      "front": "What warning did Jeremiah repeatedly give Jehoiakim and his officials, and how was it received?",
+      "back": "Jeremiah warned that reliance on Egypt and rebellion against Babylon was dangerous and would lead to destruction, urging submission to Babylon instead — but he was ignored and punished severely, accused of demoralizing the people during a tense political and military period.",
+      "context_logic": "Jeremiah's political warning is the prophetic claim that the Babylonian Chronicles will later be shown to vindicate.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_13", "Jehoiakim", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Context",
+      "front": "According to the Babylonian Chronicles, what happened near Carchemish in the third year of Jehoiakim (606 BCE)?",
+      "back": "The Egyptian army, stationed at Carchemish, crossed the Euphrates and attacked the army of Akkad (Babylon), pushing it back so that it withdrew — though the outcome remained ambiguous.",
+      "context_logic": "This inconclusive Egyptian advance a year earlier likely explains Jehoiakim's confidence in his anti-Babylon policy, since it seemed Assyria and Egypt might yet prevail.",
+      "source": "Babylonian Chronicles",
+      "source_snippet": "the army of Egypt... crossed the Euphrates and marched against the army of Akkad, pushing it back",
+      "tags": ["Context", "Unit_13", "Babylonian_Chronicles", "Jehoiakim", "Battle_of_Carchemish"]
+    },
+    {
+      "type": "Concept",
+      "front": "What changed in the fourth year of Jehoiakim, according to the Babylonian Chronicles' account leading up to Carchemish?",
+      "back": "Babylonian king Nabopolassar appointed his son, Crown Prince Nebuchadnezzar, to command the army; Nebuchadnezzar then led the Babylonian forces to Carchemish, which had become a temporary Assyrian capital after earlier defeats.",
+      "context_logic": "This command change marks the immediate prelude to the decisive Babylonian victory that would confirm Jeremiah's warnings.",
+      "source": "Babylonian Chronicles",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_13", "Nebuchadnezzar", "Babylonian_Chronicles", "Battle_of_Carchemish"]
+    },
+    {
+      "type": "Context",
+      "front": "Why might Jehoiakim have felt confident in his anti-Babylon policy just before the Battle of Carchemish?",
+      "back": "The prior year's inconclusive fighting near Carchemish, in which Egypt pushed Babylon back, may have made it plausible that Assyria (still holding parts of Mesopotamia) would recover and prevail together with Egypt.",
+      "context_logic": "Explains, from Jehoiakim's perspective at the time, why rebelling against Babylon did not yet look reckless — setting up the dramatic reversal at Carchemish.",
+      "source": "Babylonian Chronicles",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_13", "Jehoiakim", "Battle_of_Carchemish"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "What does the Babylonian Chronicle's account of the Battle of Carchemish (605 BCE) say happened to the Egyptian army?",
+      "back": "Nebuchadnezzar crossed the Euphrates to meet the Egyptian army at Carchemish, the Egyptians retreated, and he inflicted a total defeat, then pursued and destroyed the survivors near Hamath — \"a single Egyptian man did not return home.\"",
+      "context_logic": "This verbatim chronicle entry is the primary-source anchor for the same battle referenced in Jeremiah 46:2, allowing the biblical and Mesopotamian accounts to be cross-checked directly.",
+      "source": "Babylonian Chronicles; Jeremiah 46:2",
+      "source_snippet": "a single Egyptian man did not return home",
+      "tags": ["Verse-Text Relation", "Unit_13", "Battle_of_Carchemish", "Babylonian_Chronicles", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the significance of the Babylonian Chronicle stating that at Hamath \"a single Egyptian man did not return home\"?",
+      "back": "It emphasizes the totality of the Egyptian defeat — not a partial retreat but the near-total destruction of the retreating remnant of Egypt's army, underscoring the scale of the Babylonian victory at Carchemish.",
+      "context_logic": "This total-defeat language is what makes Carchemish a genuine turning point rather than one battle among many, matching the finality implied in Jeremiah's fourth-year prophecies.",
+      "source": "Babylonian Chronicles",
+      "source_snippet": "a single Egyptian man did not return home",
+      "tags": ["Concept", "Unit_13", "Battle_of_Carchemish", "Babylonian_Chronicles"]
+    },
+    {
+      "type": "Context",
+      "front": "Why is the Battle of Carchemish considered one of the most significant battles in ancient Near Eastern history?",
+      "back": "It pitted Egypt advancing from the south against Babylon advancing from the east, and its outcome radically reshaped the balance of power in the Fertile Crescent, ending Assyria's existence as an empire and Egypt's ability to threaten Babylon.",
+      "context_logic": "The scale of Carchemish's consequences is what makes it plausible that a single year (Jehoiakim's fourth) could produce such a cluster of urgent, retrospective prophecies in Jeremiah.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_13", "Battle_of_Carchemish", "historical_reconstruction"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why does the lecture judge the Babylonian Chronicle's account of Carchemish to be largely reliable, despite royal inscriptions often exaggerating victories?",
+      "back": "Because corroborating evidence (Assyria's permanent collapse as an empire and Egypt's subsequent retreat from threatening Babylon) matches the chronicle's claim of a decisive, total defeat, rather than contradicting it.",
+      "context_logic": "Models the historian's task of weighing a primary source's plausible bias (self-serving royal propaganda) against independent corroboration before trusting its details.",
+      "source": "Babylonian Chronicles",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_13", "Babylonian_Chronicles", "historical_reconstruction", "Battle_of_Carchemish"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How do the Babylonian Chronicles ultimately vindicate Jeremiah's political warnings surrounding the fourth year of Jehoiakim?",
+      "back": "By confirming that reliance on Egypt collapsed decisively at Carchemish and that Babylon's power was now unchallenged, the Chronicles show that Jeremiah's repeated warnings — that alliance with Egypt and rebellion against Babylon would end in disaster — were definitively confirmed by real events that very year.",
+      "context_logic": "This is the central payoff of the comparative method in this unit: an external administrative record retroactively validates the accuracy of a biblical prophet's political assessment.",
+      "source": "Babylonian Chronicles",
+      "source_snippet": "",
+      "tags": ["Verse-Text Relation", "Unit_13", "Babylonian_Chronicles", "Book_of_Jeremiah", "Jehoiakim"]
+    },
+    {
+      "type": "Context",
+      "front": "What did Jeremiah hope to accomplish by having Baruch read the assembled scroll (chapter 36) aloud in the Temple, now that Carchemish had confirmed his warnings?",
+      "back": "He hoped the people, and especially their leaders, would finally recognize the validity of his twenty-three years of prophecy in light of the recent events, and change course — politically, by submitting to Babylon, and religiously, through repentance.",
+      "context_logic": "Frames the scroll reading as a deliberate act of retrospective vindication, using the newly confirmed accuracy of his warnings to try to persuade the court.",
+      "source": "Jeremiah 36",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_13", "Book_of_Jeremiah", "Baruch", "Jehoiakim"]
+    },
+    {
+      "type": "Argument",
+      "front": "Was Jeremiah's hope that the Temple scroll reading would prompt Jehoiakim to change course fulfilled?",
+      "back": "No. Despite the confirmation of his warnings by real events, Jehoiakim clung to his worldview and intensified his opposition to Jeremiah as Babylonian pressure mounted.",
+      "context_logic": "Shows that even strong empirical vindication did not overcome the king's political commitments, deepening the tragedy that follows.",
+      "source": "Jeremiah 36",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_13", "Jehoiakim", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Context",
+      "front": "According to the Babylonian Chronicle, what did Nebuchadnezzar do in his first year (604 BCE)?",
+      "back": "He marched to Hatti (the region west of the Euphrates), received tribute from the kings of Hatti, then marched to Ashkelon and, in the month of Kislev, captured it, seized its king, plundered it, and turned it into a ruin heap before returning to Babylon in Shebat.",
+      "context_logic": "This campaign, immediately following the Carchemish victory, brings Babylonian power right up to Judah's doorstep and is what the lecture connects to the fear behind the fast in Jehoiakim's fifth year.",
+      "source": "Babylonian Chronicles",
+      "source_snippet": "he marched to Ashkelon, and in the month of Kislev he captured it... turned the city into a ruin heap",
+      "tags": ["Context", "Unit_13", "Nebuchadnezzar", "Babylonian_Chronicles"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why is the destruction of Ashkelon significant for understanding Judah's situation in 604 BCE?",
+      "back": "Ashkelon was a nearby Philistine city that, like Judah, had aligned against Babylon; its violent destruction demonstrated to Jerusalem exactly what fate might await a rebellious vassal city so close to home.",
+      "context_logic": "Ashkelon functions as a concrete, nearby precedent making Babylonian power and its consequences vivid and immediate to Jerusalem's population and court.",
+      "source": "Babylonian Chronicles",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_13", "Babylonian_Chronicles", "Nebuchadnezzar"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the Babylonian Chronicle's dating of Ashkelon's fall to Kislev (the ninth month) resolve the puzzle of the fast in Jeremiah 36:9–10?",
+      "back": "Jeremiah 36:9–10 dates the fast to the ninth month of Jehoiakim's fifth year; the Chronicle independently dates Nebuchadnezzar's capture and destruction of nearby Ashkelon to Kislev, the same ninth month — suggesting the fast was prompted by the terror in Jerusalem at seeing Ashkelon's fate.",
+      "context_logic": "This is presented as a rare case where Babylonian sources corroborate not just the general background but a specific month named in both the Bible and a Mesopotamian source, giving unusually high-resolution historical reconstruction.",
+      "source": "Jeremiah 36:9-10; Babylonian Chronicles",
+      "source_snippet": "in the month of Kislev he captured it",
+      "tags": ["Verse-Text Relation", "Unit_13", "Babylonian_Chronicles", "Book_of_Jeremiah", "historical_reconstruction"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why does the lecture single out the Ashkelon/ninth-month synchronism as an unusually strong example of the comparative method?",
+      "back": "Because it is a rare case where an external source pins down not merely the general historical background of a biblical passage but the very same specific month named in the biblical text, allowing an unusually precise, high-resolution historical reconstruction.",
+      "context_logic": "Serves as the lecture's culminating methodological point: the value of comparative ANE research for historical reconstruction lies precisely in this kind of fine-grained corroboration.",
+      "source": "Jeremiah 36:9-10; Babylonian Chronicles",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_13", "historical_reconstruction", "Babylonian_Chronicles", "comparative_method"]
+    },
+    {
+      "type": "Context",
+      "front": "How does the story of Jehoiakim and Jeremiah ultimately conclude, according to the closing summary of the unit?",
+      "back": "Jehoiakim burns Jeremiah's scroll again and dies during a Babylonian siege of Jerusalem; the rebellion against Babylon fails, and the final chapter of the national tragedy unfolds under Zedekiah, culminating in the total destruction of Jerusalem and exile.",
+      "context_logic": "Closes the narrative arc begun with the fourth-year prophecies, showing that despite growing doubts among some officials, Jehoiakim's policy proved to be a historic and fatal misjudgment.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_13", "Jehoiakim", "Zedekiah", "Book_of_Jeremiah"]
+    },
+    {
+      "type": "Argument",
+      "front": "What final judgment does the lecture offer on Jehoiakim's political choice to ally with Egypt against Babylon?",
+      "back": "It is presented as a historic error rooted in political misconception: despite Jeremiah's repeated warnings and the mounting evidence from events like Carchemish and Ashkelon, Jehoiakim's policy led directly to siege, his own death, failed rebellion, and ultimately the destruction and exile under his successors.",
+      "context_logic": "Summarizes the comparative method's payoff for this unit: the Babylonian Chronicles let us see, in hindsight, exactly how and why Jeremiah's political prophecy was proven right.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_13", "Jehoiakim", "Book_of_Jeremiah", "historical_reconstruction"]
+    }
+  ]
+}

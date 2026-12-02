@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "book": "Exodus–Deuteronomy / Hammurabi; Genesis 16;21",
+    "work": "Unit 07 — Biblical Law Literature in Its Ancient Near Eastern Context, Part II",
+    "chapter": "7.5 Sara and Hagar, Part III",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "07 Biblical Law II",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What historicity argument have some scholars built on the Mesopotamian parallels to the Sarah-Hagar story?",
+      "back": "If the patriarchal narratives find specific parallels in second-millennium-BCE social customs, this would suggest the narratives are historically authentic, reflecting the reality of the patriarchal period as many scholars date it — to that millennium.",
+      "context_logic": "This is the historicity claim that the rest of the lecture (Gordon's Nuzi thesis, then Van Seters's rebuttal) will evaluate and ultimately reject as overreaching.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "historicity", "patriarchal_narratives"]
+    },
+    {
+      "type": "Concept",
+      "front": "What did Cyrus Gordon argue about the relationship between Nuzi's legal texts and the patriarchal narratives?",
+      "back": "Gordon argued that Nuzi's legal texts show extensive parallels to the patriarchal stories — evidence he used to support dating the patriarchal narratives to the second millennium BCE, the period of the Nuzi archive.",
+      "context_logic": "Gordon's thesis is the primary scholarly position the lecture will use Van Seters to challenge.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "Cyrus_Gordon", "Nuzi", "historicity"]
+    },
+    {
+      "type": "Verse",
+      "front": "What Nuzi parallel did Gordon draw to Abraham's statement in Genesis 15:3?",
+      "back": "In Gen 15:3, Abraham says that if God gives him no offspring, his steward will be his heir; Gordon found a similar practice at Nuzi, where slaves were adopted as heirs by childless couples.",
+      "context_logic": "One of Gordon's key examples supporting a specific 2nd-millennium Nuzi background for the patriarchal narratives.",
+      "source": "Genesis 15:3",
+      "source_snippet": "if God gave him no offspring, his steward would be his heir",
+      "tags": ["Verse", "Unit_07", "Cyrus_Gordon", "Nuzi", "Genesis_15"]
+    },
+    {
+      "type": "Verse",
+      "front": "What other patriarchal episodes did Gordon connect to Nuzi legal parallels, besides Abraham's heir-steward statement?",
+      "back": "Gordon connected Esau's sale of his birthright to Jacob (Gen 25:31-35) and the legal relationship between Jacob and Laban to Nuzi legal customs, alongside the Nuzi contract paralleling Sarah's banishment of Hagar.",
+      "context_logic": "Shows Gordon's Nuzi-parallel thesis was not limited to one story but was presented as a broad pattern across the patriarchal narratives.",
+      "source": "Genesis 25:31-35",
+      "source_snippet": "",
+      "tags": ["Verse", "Unit_07", "Cyrus_Gordon", "Nuzi", "Jacob_Esau"]
+    },
+    {
+      "type": "Context",
+      "front": "Which prominent biblical commentator endorsed Gordon's Nuzi-based historicity argument?",
+      "back": "Ephraim Avigdor Speiser, in his influential commentary on Genesis, took the Nuzi parallels (along with Gordon) as proof of the historical authenticity of the patriarchal narratives.",
+      "context_logic": "Speiser's endorsement gave the Gordon thesis mainstream scholarly weight, making Van Seters's later rebuttal more significant.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_07", "Speiser", "historicity"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is John Van Seters's central objection to Gordon's Nuzi-based dating of the patriarchal narratives?",
+      "back": "Van Seters showed that the custom of a barren wife giving her husband a slave-girl cannot date the narratives to the second millennium, because he identified parallels to the same custom in legal texts from much later periods (down to the first millennium BCE).",
+      "context_logic": "Directly undermines Gordon/Speiser's historicity argument by showing the custom persisted long after the supposed 2nd-millennium patriarchal period, so it cannot serve as a dating anchor.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "Van_Seters", "critique", "historicity"]
+    },
+    {
+      "type": "Context",
+      "front": "What later Mesopotamian text does Van Seters cite to show the slave-girl custom persisted into the first millennium BCE?",
+      "back": "A 7th-century BCE Neo-Assyrian marriage contract (regarding the bride Ṣubetu) stipulating that if she does not bear children she must buy a slave-girl in her stead, whose sons will count as her own, and whom she may keep or sell at will.",
+      "context_logic": "This late (7th c. BCE) parallel is Van Seters's key evidence that the custom was not confined to the 2nd millennium, breaking the chain of reasoning from custom-parallel to patriarchal dating.",
+      "source": "Neo-Assyrian marriage contract (Ṣubetu, 7th c. BCE)",
+      "source_snippet": "If she loves the slave-girl she shall keep (her), if she hates her, she shall sell her",
+      "tags": ["Context", "Unit_07", "Van_Seters", "Neo-Assyrian"]
+    },
+    {
+      "type": "Concept",
+      "front": "What conclusion did Van Seters draw about the date of composition of the patriarchal narratives?",
+      "back": "Since the slave-girl custom persisted well beyond the second millennium BCE, Van Seters concluded the patriarchal narratives were likely composed during the first millennium BCE, not reflecting a specifically second-millennium reality.",
+      "context_logic": "Represents a major, later dating of the patriarchal narratives, directly opposed to Gordon/Speiser's 2nd-millennium historicity claim.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "Van_Seters", "historicity"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the lecture's final assessment of using these Mesopotamian legal sources to date the patriarchal narratives?",
+      "back": "The aspiration to draw historical/chronological conclusions from these sources is far-fetched: they supply the social and legal background for the Sarah-Hagar story (from Sarah bringing Hagar into the household to her banishment), but since no single period stands out as most prevalent for the custom, the sources illuminate cultural background without establishing a date.",
+      "context_logic": "The lecture's ultimate methodological verdict: comparative ANE material is valuable for cultural-contextual interpretation but should not be pressed into service as historical/chronological proof — resolving the Gordon vs. Van Seters dispute in favor of caution.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "historicity", "comparative_method"]
+    }
+  ]
+}

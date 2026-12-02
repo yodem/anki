@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "book": "Al-Yahudu tablets / Babylonian exile",
+    "work": "Unit 17 — Al-Yahudu and the Bible",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "17 Al-Yahudu and the Bible::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Argument",
+      "front": "What is the central thesis of this unit about what the Al-Yahudu tablets add to the biblical account of the exile?",
+      "back": "The Al-Yahudu tablets are purely administrative and economic records (debt notes, leases, marriage contracts) with no literary or theological content, so they document a 'slice of daily life' the Bible never shows: Judean exiles as state-dependent sharecroppers (shushanu) integrated into the Babylonian/Persian imperial bureaucracy. Where the Bible narrates exile as a theological crisis and reversal, the tablets show it, on the ground, as an ordinary economic-administrative relationship with the empire.",
+      "context_logic": "This is the unit's overarching frame: everything else (land-for-service, names, Jeremiah, Ezekiel) is a specific instance of the gap between the Bible's theological register and the tablets' administrative register.",
+      "source": "",
+      "tags": ["overview", "Unit_17", "thesis", "Al-Yahudu"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the key similarity and key difference between Jeremiah 29's instructions to the exiles and what the Al-Yahudu tablets actually document?",
+      "back": "Similarity: the tablets show later-generation exiles doing exactly what Jeremiah told them to do — settling permanently, farming land, building an ongoing economic life, rather than waiting for imminent return. Difference: Jeremiah frames this as a matter of choice and obedience ('build houses... plant gardens'), while the tablets reveal it was structurally compelled — a 'land-for-service' arrangement in which the crown granted land in exchange for tax and military obligations, not a freely adopted lifestyle.",
+      "context_logic": "The unit's paradigm case of a biblical text being both confirmed and reframed by external evidence: the behavior matches, but the tablets expose the coercive administrative machinery behind it that the prophetic text doesn't mention.",
+      "source": "Jeremiah 29; Al-Yahudu tablets",
+      "tags": ["overview", "Unit_17", "Jeremiah_29", "land-for-service"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is the central scholarly debate over how to interpret the Judean community's relationship to the Babylonian cuneiform/legal system, and how is it resolved?",
+      "back": "Earlier scholarship read the Judeans' use of cuneiform documents as excited, voluntary adoption of Babylonian legal culture ('them meeting the system'). Waerzeggers's review of the Pearce–Wunsch volume, and Holtz's own analysis (none of the scribes bear Judean names; the community had to submit to an externally staffed bureaucracy), argue the reverse: 'it's the system meeting them' — the archive served government administrative control, not communal self-expression.",
+      "context_logic": "This is the unit's central historiographical debate; naming the shift (from voluntaristic to imposed reading) and its evidentiary basis (scribal names, shared scribes across sites) is exam-critical.",
+      "source": "",
+      "tags": ["overview", "Unit_17", "government_purpose", "scholarly_debate"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the tablets' term 'shushanu' correct a plausible misreading of the biblical exile narrative?",
+      "back": "Relying on the Bible alone, one might assume the deported Judeans became slaves; the biblical text is itself ambiguous ('blurry') on their legal status. The tablets supply a specific term, shushanu, denoting state-dependent sharecroppers under a land-for-service obligation — explicitly not slavery — giving the exile a concrete legal-economic definition the Bible never provides.",
+      "context_logic": "A textbook case of external documentary evidence resolving (not just supplementing) an ambiguity internal to the biblical text.",
+      "source": "Al-Yahudu tablets",
+      "tags": ["overview", "Unit_17", "shushanu", "status"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why can the Al-Yahudu tablets not, by themselves, prove anything about Judean religious identity or belief — and what closes that gap?",
+      "back": "The tablets are purely administrative: they show no worship, no temple to Israel's God, no literary or theological content, and a Yahwistic name alone (e.g., 'Niryama') doesn't prove allegiance — it could be as formally 'neutral' as the modern scholar Isidore Twersky's name ('gift of Isis'). It is only the Hebrew Bible's explicit theological discourse (Ezekiel, Second Isaiah) that licenses reading the community's names, land, and status as matters of identity at all — the two corpora are complementary, not redundant.",
+      "context_logic": "This is the unit's core methodological payoff, later summarized as 'dancing at two weddings': each corpus supplies exactly what the other lacks, and neither alone can carry the interpretive weight.",
+      "source": "",
+      "tags": ["overview", "Unit_17", "methodology", "complementary_corpora"]
+    },
+    {
+      "type": "Argument",
+      "front": "How does Kopilovitz connect Ezekiel 36:20 to material evidence from the tablets, and what does this comparison actually establish?",
+      "back": "Ezekiel 36:20 frames the exile as a problem of God's reputation among the nations: outsiders say 'these are the people of the LORD, yet they had to go out of His land.' Kopilovitz notes that non-Judean scribes at Al-Yahudu, who bear no Yahwistic names themselves, still correctly mark the divine element in Judean names with the cuneiform 'dingir' sign — independent, non-biblical proof that outsiders recognized these exiles as 'the people of God,' paralleling Ezekiel's claim from an entirely different kind of source.",
+      "context_logic": "A rare case in the unit where an administrative/scribal detail and a prophetic theological claim independently corroborate each other, modeling responsible (not superficial) comparison.",
+      "source": "Ezekiel 36:20; Al-Yahudu tablets",
+      "tags": ["overview", "Unit_17", "Ezekiel", "dingir"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What contrast between the Judean and Philistine deportee communities does the unit highlight, and why does it matter?",
+      "back": "Both peoples were deported and resettled under the same land-for-service system, with parallel settlements ('Al-Yahudu'/'city of Judah' alongside 'Little Gaza' and 'Little Ashkelon'). Yet only the Judean community persisted as a recognizable, organized group that eventually rebuilt; the Philistine community disappears from the record and is known only from the Bible afterward. The unit treats this as an open historical puzzle: displacement and imperial administration alone don't explain communal survival.",
+      "context_logic": "This comparison shows the land-for-service system was a general imperial policy, not a Judean-specific arrangement, which sharpens the real question: what let the Judean case 'stick' when a structurally identical case (Philistines) did not.",
+      "source": "Al-Yahudu tablets",
+      "tags": ["overview", "Unit_17", "Philistines", "comparative_method"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What tension exists between Second Isaiah's rhetoric about Yahwistic naming and what the Al-Yahudu archive shows about actual naming practice?",
+      "back": "Second Isaiah (44:5) anticipates a future where people explicitly declare allegiance by adopting an Israelite name, implying anxiety that many exiles were not doing so. The archive confirms this concretely: Holtz's own research subject, a Yahwistic-named Judean, named his own daughter after a foreign goddess. But per Heschel's dictum that prophets speak 'one octave too high,' the prophet's alarm is likely a minority, ideologically-driven view, not a description of how ordinary exiles actually felt about mixed naming, which appears to have been unremarkable.",
+      "context_logic": "Models how to weigh a prophetic literary voice (rhetorically charged, unrepresentative) against archival evidence (mundane, likely typical) rather than treating them as equally descriptive sources.",
+      "source": "Isaiah 44:5; Al-Yahudu tablets",
+      "tags": ["overview", "Unit_17", "Second_Isaiah", "Yahwistic_names"]
+    },
+    {
+      "type": "Argument",
+      "front": "How does Murashu-archive evidence about land tenure sharpen the reading of Isaiah 60's promise that 'the righteous will possess the land forever'?",
+      "back": "Under both Babylonian and Persian rule, land-for-service plots were inalienable state grants: the Murashu archive shows original grantees sometimes had to lease back their own land because they couldn't pay their tax burden, trapping them in an inescapable cycle of imperial tenancy. Read against that backdrop, Isaiah's promise of possessing the land 'forever' is not generic comfort but a pointed theological response to a specific, documented economic bondage — real freedom from perpetual tenancy under empire.",
+      "context_logic": "A model exam example of using non-biblical economic data to recover the concrete historical stakes of a biblical promise that might otherwise be read as vague theological language.",
+      "source": "Isaiah 60; Murashu archive",
+      "tags": ["overview", "Unit_17", "Isaiah_60", "land-for-service"]
+    },
+    {
+      "type": "Concept",
+      "front": "What real historical situation, documented in both Ezra 1 and the Al-Yahudu tablets, complicates the simple biblical narrative of 'the exile' ending with 'the return'?",
+      "back": "Ezra 1 itself acknowledges that some exiles stayed in Babylon while others returned to Judah; many Al-Yahudu texts postdate Cyrus's edict, showing an ongoing Babylonian branch of the community continuing its economic life there. Crucially, both branches — those who 'returned' and those who stayed — remained minority subjects of the same Persian imperial authority, so 'return' did not mean political independence for either group.",
+      "context_logic": "Exam-relevant corrective to a common oversimplification: the exile did not have a clean end point, and the tablets show what the biblical text itself only briefly acknowledges — a permanently bifurcated community.",
+      "source": "Ezra 1; Al-Yahudu tablets",
+      "tags": ["overview", "Unit_17", "Ezra_1", "bifurcation"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the key limits of the Al-Yahudu evidence that a student must keep straight for exam purposes?",
+      "back": "The tablets never mention any named biblical figure or the place-name 'Al-Yahudu' anywhere in the Bible; they show no evidence of worship, temple, or Hebrew literary/scribal activity; and they contain no evidence that this specific community ever returned to Israel. These silences do not disprove biblical claims about the exile — they simply reflect that an administrative archive is not where such evidence would be expected to appear.",
+      "context_logic": "A dedicated 'what the tablets can't tell you' card, guarding against overclaiming the archive's evidentiary reach — a frequent exam trap.",
+      "source": "Al-Yahudu tablets",
+      "tags": ["overview", "Unit_17", "methodology", "limits_of_evidence"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is Holtz's capstone methodological principle for comparative biblical/Ancient Near East study, and how does he name it?",
+      "back": "Fidelity to both corpora requires reading each fully on its own terms — the Bible's own internal limits and problems, and the cuneiform material's own archival genre and documentary context — before bringing them into comparison. He calls this 'dancing at two weddings' (a Hebrew idiom for being in two places at once), and stresses that returning to the primary text, rather than resting on a first-glance parallel, always yields richer connections.",
+      "context_logic": "The unit's explicit takeaway about method itself, distilling every comparative move made across the conversation (Jeremiah, Ezekiel, Second Isaiah, Isaiah 60) into one transferable principle.",
+      "source": "",
+      "tags": ["overview", "Unit_17", "comparative_method", "methodology"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does Holtz caution against reading later rabbinic practice (e.g., prohibitions on foreign oaths or expectations about Sabbath) back into the 6th-century BCE Al-Yahudu community?",
+      "back": "Cuneiform court records show Judeans of this period taking oaths by foreign deities or the king — practices later rabbinic law strictly forbids — and the tablets give no way to determine which day transactions occurred on, so nothing can be concluded about Sabbath observance. Holtz frames rabbinic law itself as 'the last gasp' of the millennia-long cuneiform legal tradition (the influence runs Babylonian-to-rabbinic, not the reverse), making it doubly anachronistic to project later halakhic norms onto this earlier exilic community.",
+      "context_logic": "A key exam-focus card on anachronism: the direction of legal-historical influence, and the danger of assuming later Jewish practice describes 6th-century BCE reality.",
+      "source": "Al-Yahudu tablets",
+      "tags": ["overview", "Unit_17", "anachronism", "rabbinic_law"]
+    }
+  ]
+}

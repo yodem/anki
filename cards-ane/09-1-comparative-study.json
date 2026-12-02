@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "book": "Proverbs / Instruction of Amenemope",
+    "work": "Unit 09 — Biblical Wisdom in ANE Context",
+    "chapter": "9.1 Biblical Wisdom Literature and Comparative Study",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "09 Biblical Wisdom in ANE Context",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What topics does biblical 'practical wisdom' (as represented in Proverbs) address?",
+      "back": "Daily-life concerns: proper social behavior, desirable and undesirable personal traits, and the right use of money and property.",
+      "context_logic": "Defines one of the two main types of biblical wisdom literature, setting up the comparison with Egyptian practical-wisdom instructions in later lectures.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Practical_Wisdom", "Wisdom_Literature"]
+    },
+    {
+      "type": "Verse",
+      "front": "What point about diligence does Proverbs 10:5 make?",
+      "back": "\"He who gathers in summer is a prudent son, but he who sleeps in harvest is a son who brings shame\" — praises timely diligence and shames laziness at the critical moment.",
+      "context_logic": "A concrete example of practical wisdom's concern with proper conduct and social standing.",
+      "source": "Proverbs 10:5",
+      "source_snippet": "he who sleeps in harvest is a son who brings shame",
+      "tags": ["Verse", "Unit_09", "Practical_Wisdom", "Proverbs"]
+    },
+    {
+      "type": "Verse",
+      "front": "What value does Proverbs 15:17 place above material wealth?",
+      "back": "\"Better is a dinner of herbs where love is than a fatted ox and hatred with it\" — good relationships are valued above material abundance.",
+      "context_logic": "Illustrates practical wisdom's concern with proper social behavior and priorities, part of the genre this unit compares to Egyptian instructions.",
+      "source": "Proverbs 15:17",
+      "source_snippet": "a dinner of herbs where love is than a fatted ox and hatred with it",
+      "tags": ["Verse", "Unit_09", "Practical_Wisdom", "Proverbs"]
+    },
+    {
+      "type": "Verse",
+      "front": "What severe consequence does Proverbs 20:20 attach to cursing one's parents?",
+      "back": "\"One who curses his father or mother, his lamp will be put out in utter darkness\" — a stark warning tied to filial respect, a core practical-wisdom value.",
+      "context_logic": "Another example of the practical-wisdom genre's concern with family conduct and desirable/undesirable traits.",
+      "source": "Proverbs 20:20",
+      "source_snippet": "his lamp will be put out in utter darkness",
+      "tags": ["Verse", "Unit_09", "Practical_Wisdom", "Proverbs"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is 'contemplative wisdom' and which biblical books best represent it?",
+      "back": "Wisdom literature dealing with philosophical issues such as the problem of evil (theodicy) and the meaning of life, best represented by Job and Qohelet (Ecclesiastes).",
+      "context_logic": "Distinguishes contemplative wisdom from practical wisdom (Proverbs), the genre distinction framing this unit's comparative focus.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Contemplative_Wisdom", "Wisdom_Literature"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the Hebrew terms for 'wisdom' and 'the wise' used for this sapiential tradition?",
+      "back": "ḥokmāh (חכמה) means \"wisdom\"; ḥăkamim (חכמים), \"the wise,\" designates those who transmit this tradition.",
+      "context_logic": "Establishes the native terminology for the literary tradition (Proverbs, Job, Qohelet) that scholars treat as a coherent sapiential corpus.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Wisdom_Literature", "Hebrew_Terminology"]
+    },
+    {
+      "type": "Context",
+      "front": "What do scholars believe about the relationship between Proverbs, Job, and Qohelet?",
+      "back": "Scholars believe these three books reflect a specific, shared sapiential literary tradition (ḥokmāh) rather than being unrelated compositions.",
+      "context_logic": "Frames the scholarly consensus underlying the unit's treatment of 'wisdom literature' as a distinct biblical genre.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_09", "Wisdom_Literature"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why is biblical wisdom literature especially prone to external, foreign influence compared to other biblical genres?",
+      "back": "Unlike genres addressed to Israel as a collective, wisdom literature tends to address individuals: its values (proverbs) and philosophical concerns (Job, Qohelet) are universal and pan-human rather than nationally specific, making it more open to cross-cultural contact.",
+      "context_logic": "Explains the structural reason wisdom literature is fertile ground for ANE comparative study, motivating the unit's focus on Egyptian parallels.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Wisdom_Literature", "Comparative_Method"]
+    },
+    {
+      "type": "Verse",
+      "front": "How does Proverbs 30:1 show the Bible's own acknowledgment of wisdom's foreign contacts?",
+      "back": "Proverbs quotes the words of a non-Israelite sage, explicitly incorporating foreign wisdom material into the biblical text.",
+      "context_logic": "Direct biblical evidence that Proverbs itself acknowledges contact with non-Israelite wisdom traditions.",
+      "source": "Proverbs 30:1",
+      "source_snippet": "",
+      "tags": ["Verse", "Unit_09", "Wisdom_Literature", "Foreign_Influence"]
+    },
+    {
+      "type": "Context",
+      "front": "How does the presentation of Job and his friends reflect wisdom literature's international character?",
+      "back": "Job and his friends are presented as foreigners, reinforcing the pan-human, cross-cultural framing of contemplative wisdom in the Bible.",
+      "context_logic": "A second internal biblical signal (alongside Prov 30:1 and Solomon's international wisdom) of wisdom literature's openness to foreign contact.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_09", "Contemplative_Wisdom", "Foreign_Influence"]
+    },
+    {
+      "type": "Verse",
+      "front": "How does 1 Kings 4:9–12 place Solomon's wisdom in an international context?",
+      "back": "\"Solomon's wisdom surpassed the wisdom of all the people of the east and all the wisdom of Egypt. He was wiser than all other humans... and his fame spread upon all the surrounding nations\" — even the wisest biblical figure is measured against, and situated within, foreign wisdom traditions.",
+      "context_logic": "Shows the Bible itself framing wisdom as an international phenomenon, explicitly naming Egypt as a point of comparison — the very comparison this unit pursues.",
+      "source": "1 Kings 4:9–12",
+      "source_snippet": "Solomon's wisdom surpassed the wisdom of all the people of the east and all the wisdom of Egypt",
+      "tags": ["Verse", "Unit_09", "Solomon", "Egyptian_Wisdom"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does the cosmopolitan, universal character of wisdom literature make it especially suited to comparative ANE study?",
+      "back": "Because wisdom addresses pan-human concerns rather than nationally specific ones, it readily crosses cultural boundaries; this unit's comparative approach focuses especially on the relationship between biblical and Egyptian wisdom traditions.",
+      "context_logic": "Sets the agenda for the rest of the unit, which will trace specific comparative parallels between Proverbs and Egyptian instruction literature.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Comparative_Method", "Egyptian_Wisdom"]
+    }
+  ]
+}

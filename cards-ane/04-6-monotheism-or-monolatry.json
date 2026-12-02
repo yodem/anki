@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "book": "Genesis / Kaufmann",
+    "work": "Unit 04 — The Creating God — Theology",
+    "chapter": "4.6 The Limits of Israelite Monotheism: Monotheism or Monolatry?",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "04 The Creating God — Theology",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What did Julius Wellhausen mean by calling early Israelite religion 'monolatry'?",
+      "back": "Monolatry ('single worship') is belief that acknowledges the existence of multiple gods but insists on the exclusive worship and supremacy of one of them above all others — distinct from monotheism, which denies the very existence of other gods.",
+      "context_logic": "Provides the precise technical term that eighteenth/nineteenth-century scholarship coined to describe biblical texts (like those in 4.5) that acknowledge other gods while still elevating Yahweh — an alternative to Kaufmann's absolute monotheism.",
+      "source": "",
+      "source_snippet": "monolatry\" — \"single worship\" — a belief that acknowledges multiple gods but claims the supremacy of one",
+      "tags": ["Concept", "Unit_04", "Wellhausen", "monolatry"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is 'henotheism,' and how does it relate to monolatry?",
+      "back": "Henotheism is a closely related term used by some scholars for the same phenomenon Wellhausen called monolatry: worship devoted to one supreme god while not denying the existence of other, lesser gods.",
+      "context_logic": "Clarifies overlapping terminology in the scholarly debate over how to classify early Israelite religion between polytheism and full monotheism.",
+      "source": "",
+      "source_snippet": "others used the related term \"henotheism\"",
+      "tags": ["Concept", "Unit_04", "henotheism", "terminology"]
+    },
+    {
+      "type": "Argument",
+      "front": "According to the evolutionary model many scholars hold, when did Israelite religion move from monolatry to full monotheism, and what textual evidence supports this?",
+      "back": "Many scholars date the shift to roughly the seventh or sixth century BCE, based on the appearance of distinctly monotheistic statements — flatly denying that other gods exist — in later prophetic books such as Jeremiah, e.g., Jeremiah 16:19-20, which mocks nations' ancestral gods as 'no-gods.'",
+      "context_logic": "This is the historical-developmental alternative to Kaufmann's claim that monotheism was present from the very beginning ('Mosaic monotheism'); the argument rests on relative dating of biblical books.",
+      "source": "Jeremiah 16:19-20",
+      "source_snippet": "apparently in the seventh or sixth century BCE",
+      "tags": ["Argument", "Unit_04", "monotheism_development", "dating"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Jeremiah 16:19-20 say about the gods of the nations, and why is it cited as evidence for late-developing monotheism?",
+      "back": "Jeremiah has the nations confess: 'Surely our fathers have inherited lies, things that are futile and worthless. Can a man make gods for himself? No-gods are they!' (Jer 16:19-20) — an outright denial that other gods exist at all, taken as a hallmark of mature, absolute monotheism appearing in a late biblical book.",
+      "context_logic": "Serves as the key proof-text for Wellhausen's dating-based argument that full monotheism is a late development rather than original to Israelite religion.",
+      "source": "Jeremiah 16:19-20",
+      "source_snippet": "Can a man make gods for himself? No-gods are they!",
+      "tags": ["Verse", "Unit_04", "Jeremiah", "monotheism_development"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does Wellhausen's model of Israelite religious development differ from Kaufmann's 'Mosaic monotheism'?",
+      "back": "Wellhausen holds that Israelite religion evolved historically from monolatry into a strict monotheism that absolutely negates foreign gods, a shift he locates in specific later texts. Kaufmann rejects this developmental picture, insisting monotheism was present at the very foundation of biblical religion from its earliest (Mosaic) stage.",
+      "context_logic": "Frames the central historiographical disagreement of the unit: development-over-time versus monotheism-from-the-start, each resting on different assumptions about the dating of biblical books.",
+      "source": "",
+      "source_snippet": "an approach sometimes called \"Mosaic monotheism\" for the extreme antiquity it ascribes to Israelite monotheism",
+      "tags": ["Contrast", "Unit_04", "Wellhausen", "Kaufmann", "Mosaic_monotheism"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does Wellhausen's evolutionary model of Israelite monotheism depend heavily on dating hypotheses about specific biblical books?",
+      "back": "Because the model's evidence for a shift toward absolute monotheism rests on identifying which biblical texts are early versus late — especially Deuteronomy and the latter part of Isaiah — so the argument stands or falls on the relative dating scholars assign to these books.",
+      "context_logic": "Highlights the methodological vulnerability of the developmental theory: it is only as strong as the underlying (and contested) dating of Deuteronomy and Deutero-Isaiah.",
+      "source": "Deuteronomy; Isaiah",
+      "source_snippet": "Wellhausen's evolutionary model depends on hypotheses about the dating of biblical books, especially Deuteronomy and the latter part of Isaiah",
+      "tags": ["Context", "Unit_04", "Wellhausen", "biblical_dating"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Why, per Wellhausen, did Mesopotamian religion never mature from monolatry into true monotheism the way Israelite religion allegedly did?",
+      "back": "Wellhausen argued that ancient Israelite religion was originally not very different from its neighbors' — many ANE cultures elevated a national god above others (e.g., Marduk as king of the gods in Enuma Elish) — but in Mesopotamia this monolatrous elevation never developed into a denial of the other gods' existence, so Mesopotamian religion remained polytheistic while Israel's monolatry eventually matured into monotheism.",
+      "context_logic": "Uses the Marduk/Enuma Elish comparison to show that monolatry alone doesn't guarantee monotheism, isolating what Wellhausen sees as the distinctively Israelite historical trajectory.",
+      "source": "Enuma Elish",
+      "source_snippet": "in Mesopotamia, monolatry never matured into true monotheism",
+      "tags": ["Contrast", "Unit_04", "Wellhausen", "Marduk", "Mesopotamian_religion"]
+    }
+  ]
+}

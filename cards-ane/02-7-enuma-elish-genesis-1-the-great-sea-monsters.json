@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "book": "Genesis 1 / Enuma Elish",
+    "work": "Unit 02 — Biblical Creation Traditions",
+    "chapter": "2.7 Enuma Elish and Genesis 1 — The Great Sea Monsters",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "02 Biblical Creation Traditions",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Verse",
+      "front": "What does Genesis 1:21 say God created, and why is the phrasing unusual?",
+      "back": "'And God created the great sea monsters (tanninim; singular tannin), and all the living creatures of every kind that moves... and all the winged birds.' It is unusual because Genesis 1 elsewhere refers only to general categories (trees, birds, fish) — singling out one specific animal, the tannin, demands explanation.",
+      "context_logic": "The oddity of naming a specific creature signals that Genesis 1 is doing more than neutral classification — it is engaging a mythological tradition.",
+      "source": "Genesis 1:21",
+      "source_snippet": "God created the great sea monsters (tanninim), and all the living creatures",
+      "tags": ["Verse", "Unit_02", "Genesis_1", "tannin", "sea_monsters"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the Hebrew term tannin refer to?",
+      "back": "Tannin refers to a dangerous reptile, usually a type of snake or dragon — a fearsome creature, not a neutral animal category.",
+      "context_logic": "Defines the key term whose special mention in Genesis 1:21 is argued to carry polemical significance against ANE sea-monster myths.",
+      "source": "Genesis 1:21",
+      "source_snippet": "The Hebrew word tannin refers to a dangerous reptile, usually a type of snake or dragon",
+      "tags": ["Concept", "Unit_02", "tannin", "key_term"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why do some scholars think Genesis 1's specific mention of the tanninim signals more than simple animal classification?",
+      "back": "Because Genesis 1 otherwise groups creatures into broad categories, the singling-out of the tannin — a creature elsewhere associated with mythological sea-battles — suggests the text is actively protesting against the ancient myth of a monstrous sea creature opposed to God, not merely omitting it as in the firmament account.",
+      "context_logic": "Moves the argument from 'Genesis 1 is silent about the sea battle' (ch. 2.6) to 'Genesis 1 actively polemicizes against it' (this section) — a stronger claim.",
+      "source": "Genesis 1:21",
+      "source_snippet": "the author of Genesis 1 goes further than merely adapting mythological ideas — that the text actively protests",
+      "tags": ["Argument", "Unit_02", "polemic", "tannin"]
+    },
+    {
+      "type": "Context",
+      "front": "According to other ancient Near Eastern sources (not Enuma Elish itself), what role does the tannin play in the divine battle myth?",
+      "back": "Other ancient sources describe the tannin as a sea monster who took part in a great divine battle, assisting the primeval sea against the hero-god.",
+      "context_logic": "Establishes the wider ANE mythological background for tannin as a battle-creature, which Genesis 1:21 is read against.",
+      "source": "",
+      "source_snippet": "other ancient sources describe the tannin as a sea monster who took part in a great divine battle",
+      "tags": ["Context", "Unit_02", "tannin", "ANE_myth"]
+    },
+    {
+      "type": "Context",
+      "front": "Does Enuma Elish itself name the tannin among Tiamat's allies in her battle against Marduk?",
+      "back": "No — Enuma Elish describes Tiamat as assisted by an army of mythological sea creatures when she fights Marduk, but it does not name the tannin specifically among these helpers.",
+      "context_logic": "A precise sourcing distinction: the tannin/sea-battle connection comes from other ANE sources, not directly from Enuma Elish, so the two must not be conflated as one citation.",
+      "source": "Enuma Elish",
+      "source_snippet": "Enuma Elish itself does not name the tannin among these helpers",
+      "tags": ["Context", "Unit_02", "Enuma_Elish", "Tiamat", "tannin"]
+    },
+    {
+      "type": "Argument",
+      "front": "According to Cassuto, what is the Torah 'protesting' in Genesis 1:21?",
+      "back": "Cassuto: 'the Torah intended to sound a protest... the Torah is entirely opposed to these myths [of gods battling sea dragons]. It voices its protest in its own quiet manner, relating: So God created the great sea monsters.' The verse implies the sea monsters are not mythological rivals of God but ordinary creatures He made.",
+      "context_logic": "Cassuto's reading gives theological weight to a single verse, showing how a plain narration functions as an implicit denial of rival myths.",
+      "source": "Genesis 1:21",
+      "source_snippet": "It is as though the Torah said, in effect: Far be it from any one to suppose that the sea monsters were mythological beings",
+      "tags": ["Argument", "Unit_02", "Cassuto", "polemic", "tannin"]
+    },
+    {
+      "type": "Context",
+      "front": "What point does Cassuto make about the tanninim's nature and origin according to the Torah?",
+      "back": "Per Cassuto, the tanninim were 'as natural as the rest of the creatures... formed in their proper time and in their proper place by the word of the creator' — not mythological beings opposed to or in revolt against God.",
+      "context_logic": "Reinforces the demythologization theme: what is a divine rival elsewhere becomes an ordinary created animal in Genesis 1.",
+      "source": "Genesis 1:21",
+      "source_snippet": "formed in their proper time and in their proper place by the word of the creator",
+      "tags": ["Context", "Unit_02", "Cassuto", "demythologization"]
+    },
+    {
+      "type": "Context",
+      "front": "How did the medieval commentator Ramban independently reach an interpretation of Genesis 1:21 similar to Cassuto's?",
+      "back": "Ramban, without knowing of Enuma Elish but familiar with ancient Greek sea-monster legends, sensed that Genesis 1:21 polemicizes against mythological ideas of sea dragons — reaching a similar conclusion to modern scholarship centuries earlier from a different comparative base.",
+      "context_logic": "Shows the polemical reading of Genesis 1:21 is not solely a modern ANE-comparative invention but has traditional Jewish exegetical precedent.",
+      "source": "Genesis 1:21",
+      "source_snippet": "sensed that Genesis 1:21 polemicizes against such mythological ideas",
+      "tags": ["Context", "Unit_02", "Ramban", "tannin"]
+    }
+  ]
+}

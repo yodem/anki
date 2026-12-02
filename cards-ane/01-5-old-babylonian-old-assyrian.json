@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "book": "Ancient Near East (Mesopotamian history)",
+    "work": "Unit 01 — Historical & Cultural Introduction",
+    "chapter": "1.5 Old Babylonian and Old Assyrian Periods",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "01 Historical & Cultural Introduction",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What do the terms 'Old Babylonian Period' and 'Old Assyrian Period' (c. 2000–1600 BCE) actually refer to?",
+      "back": "They denote the main dialects of Akkadian in which Mesopotamian documents were written at the time: the Babylonian dialect dominated in southern Mesopotamia, while the Assyrian dialect dominated in the north.",
+      "context_logic": "The period names are linguistic/dialectal labels, not political ones — important for not confusing 'Old Babylonian' with a single unified kingdom of that name.",
+      "source": "",
+      "source_snippet": "the main languages in which Mesopotamian documents were written",
+      "tags": ["Concept", "Unit_01", "Old_Babylonian_Period", "Akkadian_dialects", "periodization"]
+    },
+    {
+      "type": "Concept",
+      "front": "What role did Sumerian play during the Old Babylonian/Old Assyrian periods, even though it was no longer spoken?",
+      "back": "Sumerian survived as a purely literary/scribal language: schools in southern Mesopotamia trained scribes to copy traditional Sumerian literary texts and even compose new ones in it.",
+      "context_logic": "Shows a split between spoken vernacular (Akkadian dialects) and a prestige literary language (Sumerian) preserved through scribal education — a pattern relevant to how ancient literary traditions were transmitted.",
+      "source": "",
+      "source_snippet": "Sumerian was preserved as a literary language",
+      "tags": ["Concept", "Unit_01", "Sumerian", "scribal_schools", "literary_language"]
+    },
+    {
+      "type": "Context",
+      "front": "What characterized the political structure of Mesopotamia during the Old Babylonian/Old Assyrian periods (2000–1600 BCE)?",
+      "back": "Political decentralization: many small, independent city-states competed with one another for regional control, rather than one unified empire.",
+      "context_logic": "Sets the backdrop for the later rise of Hammurabi, who breaks this pattern by unifying much of Mesopotamia under Babylon.",
+      "source": "",
+      "source_snippet": "a decentralization of the ruling authority",
+      "tags": ["Context", "Unit_01", "city-states", "political_decentralization"]
+    },
+    {
+      "type": "Concept",
+      "front": "What major demographic/cultural shift is associated with the Old Babylonian Period regarding the Amorites?",
+      "back": "Amorite nomads gradually penetrated urban Mesopotamia until they became a central part of Mesopotamian society, eventually founding or ruling several city-states (e.g., Mari, Babylon).",
+      "context_logic": "The Amorite element is flagged by the lecture as directly relevant to later discussion of biblical and ANE prophecy, linking Mesopotamian political history to biblical studies.",
+      "source": "",
+      "source_snippet": "Amorite nomads gradually penetrated urban Mesopotamia",
+      "tags": ["Concept", "Unit_01", "Amorites", "Mari", "migration"]
+    },
+    {
+      "type": "Context",
+      "front": "What was discovered in the palace of Mari, and why does it matter for the study of the period?",
+      "back": "An immense administrative archive was unearthed within Mari's large palace, shedding light on almost every domain of life in the city.",
+      "context_logic": "The Mari archive is one of the richest primary-source windows into Old Babylonian-era society, making Mari a key comparative site for ANE studies.",
+      "source": "",
+      "source_snippet": "an immense archive was discovered that sheds light on almost every domain of life",
+      "tags": ["Context", "Unit_01", "Mari", "archive", "Amorites"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why are the Mari texts of special interest to biblical research?",
+      "back": "Among the Mari archive are texts dealing with prophecy, which are directly relevant to comparative study of biblical prophecy (to be treated later in the course).",
+      "context_logic": "Establishes Mari prophecy texts as a key ANE comparative dataset for biblical prophetic literature.",
+      "source": "",
+      "source_snippet": "texts from Mari that deal with prophecy",
+      "tags": ["Concept", "Unit_01", "Mari", "Mari_prophecy", "biblical_prophecy"]
+    },
+    {
+      "type": "Concept",
+      "front": "Which three rival city-states (besides Mari and Assur) are named as prominent during the Old Babylonian Period?",
+      "back": "Isin, Larsa, and Eshnunna — competing city-states in southern Mesopotamia.",
+      "context_logic": "Names the political landscape Hammurabi later conquers and absorbs into Babylon.",
+      "source": "",
+      "source_snippet": "the rival cities Isin, Larsa, and Eshnunna",
+      "tags": ["Concept", "Unit_01", "Isin", "Larsa", "Eshnunna"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the significance of the Laws of Lipit-Ishtar, and who issued them?",
+      "back": "Lipit-Ishtar, king of Isin (r. 1934–1924 BCE), issued an important Mesopotamian law code — one of the earlier law collections relevant to comparative study of law in the Bible and the ancient Near East.",
+      "context_logic": "Positions Lipit-Ishtar's code as an earlier link in the chain of ANE law collections that includes Hammurabi's later, more famous code, both compared to biblical law.",
+      "source": "Laws of Lipit-Ishtar",
+      "source_snippet": "the laws of King Lipit Ishtar, who ruled this city between 1934 and 1924 BCE",
+      "tags": ["Concept", "Unit_01", "Lipit-Ishtar", "law_codes", "Isin"]
+    },
+    {
+      "type": "Concept",
+      "front": "What made Assur the dominant city-state of northern Mesopotamia during this period?",
+      "back": "Assur excelled at international trade with distant cities in Anatolia and developed an advanced banking system to support this trade; many Old Assyrian texts document these merchants' and bankers' sophisticated business dealings.",
+      "context_logic": "Highlights Assur's economic (rather than military) basis for regional power, contrasting with Babylon's later conquest-based dominance.",
+      "source": "",
+      "source_snippet": "an advanced banking system was developed",
+      "tags": ["Concept", "Unit_01", "Assur", "Old_Assyrian_trade", "Anatolia"]
+    },
+    {
+      "type": "Context",
+      "front": "What was Babylon's political situation before Hammurabi's rise, and who ruled it?",
+      "back": "Babylon was ruled by an Amorite royal dynasty and was locked in constant struggle — including shifting alliances and counter-alliances — with rival city-states such as Mari.",
+      "context_logic": "Frames Hammurabi's later unification as the resolution of this prolonged multi-city power struggle.",
+      "source": "",
+      "source_snippet": "a constant struggle with other city states, such as Mari, that included alliances and counter-alliances",
+      "tags": ["Context", "Unit_01", "Babylon", "Amorite_dynasty", "Mari"]
+    },
+    {
+      "type": "Concept",
+      "front": "How did Hammurabi transform Babylon from a small city-state into the largest kingdom of the Old Babylonian period?",
+      "back": "Beginning in 1763 BCE, Hammurabi conquered extensive Mesopotamian territories, gradually adding Larsa, Eshnunna, Assyria, and Mari to Babylon's domain.",
+      "context_logic": "Marks the end of the era's political fragmentation and the emergence of a unified Babylonian kingdom under Hammurabi.",
+      "source": "",
+      "source_snippet": "he conquered extensive areas of Mesopotamia",
+      "tags": ["Concept", "Unit_01", "Hammurabi", "Babylon", "conquest"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why is Hammurabi's law code considered especially important for the study of the Bible and the ancient Near East?",
+      "back": "It is regarded as one of the foundation stones of comparative research between biblical law and ancient Near Eastern law, to be examined in detail later in the course.",
+      "context_logic": "Flags Hammurabi's code as the central comparative legal text for the unit on ANE and biblical law, distinct from the earlier Lipit-Ishtar code.",
+      "source": "Laws of Hammurabi",
+      "source_snippet": "one of the foundation stones of comparative research of the Bible and the ancient East",
+      "tags": ["Concept", "Unit_01", "Hammurabi", "law_codes", "comparative_law"]
+    },
+    {
+      "type": "Context",
+      "front": "What happened to Babylon's power shortly after Hammurabi's death?",
+      "back": "Babylon's golden age did not last; the kingdom began declining in power soon after Hammurabi died.",
+      "context_logic": "Shows that Hammurabi's unification was politically fragile and short-lived, setting up the kingdom's eventual collapse.",
+      "source": "",
+      "source_snippet": "Babylon began declining in power",
+      "tags": ["Context", "Unit_01", "Hammurabi", "Babylon", "decline"]
+    },
+    {
+      "type": "Concept",
+      "front": "What event, and in what year, marks the end of the Old Babylonian Period?",
+      "back": "Babylon's destruction at the hands of the Hittite king Mursili I in 1595 BCE marks the end of the Old Babylonian Period.",
+      "context_logic": "Provides the closing chronological boundary of the period (2000–1600 BCE) with a concrete political/military endpoint.",
+      "source": "",
+      "source_snippet": "its ultimate destruction at the hands of the Hittite king Mursili I occurred in 1595 BCE",
+      "tags": ["Concept", "Unit_01", "Mursili_I", "fall_of_Babylon", "chronology"]
+    }
+  ]
+}

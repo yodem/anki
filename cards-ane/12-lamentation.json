@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "book": "Lamentations / Mesopotamian city laments",
+    "work": "Unit 12 — Lamentation Literature",
+    "chapter": "12 Lamentation Literature",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "12 Lamentation Literature",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is the genre of Sumerian city laments, and what historical event is it tied to?",
+      "back": "A genre of Sumerian literature mourning the destruction of major Sumerian cities; composed in connection with the collapse of the political entity known as the Third Dynasty of Ur (Ur III) in 2004 BCE.",
+      "context_logic": "Establishes the historical anchor for the entire comparison with biblical Lamentations.",
+      "source": "",
+      "source_snippet": "tied to the collapse of the political entity known as the Third Dynasty of Ur in 2004 BCE",
+      "tags": ["Concept", "Unit_12", "city_laments", "historical_transmission"]
+    },
+    {
+      "type": "Context",
+      "front": "Which five Sumerian city laments have been identified and deciphered, each devoted to a specific city?",
+      "back": "The Lament for Ur, the Lament for Sumer and Ur, the Lament for Uruk, the Lament for Eridu, and the Lament for Nippur.",
+      "context_logic": "Names the corpus this whole lecture's comparison is drawn from.",
+      "source": "",
+      "source_snippet": "the Lament for Ur, the Lament for Sumer and Ur, the Lament for Uruk, the Lament for Eridu, and the Lament for Nippur",
+      "tags": ["Context", "Unit_12", "city_laments"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to the Sumerian city laments, how does the divine realm respond when a city is decreed for destruction?",
+      "back": "The great gods decree the city's destruction; the city's patron gods try to intervene but fail, and are eventually forced to abandon the city, living in exile and mourning their ruined temples until they are finally invited to return and restore it.",
+      "context_logic": "Sets up the divine-responsibility triangle (great gods vs. patron gods) developed later in the lecture.",
+      "source": "",
+      "source_snippet": "the great gods decree the city's destruction, the city's patron gods try to intervene but fail",
+      "tags": ["Concept", "Unit_12", "city_laments", "divine_responsibility"]
+    },
+    {
+      "type": "Context",
+      "front": "When were the Sumerian city laments first compared to the biblical book of Lamentations, and why?",
+      "back": "When the first Sumerian city laments were deciphered in the early 20th century, scholars quickly noticed similarities of motif and language with the book of Lamentations.",
+      "context_logic": "Frames the discovery history behind the comparative project.",
+      "source": "",
+      "source_snippet": "scholars quickly noticed similarities with the biblical book of Lamentations",
+      "tags": ["Context", "Unit_12", "Lamentations", "historical_transmission"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the 'no rest' motif in Lamentations parallel the Lament for Ur?",
+      "back": "In the Lament for Ur, the exiled goddess cries, 'I am one who can find no rest'; in the book of Lamentations we find 'she finds no rest' — both personify the ruined city as a restless, grieving figure.",
+      "context_logic": "One of the earliest-noted verbal parallels used to argue (later refuted) for direct influence.",
+      "source": "Lamentations 1; Lament for Ur",
+      "source_snippet": "I am one who can find no rest / she finds no rest",
+      "tags": ["Verse-Text Relation", "Unit_12", "Lamentations", "city_laments"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Lamentations 5 parallel the Lament for Ur on the theme of disappearing music?",
+      "back": "The Lament for Ur states the gods no longer play 'the shem and the alla drums that gladden the heart, nor the tigi'; Lamentations 5 states 'the old men have left the city gate, the young men their music' — both use the cessation of music as a marker of the city's devastation.",
+      "context_logic": "Second major shared motif cited in the discovery-era comparison.",
+      "source": "Lamentations 5; Lament for Ur",
+      "source_snippet": "the old men have left the city gate, the young men their music",
+      "tags": ["Verse-Text Relation", "Unit_12", "Lamentations", "city_laments"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the broken-pottery image in Lamentations 4 parallel a Sumerian city lament motif?",
+      "back": "A Sumerian lament describes potsherds littered along a city's sides as a metaphor for the fallen dead; Lamentations 4 reads, 'The precious children of Zion, worth their weight in fine gold — how they are reckoned as earthen pots, the work of a potter's hands' — both use broken pottery to depict human death.",
+      "context_logic": "Third shared image in the classic list of Sumerian–biblical lament parallels.",
+      "source": "Lamentations 4",
+      "source_snippet": "how they are reckoned as earthen pots, the work of a potter's hands",
+      "tags": ["Verse-Text Relation", "Unit_12", "Lamentations", "city_laments"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the fox-among-ruins image in Lamentations 5 parallel a Sumerian city lament?",
+      "back": "A Sumerian lament reads, 'In the rivers of my city, dust has gathered; foxholes are made therein'; Lamentations 5 reads, 'Because of Mount Zion, which lies desolate, foxes prowl over it' — perhaps the most famous shared image of the two traditions.",
+      "context_logic": "The most famous of the shared motifs, raising the question of direct connection addressed next.",
+      "source": "Lamentations 5",
+      "source_snippet": "foxes prowl over it",
+      "tags": ["Verse-Text Relation", "Unit_12", "Lamentations", "city_laments"]
+    },
+    {
+      "type": "Context",
+      "front": "What question do the shared 'no rest,' music, pottery, and fox motifs naturally raise about the two traditions?",
+      "back": "Whether there is a direct literary or historical connection between the Sumerian city-lament tradition and the book of Lamentations.",
+      "context_logic": "Sets up the transmission argument that follows and ultimately rules out direct dependence.",
+      "source": "",
+      "source_snippet": "raises the question of whether there is a direct connection between these two traditions",
+      "tags": ["Context", "Unit_12", "historical_transmission", "Lamentations"]
+    },
+    {
+      "type": "Argument",
+      "front": "What claim did some scholars make on the basis of the shared Sumerian–biblical lament motifs?",
+      "back": "That there was a clear and direct influence of the Sumerian city-lament genre on the book of Lamentations.",
+      "context_logic": "The claim the lecture goes on to reject on transmission-historical grounds.",
+      "source": "",
+      "source_snippet": "some scholars have argued for a clear and direct influence",
+      "tags": ["Argument", "Unit_12", "historical_transmission", "city_laments"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why is direct literary dependence of Lamentations on the Sumerian city laments considered very unlikely?",
+      "back": "The transmission of Sumerian city laments (like most classical Sumerian literature) ended around the 16th century BCE, while Lamentations was composed roughly a thousand years later, after Jerusalem's destruction in 586 BCE — by which time the Sumerian laments had been forgotten throughout Mesopotamia and the rest of the ancient Near East.",
+      "context_logic": "The core historical-transmission argument that rules out direct dependence and motivates a typological rather than genetic comparison.",
+      "source": "",
+      "source_snippet": "the transmission of Sumerian city laments... came to an end around the 16th century BCE",
+      "tags": ["Argument", "Unit_12", "historical_transmission", "city_laments"]
+    },
+    {
+      "type": "Concept",
+      "front": "If direct literary borrowing is ruled out, what does that imply about the nature of the shared Sumerian–biblical lament motifs?",
+      "back": "The parallels cannot rest on direct transmission and are better explained as independent, typologically similar responses to a shared kind of trauma — motivating a theological/cultural comparison rather than a claim of literary contact.",
+      "context_logic": "Bridges the transmission argument to the typological method used for the rest of the lecture.",
+      "source": "",
+      "source_snippet": "ruling out direct literary dependence",
+      "tags": ["Concept", "Unit_12", "historical_transmission", "city_laments"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the 'cultic laments' genre, and how does its transmission history differ from that of the city laments?",
+      "back": "A separate Mesopotamian genre also treating the destruction of cities and temples; unlike the city laments (transmission ended ~16th century BCE), cultic laments remained in continuous use from the third millennium BCE down to the Hellenistic period.",
+      "context_logic": "Clarifies a genre distinction so it is not confused with the city laments discussed throughout the lecture.",
+      "source": "",
+      "source_snippet": "this genre remained in continuous use throughout Mesopotamian history",
+      "tags": ["Context", "Unit_12", "city_laments", "historical_transmission"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does this lecture not pursue the cultic laments genre further?",
+      "back": "Because cultic laments are much less closely related to the biblical book of Lamentations than the major Sumerian city laments discussed; they are set aside for reasons of time, with further reading pointed to in the course bibliography.",
+      "context_logic": "Explains the scope decision so students don't expect cultic laments in the comparison.",
+      "source": "",
+      "source_snippet": "much less closely related to the biblical book of Lamentations",
+      "tags": ["Context", "Unit_12", "city_laments"]
+    },
+    {
+      "type": "Concept",
+      "front": "Since no direct historical link exists between the traditions, what alternative kind of comparison does the lecture propose?",
+      "back": "Rather than historical questions of influence and literary contact, the lecture proposes theological and cultural (typological) questions — comparing how each tradition understands destruction and the relationship between humans and the divine.",
+      "context_logic": "States the method for the rest of the lecture: typological, not genetic, comparison.",
+      "source": "",
+      "source_snippet": "Rather than asking historical questions of influence and literary contact, we can ask theological and cultural questions",
+      "tags": ["Concept", "Unit_12", "historical_transmission", "theodicy"]
+    },
+    {
+      "type": "Concept",
+      "front": "What key theological/existential questions does lament literature bring to the surface, according to the lecture?",
+      "back": "How chaotic destruction can be explained; how to confront the evil inherent in it; how divine involvement in the catastrophe can be understood; and whether a relationship can be restored with a god who abandoned or even destroyed his people and city.",
+      "context_logic": "These questions structure the three-part typology (nature, responsibility, cause) developed next.",
+      "source": "",
+      "source_snippet": "How can the chaotic phenomenon of destruction be explained?",
+      "tags": ["Concept", "Unit_12", "theodicy"]
+    },
+    {
+      "type": "Context",
+      "front": "What is meant by a 'typological comparison' between the Sumerian city laments and Lamentations?",
+      "back": "A comparison not based on claimed direct influence, but on structural/theological similarities and differences — used to illuminate each culture's understanding of destruction and of the human–divine relationship.",
+      "context_logic": "Defines the method label used throughout the rest of the lecture's three-part comparison.",
+      "source": "",
+      "source_snippet": "A typological comparison of the two traditions may shed light on each culture's understanding of destruction",
+      "tags": ["Context", "Unit_12", "theodicy", "historical_transmission"]
+    },
+    {
+      "type": "Contrast",
+      "front": "In the Sumerian city laments, is the destruction of a city limited to physical devastation?",
+      "back": "No — physical devastation is only one aspect; destruction is inseparable from a broader cosmic collapse: the breakdown of the mythological and cosmological infrastructure that sustains the city.",
+      "context_logic": "First point of the nature-of-destruction typology, contrasted later with the biblical concrete/historical view.",
+      "source": "",
+      "source_snippet": "destruction is inseparable from a broader cosmic collapse",
+      "tags": ["Contrast", "Unit_12", "cosmic_destruction", "city_laments"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the Sumerian concept of 'me' (glossed: divinely-ordained cosmic operating principles), and why is it central to destruction in the city laments?",
+      "back": "The me are the basic operating principles that make every cosmic entity, social institution, and cultural practice possible, assigned by the gods at creation; when a city's me is altered or overturned, the city is undone at its most fundamental level — in several laments this mythological collapse precedes or coincides with physical destruction.",
+      "context_logic": "The core Sumerian concept underlying the 'cosmic collapse' side of the nature-of-destruction contrast.",
+      "source": "",
+      "source_snippet": "alters the city's me",
+      "tags": ["Concept", "Unit_12", "me_concept", "cosmic_destruction"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does 'gishur gaza' (glossed: the city's plans and rituals) refer to, and how is it affected by destruction in the Sumerian laments?",
+      "back": "Gishur gaza denotes the city's plans and rituals; destruction strikes at these along with causing the city to lose its sanity and altering its me — all part of the cosmic-collapse picture of destruction.",
+      "context_logic": "A second Sumerian term specifying what 'cosmic collapse' concretely consists of.",
+      "source": "",
+      "source_snippet": "destruction strikes at the city's plans and rituals (in Sumerian, gishur gaza)",
+      "tags": ["Concept", "Unit_12", "me_concept", "cosmic_destruction"]
+    },
+    {
+      "type": "Context",
+      "front": "According to the Lament for Uruk, what happens to the city's me when its goddess abandons it?",
+      "back": "'The mother of the temple left her city. The me of the city, the holiest me, was overturned. The divine ordinances of the rites of the greatest me were altered. In Eridu, everything was reduced to ruin, wrought with confusion.'",
+      "context_logic": "A concrete textual example of the me-concept in action.",
+      "source": "Lament for Uruk",
+      "source_snippet": "The me of the city, the holiest me, was overturned",
+      "tags": ["Context", "Unit_12", "me_concept", "cosmic_destruction"]
+    },
+    {
+      "type": "Context",
+      "front": "According to the Lament for Sumer and Ur, how does destruction disrupt basic family bonds?",
+      "back": "'The mother should not seek out her child; the father should not say, \\\"Oh, my dear wife\\\"; the junior wife should take no joy in his embrace; the young child should not grow vigorous on his knee' — social and family bonds dissolve as part of the cosmic breakdown.",
+      "context_logic": "Shows that the 'altered me' has concrete social consequences, not just abstract cosmological ones.",
+      "source": "Lament for Sumer and Ur",
+      "source_snippet": "the mother should not seek out her child",
+      "tags": ["Context", "Unit_12", "me_concept", "cosmic_destruction"]
+    },
+    {
+      "type": "Concept",
+      "front": "Besides the collapse of social bonds, how does nature itself behave abnormally in the Sumerian city laments?",
+      "back": "Fire and storm merge, light and darkness are confused, and heat and cold appear in the wrong places and times — e.g., 'the bright sun did not rise — like a twilight star, it dawned' — the natural order itself breaks down alongside the city's destruction.",
+      "context_logic": "Extends cosmic collapse from the social to the natural realm, completing the Sumerian 'nature of destruction' picture.",
+      "source": "",
+      "source_snippet": "the bright sun did not rise — like a twilight star, it dawned",
+      "tags": ["Concept", "Unit_12", "cosmic_destruction", "city_laments"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the overall conclusion about the nature of destruction across the Sumerian city laments (mythological, social, and natural collapse)?",
+      "back": "Destruction in the Sumerian city laments is not merely historical — it is cosmic, encompassing the breakdown of the city's me, its social bonds, and the natural order together with physical devastation.",
+      "context_logic": "Summarizes the first leg of the typology before contrasting it with the biblical view.",
+      "source": "",
+      "source_snippet": "destruction in the Sumerian city laments is not merely historical; it is cosmic",
+      "tags": ["Concept", "Unit_12", "cosmic_destruction"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the book of Lamentations' picture of destruction differ from the Sumerian city laments' cosmic framing?",
+      "back": "Lamentations presents destruction as concrete rather than cosmic: it focuses on historical reality and lived experience, with descriptions that are largely realistic and involve no violations of natural law — desolation results from conquest and exile, not a mythological breakdown of the universe.",
+      "context_logic": "Second half of the nature-of-destruction contrast: historical catastrophe vs. cosmic collapse.",
+      "source": "",
+      "source_snippet": "here destruction is concrete rather than cosmic",
+      "tags": ["Contrast", "Unit_12", "cosmic_destruction", "Lamentations"]
+    },
+    {
+      "type": "Verse",
+      "front": "Lamentations 1 — what does 'Her foes have become her masters... her children have gone away, captives before the foe' depict?",
+      "back": "A concrete, historical result of conquest: enemies now dominate Jerusalem and its population has been taken into captivity — not a cosmic or mythological collapse.",
+      "context_logic": "Textual evidence for the 'concrete historical catastrophe' side of the nature-of-destruction contrast.",
+      "source": "Lamentations 1",
+      "source_snippet": "her children have gone away, captives before the foe",
+      "tags": ["Verse", "Unit_12", "cosmic_destruction", "Lamentations"]
+    },
+    {
+      "type": "Verse",
+      "front": "Lamentations 4 — what tangible causes does it give for the population's suffering during the siege?",
+      "back": "Famine and the sword: 'Those who feasted on delicacies perish in the streets... happier were those pierced by the sword than those pierced by hunger' — suffering is explained through concrete, historical causes.",
+      "context_logic": "Further evidence that Lamentations grounds suffering in real historical circumstances rather than cosmic disorder.",
+      "source": "Lamentations 4",
+      "source_snippet": "happier were those pierced by the sword than those pierced by hunger",
+      "tags": ["Verse", "Unit_12", "cosmic_destruction", "Lamentations"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the fire imagery in Lamentations 1–2 differ from the cosmic fire/storm imagery of the Sumerian laments?",
+      "back": "Lamentations 1–2 ('From on high he sent fire, it went deep into my bones... he has burned like a flaming fire in Jacob, consuming all around') reflects lived memory of the real fire that destroyed the Temple, not a supernatural cosmic fire as in the Sumerian laments' merging of fire and storm.",
+      "context_logic": "Shows the fire motif itself functions differently in each tradition — historical memory vs. cosmic phenomenon.",
+      "source": "Lamentations 1-2",
+      "source_snippet": "he has burned like a flaming fire in Jacob, consuming all around",
+      "tags": ["Verse-Text Relation", "Unit_12", "cosmic_destruction", "Lamentations"]
+    },
+    {
+      "type": "Concept",
+      "front": "What broader theological contrast does the fire imagery illustrate between biblical theology and many ancient Near Eastern traditions?",
+      "back": "Biblical theology, at least in some of its major expressions, tends to locate divine action primarily within history, whereas many ancient Near Eastern traditions emphasize divine activity in nature and the cosmos.",
+      "context_logic": "Generalizes the fire-imagery contrast into the historical-vs-cosmic axis of divine action.",
+      "source": "",
+      "source_snippet": "biblical theology... tends to locate divine action primarily within history",
+      "tags": ["Concept", "Unit_12", "cosmic_destruction", "theodicy"]
+    },
+    {
+      "type": "Context",
+      "front": "Does the lecture treat the historical-vs-cosmic distinction between Lamentations and the Sumerian laments as absolute?",
+      "back": "No — it notes that there are points of contact between Sumerian cosmological imagery and prophetic descriptions of the 'Day of the Lord' (Yom Adonai), a topic reserved for another lecture.",
+      "context_logic": "A caveat against over-schematizing the historical/cosmic contrast just drawn.",
+      "source": "",
+      "source_snippet": "points of contact between Sumerian cosmological imagery and prophetic descriptions of the Day of the Lord",
+      "tags": ["Context", "Unit_12", "cosmic_destruction"]
+    },
+    {
+      "type": "Concept",
+      "front": "In the Sumerian city laments, which gods bear ultimate responsibility for a city's destruction?",
+      "back": "The great gods, especially Anu and Enlil, who decree the city's destruction and carry it out either directly or through agents.",
+      "context_logic": "First element of the second leg of the typology: responsibility for destruction.",
+      "source": "",
+      "source_snippet": "responsibility lies above all with the great gods, especially Anu and Enlil",
+      "tags": ["Concept", "Unit_12", "divine_responsibility", "city_laments"]
+    },
+    {
+      "type": "Concept",
+      "front": "What role do the patron gods play in the Sumerian city laments, and how does it differ from that of the great gods?",
+      "back": "Patron gods represent the city before the divine council but fail to prevent destruction; they are forced to abandon the city and its temple, and their primary function becomes to lament it — unlike the great gods, who decree and enact the destruction.",
+      "context_logic": "Sets up the two-tier polytheistic responsibility structure contrasted with the biblical model.",
+      "source": "",
+      "source_snippet": "the city's patron gods, who represent the city before the divine council but fail",
+      "tags": ["Concept", "Unit_12", "divine_responsibility", "city_laments"]
+    },
+    {
+      "type": "Concept",
+      "front": "What theological purpose does the division between great gods and patron gods serve in the Sumerian city laments?",
+      "back": "It assigns responsibility for destruction to the great gods, while grief, compassion, and eventual restoration are associated with the patron gods — a structure typical of polytheistic systems.",
+      "context_logic": "Explains the theological function of the two-tier divine responsibility structure, set up for contrast with monotheistic Lamentations.",
+      "source": "",
+      "source_snippet": "responsibility for destruction is assigned to the great gods, while grief, compassion, and eventual restoration are associated with the patron gods",
+      "tags": ["Concept", "Unit_12", "divine_responsibility", "city_laments"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does Lamentations' monotheistic framework for responsibility differ from the Sumerian great-gods/patron-gods division?",
+      "back": "In Lamentations' monotheistic world there is no division of labor among deities — the same God who destroys is also the source of redemption, unlike the Sumerian split between distant great gods (destroyers) and compassionate patron gods (comforters/restorers). The Sumerian triangle is great gods–patron gods–people; the biblical triangle is God–human enemies–Israel.",
+      "context_logic": "The central monotheism-vs-polytheism contrast in the responsibility leg of the typology.",
+      "source": "",
+      "source_snippet": "the same God who destroys is also the source of redemption",
+      "tags": ["Contrast", "Unit_12", "divine_responsibility", "Lamentations"]
+    },
+    {
+      "type": "Verse",
+      "front": "Lamentations 2 — how does it portray God's role in Jerusalem's destruction?",
+      "back": "God appears as the sole agent of destruction, acting almost like an enemy: 'The Lord has destroyed without mercy... he has burned like a flaming fire in Jacob... the Lord has become like an enemy' — human agency almost disappears from the scene.",
+      "context_logic": "The clearest textual expression of the monotheistic 'God as sole destroyer' model.",
+      "source": "Lamentations 2",
+      "source_snippet": "the Lord has become like an enemy",
+      "tags": ["Verse", "Unit_12", "divine_responsibility", "Lamentations"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Lamentations 1 present a different model of responsibility than the uncompromising divine-agency model of Lamentations 2?",
+      "back": "Lamentations 1 offers a more moderated model in which responsibility is partially shifted toward human enemies, even as divine involvement is still acknowledged — showing that monotheism does not produce a single uniform theology of responsibility.",
+      "context_logic": "Nuances the monotheism-vs-polytheism contrast by showing internal variation within the biblical book itself.",
+      "source": "Lamentations 1",
+      "source_snippet": "responsibility is partially shifted toward human enemies",
+      "tags": ["Verse-Text Relation", "Unit_12", "divine_responsibility", "Lamentations"]
+    },
+    {
+      "type": "Concept",
+      "front": "Does the Sumerian lament tradition offer a coherent doctrine of why destruction occurs?",
+      "back": "No — the Sumerian city laments provide no coherent doctrine of causation; explanations include the gods' decisions being simply incomprehensible, the expiration of a city's allotted reign ('Ur was indeed given kingship, but it was not given an eternal reign'), and unchecked human multiplying.",
+      "context_logic": "Opens the third leg of the typology: why destruction happened.",
+      "source": "",
+      "source_snippet": "provide no coherent doctrine of causation",
+      "tags": ["Concept", "Unit_12", "theodicy", "city_laments"]
+    },
+    {
+      "type": "Context",
+      "front": "According to the Lament for Sumer and Ur, how is the divine decision to destroy the city explained?",
+      "back": "As simply incomprehensible: 'Oh father Enlil, the fate that you have decreed cannot be explained' — one of several non-retributive causal explanations in the Sumerian laments.",
+      "context_logic": "A specific textual example of the 'incoherent/incomprehensible causation' explanation.",
+      "source": "Lament for Sumer and Ur",
+      "source_snippet": "the fate that you have decreed cannot be explained",
+      "tags": ["Context", "Unit_12", "theodicy", "city_laments"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to the Lament for Uruk, how is destruction linked to unchecked human multiplying, and what do all the Sumerian causal explanations share?",
+      "back": "'Mortal humans multiplied to become as numerous as the gods' — destruction is linked to human overpopulation. What all the Sumerian explanations (incomprehensible will, expired reign, overmultiplying) share is that they are unrelated to human moral or religious behavior: humans cannot influence the outcome by changing their deeds. Sumerian lament theology is not a theology of retribution.",
+      "context_logic": "Completes the survey of non-retributive Sumerian causal explanations, setting up the contrast with biblical sin-and-punishment.",
+      "source": "Lament for Uruk",
+      "source_snippet": "mortal humans multiplied to become as numerous as the gods",
+      "tags": ["Concept", "Unit_12", "theodicy", "city_laments"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the book of Lamentations' causal framework for destruction differ from the Sumerian laments' non-retributive causation?",
+      "back": "Lamentations presupposes a basic framework of sin and punishment, in which human moral/religious behavior determines the outcome — unlike the Sumerian laments, where destruction is unrelated to human deeds.",
+      "context_logic": "The central contrast of the third leg of the typology: sin-and-punishment vs. incoherent/non-retributive causation.",
+      "source": "",
+      "source_snippet": "presupposes a basic framework of sin and punishment",
+      "tags": ["Contrast", "Unit_12", "sin_and_punishment", "theodicy"]
+    },
+    {
+      "type": "Verse",
+      "front": "Lamentations 1 — what does 'Jerusalem sinned grievously, therefore she has become a mockery' state?",
+      "back": "It explicitly links Jerusalem's degraded state directly to her sin — a direct sin-punishment causal claim, though sin is not the book's central theme (its primary focus is describing suffering rather than explaining it).",
+      "context_logic": "Direct textual grounding for the sin-and-punishment framework attributed to Lamentations.",
+      "source": "Lamentations 1",
+      "source_snippet": "Jerusalem sinned grievously, therefore she has become a mockery",
+      "tags": ["Verse", "Unit_12", "sin_and_punishment", "Lamentations"]
+    },
+    {
+      "type": "Verse",
+      "front": "Lamentations 3:40 — what does 'Let us test and examine our ways, and return to the Lord' call for, and why does it matter theologically?",
+      "back": "It calls for self-examination and repentance; future restoration depends on acknowledgment of guilt — aligning with mainstream biblical theology of human free will, responsibility, and divine reward and punishment.",
+      "context_logic": "Shows that the sin-and-punishment framework is not merely descriptive but opens a path to restoration through repentance.",
+      "source": "Lamentations 3:40",
+      "source_snippet": "Let us test and examine our ways, and return to the Lord",
+      "tags": ["Verse", "Unit_12", "sin_and_punishment", "Lamentations"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the three-part typological contrast between the Sumerian city laments and the book of Lamentations, per the lecture's conclusion?",
+      "back": "(1) Nature of destruction: cosmic collapse vs. concrete historical catastrophe. (2) Responsibility: a triangle of great gods, patron gods, and the people vs. a triangle of God, human enemies, and Israel. (3) Cause: inexplicable/non-retributive fate vs. sin-and-punishment.",
+      "context_logic": "The lecture's own summary of its central three-part comparative argument.",
+      "source": "",
+      "source_snippet": "cosmic collapse versus historical catastrophe... inexplicable fate versus sin-and-punishment",
+      "tags": ["Contrast", "Unit_12", "cosmic_destruction", "divine_responsibility", "sin_and_punishment"]
+    },
+    {
+      "type": "Context",
+      "front": "What caveat does the lecture give about its conclusions regarding the Sumerian–biblical lament comparison?",
+      "back": "The conclusions are preliminary, and the subject invites further exploration in the scholarship listed in the course syllabus.",
+      "context_logic": "Signals the provisional, introductory nature of the comparison presented.",
+      "source": "",
+      "source_snippet": "These conclusions are preliminary",
+      "tags": ["Context", "Unit_12", "historical_transmission", "theodicy"]
+    }
+  ]
+}

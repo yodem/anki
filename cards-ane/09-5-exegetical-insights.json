@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "book": "Proverbs / Instruction of Amenemope",
+    "work": "Unit 09 — Biblical Wisdom in ANE Context",
+    "chapter": "9.5 The Biblical Words of the Wise and Egyptian Instructions of Amenemope — Exegetical Insights",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "09 Biblical Wisdom in ANE Context",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What does the Amenemope discovery reveal about the identity of the anonymous \"wise\" men named in Proverbs 22:17?",
+      "back": "At least one of the \"wise\" men can now be identified as the Egyptian sage Amenemope, since the biblical collection closely tracks his Egyptian instructions.",
+      "context_logic": "Resolves the identity puzzle raised in lecture 9.3 (the Bible gives no hint of who these 'wise' men are), directly linking it to the parallels surveyed in lecture 9.4.",
+      "source": "Proverbs 22:17",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Words_of_the_Wise", "Amenemope"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the Amenemope parallel resolve the crux word šālı̂šı̂m in Proverbs 22:20?",
+      "back": "The Egyptian parallel (Amenemope 27:7–9, \"Look to these thirty chapters\") suggests the Hebrew word should be read not as šālı̂šı̂m (\"military officials,\" etc.) but as šlôšı̂m, \"thirty\" — matching the Egyptian text's own reference to its thirty chapters.",
+      "context_logic": "Solves the first exegetical crux introduced in lecture 9.3, showing the direct interpretive payoff of the comparative method.",
+      "source": "Proverbs 22:20",
+      "source_snippet": "šlôšı̂m",
+      "tags": ["Concept", "Unit_09", "Words_of_the_Wise", "Textual_Crux"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Amenemope 27:7–9 support reinterpreting Proverbs 22:20's šālı̂šı̂m as \"thirty\"?",
+      "back": "Amenemope 27:7–9 states, \"Look to these thirty chapters: they divert, they instruct\" — since Amenemope indeed consists of thirty chapters, this Egyptian self-reference supports reading the Hebrew word as šlôšı̂m (\"thirty\") rather than šālı̂šı̂m.",
+      "context_logic": "The specific piece of Egyptian textual evidence that resolves the biblical crux, and a paradigm case of how the Amenemope parallel functions exegetically.",
+      "source": "Proverbs 22:20; Amenemope 27:7–9",
+      "source_snippet": "Look to these thirty chapters: they divert, they instruct",
+      "tags": ["Verse-Text_Relation", "Unit_09", "Amenemope", "Textual_Crux"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does the \"thirty\" correspondence between the two collections concern the number of units rather than their length or content?",
+      "back": "The Hebrew collection is significantly shorter than the Egyptian source: the Hebrew collection possibly consists of thirty sayings, while the Egyptian collection includes thirty (longer) chapters — the link is structural (division into thirty units), not a match of total length or content.",
+      "context_logic": "A caution against overstating the parallel: many scholars, when attempting to count the biblical instructions, do conclude the Hebrew collection contains 30 units, but this numeric division is not explicitly marked in the biblical text itself.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_09", "Words_of_the_Wise", "Amenemope"]
+    },
+    {
+      "type": "Verse",
+      "front": "What is the interpretive crux resolved concerning Proverbs 22:21's \"to give answer to those who sent you\"?",
+      "back": "The verse vaguely refers to sending the young man somewhere and having him give an answer to someone, without clarifying who sent him, to whom, or why.",
+      "context_logic": "Restates the second exegetical crux from lecture 9.3, now to be resolved via the Amenemope parallel.",
+      "source": "Proverbs 22:21",
+      "source_snippet": "to give answer to those who sent you",
+      "tags": ["Verse", "Unit_09", "Words_of_the_Wise", "Textual_Crux"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Amenemope 1:5–6 clarify the meaning of Proverbs 22:21?",
+      "back": "Amenemope states: \"To know how to return an answer to one who says it, to bring back a message to the one who sends it\" — clarifying that the biblical verse concerns training a royal envoy who reports back on his mission, not a vague, unspecified errand.",
+      "context_logic": "Resolves the second crux, showing that the sage's aim is training loyal and efficient royal envoys — directly informing how to read the biblical verse's obscure phrasing.",
+      "source": "Proverbs 22:21; Amenemope 1:5–6",
+      "source_snippet": "to bring back a message to the one who sends it",
+      "tags": ["Verse-Text_Relation", "Unit_09", "Amenemope", "Envoy_Motif"]
+    },
+    {
+      "type": "Context",
+      "front": "Why was training loyal envoys/messengers an important theme in both Egyptian and biblical wisdom?",
+      "back": "Ancient Near Eastern bureaucratic systems were heavily dependent on trustworthy men to deliver oral and written messages, so both sage traditions address the qualities of good and bad envoys; \"to give answer to those who sent you\" (Prov 22:21) is likely one such saying, now better understood via the Egyptian parallel.",
+      "context_logic": "Explains the broader ANE administrative context that makes the envoy motif a natural shared concern in both wisdom traditions, beyond this single verse.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_09", "Envoy_Motif", "Words_of_the_Wise"]
+    },
+    {
+      "type": "Verse",
+      "front": "What unresolved detail does Proverbs 22:29 leave about the \"man diligent in his work\"?",
+      "back": "\"Have you seen a man diligent in his work? He will stand before kings. He will not stand before obscure men\" — the verse does not specify what profession this diligent man practices.",
+      "context_logic": "Restates the third exegetical crux from lecture 9.3, about to be resolved via the Amenemope parallel.",
+      "source": "Proverbs 22:29",
+      "source_snippet": "He will stand before kings",
+      "tags": ["Verse", "Unit_09", "Words_of_the_Wise", "Textual_Crux"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Amenemope 27:16–17 identify the profession of the \"diligent man\" in Proverbs 22:29?",
+      "back": "Amenemope states: \"As for the scribe adept in his office, he will be found worthy to be a courtier\" — identifying the mysterious functionary of Prov 22:29 as most probably a well-trained scribe.",
+      "context_logic": "Resolves the third and final crux introduced in lecture 9.3, completing the set of exegetical payoffs from the Amenemope comparison.",
+      "source": "Proverbs 22:29; Amenemope 27:16–17",
+      "source_snippet": "the scribe adept in his office, he will be found worthy to be a courtier",
+      "tags": ["Verse-Text_Relation", "Unit_09", "Amenemope", "Scribe"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does \"stand before kings\" concretely mean for the diligent scribe of Proverbs 22:29, per the Amenemope parallel?",
+      "back": "Through his diligence, a well-trained scribe would attain a position in the royal palace — becoming a courtier — rather than \"stand before kings\" referring to some other unspecified honor.",
+      "context_logic": "Draws out the practical, social meaning behind the biblical phrase once the profession (scribe) is identified via the Egyptian parallel.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_09", "Scribe", "Amenemope"]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "book": "Genesis / Kaufmann",
+    "work": "Unit 04 — The Creating God — Theology",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "04 The Creating God — Theology::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is the central thesis of this unit about the difference between biblical monotheism and Ancient Near Eastern polytheism?",
+      "back": "Following Yehezkel Kaufmann, the unit argues that the gap between Israelite religion and its ANE environment is not quantitative (one god vs. many) but qualitative: the Bible presents a wholly different, non-idolatrous conception of reality, in which God is transcendent — external to and sovereign over nature — rather than one powerful deity embedded within a shared divine-natural continuum.",
+      "context_logic": "This is the unit's organizing claim, under which every other theme (theogony, myth, nature-as-object) is a specific consequence; exam answers should trace details back to this qualitative/quantitative distinction.",
+      "source": "",
+      "tags": ["overview", "Unit_04", "Kaufmann", "monotheism_vs_polytheism", "thesis"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the Genesis 1 creation account differ theologically from Enuma Elish, and what does this difference illustrate about the biblical God?",
+      "back": "In Enuma Elish, Marduk and the primordial sea Tiamat both belong to the divine-natural sphere and are subject to the same laws; Marduk's victory is only a difference of degree, not of kind. In Genesis 1, God belongs to a wholly supernatural, transcendent sphere, while the primordial waters are reduced to inanimate, non-divine matter he simply creates and orders. The comparison is the unit's paradigm case for Kaufmann's transcendence thesis.",
+      "context_logic": "This is the unit's flagship biblical-vs-ANE comparison: same combat/creation motif, opposite theological structure (co-equal divine antagonists vs. transcendent Creator over inert nature).",
+      "source": "Genesis 1; Enuma Elish",
+      "tags": ["overview", "Unit_04", "Enuma_Elish", "Genesis_1", "transcendence", "comparison"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does Kaufmann claim the Bible contains no mythology or theogony, and why is this so revolutionary in an ANE context?",
+      "back": "Because ANE gods are embedded in nature, ANE religion is inherently mythological — the gods are born, age, need food, fight, and die (a 'life story' = myth), and creation stories double as theogonies (births of gods). Kaufmann argues the Israelite God has no such biography: never born, never dying, with no independent life-story — so Genesis 1 narrates the beginning of the world's history, not God's. This desacralizing move — stripping divinity out of nature and out of narrative — is what Kaufmann treats as the Bible's core revolution.",
+      "context_logic": "Ties together the granular cards on theogony/myth (4.3) into the unit's larger claim about what makes biblical thought 'revolutionary,' the central framing question of the unit (see 4.8's title).",
+      "source": "",
+      "tags": ["overview", "Unit_04", "Kaufmann", "myth", "theogony", "revolutionary_thought"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to Kaufmann, what happens to 'nature' itself once a religion becomes truly monotheistic?",
+      "back": "Nature is desacralized: idolatry assumes an 'entity continuum' linking gods, humans, and nature (so heaven, earth, sea, and animals can all be divine or semi-divine). Monotheism severs this continuum entirely — nature becomes a mere created object with no divine element, and an unbridgeable gap ('an entity void') opens between heaven and earth, God and world.",
+      "context_logic": "This is the metaphysical payoff of transcendence: it's not just that God differs from other gods, but that the entire ontological map (divine/human/natural) is redrawn — a key 'so what' for understanding why Kaufmann calls this a revolution, not just a doctrinal tweak.",
+      "source": "",
+      "tags": ["overview", "Unit_04", "Kaufmann", "entity_continuum", "desacralization"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the central scholarly debate over the origins of Israelite monotheism, and who are its two poles?",
+      "back": "Kaufmann holds 'Mosaic monotheism': absolute monotheism is present at the very foundation of Israelite religion from earliest times, not an evolutionary product. Julius Wellhausen (founder of modern biblical criticism) argues instead that Israelite religion began as monolatry/henotheism — worship of one supreme national god without denying others' existence — and only matured into strict monotheism around the 7th–6th centuries BCE, evidenced by texts like Jeremiah that flatly deny other gods exist.",
+      "context_logic": "This Kaufmann-vs-Wellhausen axis is the unit's central scholarly debate; note Wellhausen's model depends on contested dating of biblical books (Deuteronomy, Deutero-Isaiah), which is itself an exam-relevant methodological point.",
+      "source": "Jeremiah 16:19-20",
+      "tags": ["overview", "Unit_04", "Kaufmann", "Wellhausen", "monolatry", "monotheism_vs_monolatry", "debate"]
+    },
+    {
+      "type": "Argument",
+      "front": "What kinds of biblical evidence are used to challenge Kaufmann's claim of absolute Israelite exclusivity?",
+      "back": "Verses that seem to acknowledge other gods' existence or legitimacy: Micah 4:5 (each people walks in its own god's name), Jephthah's letter treating Chemosh as Ammon's legitimate territorial god (Judg 11:24), David's assumption that leaving Israel means serving other gods (1 Sam 26:19), the rhetorical 'who is like you among the gods?' (Exod 15:11), and the 'sons of gods' summoned to praise the Lord (Ps 29:1) — read by many scholars as minor, subordinate deities rather than mere poetic flourish.",
+      "context_logic": "This evidence base is what motivates the monotheism/monolatry debate; exam-relevant because it shows the challenge to Kaufmann is textual, not just theoretical — each verse targets 'absolute exclusiveness' specifically.",
+      "source": "Mic 4:5; Judg 11:24; 1 Sam 26:19; Exod 15:11; Ps 29:1",
+      "tags": ["overview", "Unit_04", "Kaufmann_critique", "other_gods", "monolatry_evidence"]
+    },
+    {
+      "type": "Argument",
+      "front": "How does Psalm 74's sea-battle imagery challenge Kaufmann's claim that the Bible has no mythology?",
+      "back": "Kaufmann insisted biblical sea-monsters (yam, Leviathan, Tannin) are always God's own creations, so any conflict is God disciplining his subjects, not a myth of independent divine combat. But Psalm 74 describes God crushing Yam and Leviathan's heads (vv. 13-14) and only afterward narrates creation of day/night/seasons (vv. 16-17) — implying these sea-beings predate and are independent of creation, i.e., real primeval rivals subdued in a genuine mythic battle (echoing Baal-vs-Yam, Marduk-vs-Tiamat), not tame creatures obeying their maker.",
+      "context_logic": "This is the unit's clearest concrete refutation of a specific Kaufmann claim (no myth), showing how comparative ANE combat-myth patterns (Baal Cycle, Enuma Elish) resurface as buried traces in biblical poetry even though prose Genesis suppresses them.",
+      "source": "Psalm 74:13-14, 16-17",
+      "tags": ["overview", "Unit_04", "mythology_in_bible", "Psalm_74", "combat_myth", "Kaufmann_critique"]
+    },
+    {
+      "type": "Context",
+      "front": "How does the case of Pharaoh Akhenaten complicate the picture of a purely monotheistic Israel emerging from a purely polytheistic ANE?",
+      "back": "Akhenaten (14th century BCE) elevated the sun-god Aten to sole supremacy and suppressed the cult of Amun — a striking ANE precedent for monotheistic-like religion outside Israel. Freud (Moses and Monotheism) even argued the Bible borrowed monotheism from Akhenaten (a reverse-influence theory also exists). The point for the unit: ANE religion was not always exclusively polytheistic, just as Israelite religion was not always purely monotheistic — undermining a simple two-sided contrast.",
+      "context_logic": "Functions as the unit's 'complication' case: it shows both sides of the neat biblical/ANE binary blurring, reinforcing the final call for a balanced, non-polarized comparative method.",
+      "source": "",
+      "tags": ["overview", "Unit_04", "Akhenaten", "Freud", "Egyptian_monotheism"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the unit ultimately resolve the tension between Kaufmann's model and the critiques of Wellhausen and others?",
+      "back": "It softens rather than negates Kaufmann: given that the biblical corpus spans centuries, genres, and sources, no scholar should expect total theological uniformity. Wellhausen's school documents real historical development and a range of voices about divinity, but even they concede the Bible is, overall, monotheistic and thereby distinct from surrounding ANE religions. Kaufmann's essential observations remain valid for most of the corpus; the critiques enrich and complicate the picture (showing process, exceptions, and evolution) without overturning the basic monotheism/idolatry contrast.",
+      "context_logic": "This is the unit's explicit conclusion (4.8) and the answer to its own framing question ('to what extent is biblical thought revolutionary?') — the expected synthesis-level exam answer: 'both are partly right; Kaufmann on essence, Wellhausen on process.'",
+      "source": "",
+      "tags": ["overview", "Unit_04", "synthesis", "Kaufmann", "Wellhausen", "exam_focus"]
+    },
+    {
+      "type": "Context",
+      "front": "What methodological lesson about comparative biblical-ANE study does this unit draw from the ideological loading of terms like 'idolatry' vs. 'polytheism'?",
+      "back": "The choice of terminology reflects scholarly commitments: Kaufmann's use of the value-laden term 'idolatry' (rather than the neutral 'polytheism') reflects a commitment to Israelite religion's uniqueness, often tied to religious/national ideals, while scholars minimizing biblical distinctiveness prefer neutral language. The unit's broader methodological lesson: comparative study must guard against both overstating difference (as in the Flood story) and assuming the Bible always contrasts sharply with its environment — later units will show cases where similarity, not difference, dominates.",
+      "context_logic": "Exam-relevant 'meta' point about doing comparative ANE scholarship responsibly — warns against reading every comparison as another proof of biblical uniqueness, previewing the course's later, less contrastive case studies.",
+      "source": "",
+      "tags": ["overview", "Unit_04", "method", "terminology", "comparative_study"]
+    }
+  ]
+}

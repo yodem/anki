@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "book": "Exodus–Deuteronomy / Hammurabi; Genesis 16;21",
+    "work": "Unit 07 — Biblical Law Literature in Its Ancient Near Eastern Context, Part II",
+    "chapter": "7.2 Casuistic and Apodictic Law: A Comparative Look",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "07 Biblical Law II",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What did Alt find when he examined the ancient Near Eastern law codes for casuistic and apodictic patterns?",
+      "back": "He found that the ANE law codes follow the casuistic pattern almost exclusively — conditional \"if...then\" formulations — with essentially no equivalent to biblical apodictic law.",
+      "context_logic": "This asymmetry (casuistic everywhere, apodictic only in the Bible) is the empirical basis for Alt's claim that apodictic law is a distinctively Israelite creation.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "Alt", "casuistic_law"]
+    },
+    {
+      "type": "Context",
+      "front": "What example from the Laws of Lipit-Ishtar illustrates the casuistic form typical of Mesopotamian law codes?",
+      "back": "Lipit-Ishtar §2: \"If a man dies without male offspring, an unmarried daughter shall be his heir\" — a conditional case-based rule, typical of the casuistic form dominant across ANE codes.",
+      "context_logic": "One of three parallel examples (with Hammurabi §3 and Middle Assyrian Laws §7) Alt used to show the casuistic form spans different Mesopotamian codes and periods.",
+      "source": "Laws of Lipit-Ishtar §2",
+      "source_snippet": "If a man dies without male offspring, an unmarried daughter shall be his heir",
+      "tags": ["Context", "Unit_07", "Lipit-Ishtar", "casuistic_law"]
+    },
+    {
+      "type": "Context",
+      "front": "What does Code of Hammurabi §3 illustrate about casuistic legal form?",
+      "back": "§3 states: \"If a man comes forward to give false testimony in a case but cannot bring evidence for his accusation, if that case involves a capital offense, that man shall be killed\" — a multi-clause conditional case, showing casuistic law's attention to circumstantial detail (false testimony plus capital case).",
+      "context_logic": "Illustrates casuistic law's characteristic nesting of conditions (perjury, evidentiary failure, severity of the underlying case) before stating the penalty.",
+      "source": "Code of Hammurabi §3",
+      "source_snippet": "If a man comes forward to give false testimony...that man shall be killed",
+      "tags": ["Context", "Unit_07", "Hammurabi", "casuistic_law"]
+    },
+    {
+      "type": "Context",
+      "front": "What does Middle Assyrian Laws §7 illustrate about the casuistic pattern?",
+      "back": "§7 states: \"If a woman should lay a hand upon a man and they prove the charges against her, she shall pay 1,800 shekels of lead; they shall strike her 20 blows with rods\" — another conditional, case-specific formulation typical of Mesopotamian law.",
+      "context_logic": "A third code (Middle Assyrian Laws), alongside Lipit-Ishtar and Hammurabi, confirming the casuistic pattern's near-universality across ANE legal traditions and periods.",
+      "source": "Middle Assyrian Laws §7",
+      "source_snippet": "If a woman should lay a hand upon a man...20 blows with rods",
+      "tags": ["Context", "Unit_07", "Middle_Assyrian_Laws", "casuistic_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "What did Alt conclude about the origins of casuistic vs. apodictic law in the Bible?",
+      "back": "Alt concluded that the two patterns derive from independent sources: casuistic law is part of the general ancient Near Eastern legal inheritance, while apodictic law is a distinctively Israelite innovation.",
+      "context_logic": "This conclusion reframes the earlier (previous lesson's) uniqueness debate: instead of asking whether individual laws' content is unique, Alt locates uniqueness in a specific legal form.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "Alt", "apodictic_law"]
+    },
+    {
+      "type": "Context",
+      "front": "How does Alt's claim about apodictic law's Israelite origin connect to the earlier debate over Greenberg's uniqueness thesis?",
+      "back": "It raises the same question in a new form: if apodictic law was indeed invented by biblical scribes, what does that fact say about the distinctiveness of biblical religion and law — echoing the earlier debate (previous lesson) over Greenberg's claims about biblical law's uniqueness.",
+      "context_logic": "Shows how the form-based inquiry into apodictic law is a continuation, not a replacement, of the content-based uniqueness debate.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_07", "Greenberg", "biblical_law_uniqueness"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is Shalom Paul's explanation for why apodictic law is integral to biblical jurisprudence but absent from Mesopotamian law?",
+      "back": "Paul argues that Israelite society was founded on a covenant based on the will of God, who declared His demands publicly and directly to the whole community, establishing a personal \"I-Thou\" relationship — a religious basis with no equivalent in Mesopotamian legal systems.",
+      "context_logic": "Paul's covenant theory gives a theological/sociological rationale for the casuistic/apodictic asymmetry Alt observed empirically.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "Shalom_Paul", "covenant", "apodictic_law"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does Shalom Paul characterize the difference between casuistic and apodictic law in function and tone?",
+      "back": "Casuistic law deals with precedent and \"what is\" — descriptive, relative, conditional, impersonal (\"If a man...\"). Apodictic law expresses \"what must and ought to be\" — prescriptive, absolute, categorically imperative, personal (\"Thou shalt not\").",
+      "context_logic": "This is the core conceptual contrast underlying Paul's argument that apodictic law serves a different (society-shaping) function than casuistic law.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_07", "Shalom_Paul", "casuistic_law", "apodictic_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "In Paul's view, what is the purpose of apodictic commandments, as opposed to casuistic law?",
+      "back": "Its purpose is to shape a society by imposing categorical religious and moral demands — not merely to state cases and provide remedies for them, as casuistic law does.",
+      "context_logic": "Completes Paul's argument: apodictic law is society-forming, not case-adjudicating, which explains why it saturates biblical covenant material.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "Shalom_Paul", "apodictic_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the main criticism of Paul's (and Greenberg's) claim that apodictic law is a uniquely Israelite trademark?",
+      "back": "Critics argue the claim rests on too limited a database: while ANE legal literature indeed lacks the apodictic pattern, the pattern itself appears extensively in other ANE genres, such as diplomatic treaties and wisdom instructions.",
+      "context_logic": "Undercuts the 'apodictic = uniquely Israelite' claim by showing the form existed in the ANE, just not within legal codes specifically.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "biblical_law_uniqueness", "critique"]
+    },
+    {
+      "type": "Context",
+      "front": "What example shows apodictic-style commands in ANE diplomatic treaties?",
+      "back": "Vassal treaties between emperors and subject kings include direct, unconditional commands such as \"Do not do evil against My Majesty!\" — structurally identical to biblical apodictic law, but outside a legal context.",
+      "context_logic": "One of two non-legal ANE genres (with wisdom instructions) cited as possible sources for the apodictic form, suggesting it may have been borrowed rather than legally invented.",
+      "source": "",
+      "source_snippet": "Do not do evil against My Majesty!",
+      "tags": ["Context", "Unit_07", "treaties", "apodictic_law"]
+    },
+    {
+      "type": "Context",
+      "front": "What example shows apodictic-style commands in ANE wisdom literature?",
+      "back": "Wisdom instructions use direct apodictic-style advice, e.g., \"Do not speak arrogantly to your mother! Do not question the words of your god!\" — again unconditional commands outside a legal setting.",
+      "context_logic": "Supports the borrowing hypothesis: apodictic phrasing may have entered biblical law from wisdom literature rather than being a legal innovation, though this cannot be proven or disproven.",
+      "source": "",
+      "source_snippet": "Do not speak arrogantly to your mother!",
+      "tags": ["Context", "Unit_07", "wisdom_literature", "apodictic_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "Even if the apodictic form was borrowed from a non-legal ANE genre, why does its adoption as biblical law remain significant?",
+      "back": "Its legal adoption corresponds to the biblical tendency to present God as the direct source of law — reflecting the idea that law is a direct divine obligation, which can be added to the list of biblical law's distinctive features even if the form itself wasn't invented from scratch.",
+      "context_logic": "Preserves a version of the uniqueness claim (theological framing of law) even after conceding the apodictic form may not be an Israelite invention.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "biblical_law_uniqueness", "apodictic_law"]
+    },
+    {
+      "type": "Context",
+      "front": "What caveat tempers the conclusion about apodictic law's distinctiveness?",
+      "back": "These points of uniqueness should not obscure the broader fact that biblical law, taken as a whole, remains an integral part of the general ancient Near Eastern legal legacy.",
+      "context_logic": "Closing methodological caveat: comparative study should balance identifying distinctive features against recognizing shared ANE heritage — a recurring theme across the unit.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_07", "comparative_method", "biblical_law"]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "book": "Exodus (Covenant Code) / Laws of Hammurabi",
+    "work": "Unit 06 — Biblical Law I",
+    "chapter": "6.2 Ancient Near Eastern Law — Part II",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "06 Biblical Law I",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is the 'casuistic' formula that structures laws across the ancient Near Eastern law collections?",
+      "back": "A conditional 'If [case/circumstance] ... then [ruling/penalty]' pattern. Nearly every individual law in the ANE collections (and in biblical law) is cast in this if-then form, rather than as an unconditional command.",
+      "context_logic": "The shared casuistic form across geographically and chronologically distant collections is one of the key formal similarities scholars use to argue for a common ancient Near Eastern legal tradition.",
+      "source": "",
+      "source_snippet": "the formulation generally uses the pattern \"If … then.\"",
+      "tags": ["Concept", "Unit_06", "casuistic_law", "ANE_law_collections", "legal_form"]
+    },
+    {
+      "type": "Concept",
+      "front": "In what sense are the ancient Near Eastern law collections 'eclectic,' and why does this matter for how we read them?",
+      "back": "None of the collections systematically covers every area of law; they select and present only some topics/cases rather than offering a comprehensive legal code. This selectivity is one reason scholars doubt the collections functioned as exhaustive, binding statute books.",
+      "context_logic": "Eclecticism, alongside shared casuistic form and cross-collection parallels, supports the view that these texts are a genre with a common function (not modern comprehensive law codes) rather than independent complete legislations.",
+      "source": "",
+      "source_snippet": "All the collections are also eclectic: none of them systematically covers different areas of law.",
+      "tags": ["Concept", "Unit_06", "eclectic_law_collections", "ANE_law_collections", "legal_genre"]
+    },
+    {
+      "type": "Concept",
+      "front": "What combination of features leads scholars to conclude that the ANE law collections belonged to a common legal heritage?",
+      "back": "Despite being separated in time and place, the collections share: similar criminal/civil topics, an identical casuistic ('if...then') formula, an eclectic (non-comprehensive) structure, similar norms and viewpoints, and specific parallel laws between collections (e.g., the goring-ox laws).",
+      "context_logic": "This cumulative-evidence argument is the basis for treating the biblical and cuneiform law collections as members of one broader ancient Near Eastern legal-literary tradition rather than independent inventions.",
+      "source": "",
+      "source_snippet": "All these factors suggest that these collections belonged to a common legal heritage.",
+      "tags": ["Concept", "Unit_06", "common_legal_heritage", "ANE_law_collections", "comparative_method"]
+    },
+    {
+      "type": "Context",
+      "front": "According to Jon Taylor, why is it misleading to treat an ANE law collection like a modern statute book cited in court ('paragraph 3 says...')?",
+      "back": "Because the collections were not court-referenced legislation in daily practice; they functioned more as ideology/propaganda establishing the king's legitimacy (his divine selection and achievements) than as a binding legal reference actually invoked in litigation.",
+      "context_logic": "This reframes the law collections' purpose away from positive law and toward royal self-presentation, which underlies later scholarly debate over whether they were ever legally binding.",
+      "source": "",
+      "source_snippet": "it is more a form of propaganda, or ... ideology that establishes, first of all, the king's legitimacy",
+      "tags": ["Context", "Unit_06", "Jon_Taylor", "royal_ideology", "law_code_function"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Jon Taylor mean by calling the ANE law collections a 'mission statement' rather than a record of actual practice?",
+      "back": "The collections state what should happen in a given case ('this is what should happen') as a normative ideal, not necessarily what happened at the day-to-day judicial level — i.e., they are aspirational/ideological rather than descriptive of real case outcomes.",
+      "context_logic": "This distinction (normative ideal vs. descriptive record) is central to the modern skepticism that ANE law collections reflect law as it was actually administered.",
+      "source": "",
+      "source_snippet": "so it is not necessarily what actually happened at the day-to-day level, but a kind of mission statement",
+      "tags": ["Concept", "Unit_06", "Jon_Taylor", "law_code_function", "normative_vs_descriptive"]
+    },
+    {
+      "type": "Concept",
+      "front": "What evidence from other ANE legal documents (verdicts, contracts) casts doubt on the law codes reflecting actual practiced law?",
+      "back": "Verdicts and contracts never cite any law collection as a reference source, and rulings recorded in these documents sometimes directly contradict the law stated in the collections.",
+      "context_logic": "This is the primary documentary evidence behind the scholarly consensus that the law collections did not serve as binding law books consulted by judges in real cases.",
+      "source": "",
+      "source_snippet": "other legal documents, such as verdicts or contracts, do not use any law collection as a reference book",
+      "tags": ["Concept", "Unit_06", "ANE_law_collections", "law_in_practice", "legal_documents"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What are the three main scholarly theories about the true function of the ancient Near Eastern law collections, if not binding statute books?",
+      "back": "(1) Collections of precedents drawn from the royal court's actual rulings; (2) royal propaganda legitimating the king; (3) intellectual/literary material produced by school scribes as part of scribal training, not intended as applied law.",
+      "context_logic": "These three models represent the range of modern explanations for a genre that shares legal form and content but apparently was not cited or enforced as statute — each locates the collections' 'real' purpose in a different institutional setting (court, palace, or scribal school).",
+      "source": "",
+      "source_snippet": "Some scholars thus regard the law codes as collections of precedents from the royal court. Others believe that they are nothing but royal propaganda. A third approach classifies law codes as intellectual material produced by school scribes",
+      "tags": ["Contrast", "Unit_06", "law_code_theories", "ANE_law_collections", "scribal_school"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the 'royal propaganda' theory of ANE law collections differ from the 'scribal-school literary exercise' theory?",
+      "back": "The propaganda theory treats the collections as politically motivated texts designed to legitimate the king's rule; the scribal-school theory treats them as academic/literary compositions used to train scribes, without any necessary political or judicial application.",
+      "context_logic": "Distinguishing these two non-binding-law theories matters because they attribute very different purposes (political vs. pedagogical/literary) to the same textual genre, affecting how historians use the collections as evidence.",
+      "source": "",
+      "source_snippet": "Others believe that they are nothing but royal propaganda. A third approach classifies law codes as intellectual material produced by school scribes for literary purposes.",
+      "tags": ["Contrast", "Unit_06", "law_code_theories", "royal_propaganda", "scribal_school"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Exodus 24:7 report about the 'Book of the Covenant' (sefer ha-brit)?",
+      "back": "Moses took the sefer ha-brit ('Book of the Covenant') and read it aloud to the people, who responded, \"All that the LORD has spoken we will do and obey\" (na'aseh ve-nishma).",
+      "context_logic": "This verse is the key biblical evidence that at least one block of biblical law was regarded, within the narrative itself, as a distinct, bounded written composition ('a book') rather than merely scattered legal statements.",
+      "source": "Exodus 24:7",
+      "source_snippet": "וַיִּקַּח סֵפֶר הַבְּרִית וַיִּקְרָא בְּאָזְנֵי הָעָם",
+      "tags": ["Verse", "Unit_06", "Book_of_the_Covenant", "Exodus_24", "sefer_habrit"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the phrase 'Book of the Covenant' (sefer ha-brit) in Exodus 24:7 suggest about how ancient readers understood this block of biblical law?",
+      "back": "It implies the laws were understood as a self-contained, identifiable written document — read aloud as a unit at Sinai — rather than an undifferentiated part of the narrative; this is the closest the Bible comes to naming one of its own law codes as a discrete 'book.'",
+      "context_logic": "This textual self-designation is what allows scholars to speak of a bounded 'Book of the Covenant' as a distinct legal corpus within Exodus, analogous to the discrete ANE law collections discussed earlier.",
+      "source": "Exodus 24:7",
+      "source_snippet": "at least one of them seems to be referred to as a book in its own right",
+      "tags": ["Concept", "Unit_06", "Book_of_the_Covenant", "biblical_law_codes", "canon"]
+    },
+    {
+      "type": "Concept",
+      "front": "What textual boundaries do scholars generally assign to the 'Book of the Covenant'?",
+      "back": "The laws Moses received from when he 'approached God' (Exodus 20:21) until his descent from Sinai, spanning Exodus 20:22–24:3.",
+      "context_logic": "Establishing these boundaries is what allows scholars to treat the Book of the Covenant as a discrete law code comparable to the cuneiform collections, and to analyze its individual laws (e.g., the goring ox) against ANE parallels.",
+      "source": "Exodus 20:21; Exodus 20:22-24:3",
+      "source_snippet": "from when he \"approached God\" (Exod 20:21) until he descended from Sinai (Exod 20:22–24:3)",
+      "tags": ["Concept", "Unit_06", "Book_of_the_Covenant", "Exodus_20-24", "biblical_law_codes"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "Why is the Book of the Covenant (Exodus 20:22–24:3) significant within the broader study of ANE law collections?",
+      "back": "It is considered the oldest law code in the Bible, making it the natural starting point for comparing biblical law directly against the earlier cuneiform collections (e.g., Laws of Hammurabi, Eshnunna) discussed in this unit.",
+      "context_logic": "Its status as the oldest biblical code is precisely why it (rather than Deuteronomy or the Holiness Code) is the primary text used for close comparison with ANE law, such as the goring-ox law.",
+      "source": "Exodus 20:22-24:3",
+      "source_snippet": "it is considered among scholars to be the oldest of its kind in the Bible",
+      "tags": ["Verse-Text Relation", "Unit_06", "Book_of_the_Covenant", "biblical_law_codes", "comparative_method"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why do many scholars maintain that ANE and biblical law codes were never binding legislation actually applied in courts?",
+      "back": "Because independent legal records (verdicts, contracts) neither cite the codes nor consistently follow their rulings, leading scholars to view the codes instead as royal ideology, royal-court precedent collections, or scribal-literary compositions — normative statements rather than enforced statutes.",
+      "context_logic": "This synthesizes the lecture's core methodological point: comparative study of ANE and biblical law must treat these texts as a shared literary-ideological genre, not as courtroom-applied statute books, when analyzing specific parallels like the goring ox.",
+      "source": "",
+      "source_snippet": "Scholars tend to doubt that the law codes reflect the law which was actually practiced.",
+      "tags": ["Concept", "Unit_06", "ANE_law_collections", "law_in_practice", "law_code_theories"]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "book": "Lamentations / Mesopotamian city laments",
+    "work": "Unit 12 — Lamentation Literature",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "12 Lamentation Literature::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Argument",
+      "front": "What is the central thesis of this unit's comparison between the book of Lamentations and the Sumerian city laments?",
+      "back": "Although the two traditions share striking motifs (restlessness, silenced music, broken pottery, foxes in the ruins), a genetic/literary relationship is historically impossible — the Sumerian city-lament tradition had already died out roughly a thousand years before Lamentations was composed. The comparison is therefore reframed from a historical question (did one influence the other?) into a typological one (how did two unrelated cultures independently shape the genre of national-destruction lament, and what does each choice reveal about its theology?).",
+      "context_logic": "This is the unit's methodological pivot: everything that follows (nature of destruction, divine responsibility, causation) is a typological rather than genetic comparison, and a student who misses this framing will misread every subsequent parallel as evidence of borrowing.",
+      "source": "",
+      "tags": ["overview", "Unit_12", "thesis", "historical_transmission"]
+    },
+    {
+      "type": "Context",
+      "front": "Why can't the shared imagery between the Sumerian city laments and Lamentations be explained by direct literary dependence?",
+      "back": "The transmission of classical Sumerian literature, including the city laments, ended by roughly the 16th century BCE. Lamentations was composed after 586 BCE — about a thousand years later — by which point the Sumerian laments had been forgotten throughout Mesopotamia and the wider ancient Near East. A shared genre with no possible channel of transmission between them is the strongest kind of evidence for independent, typological development rather than influence.",
+      "context_logic": "This chronological gap is the single fact that reroutes the whole unit's method from source-criticism to typology; it is the fact most likely to be tested since it does the most argumentative work.",
+      "source": "",
+      "tags": ["overview", "Unit_12", "historical_transmission", "exam_focus"]
+    },
+    {
+      "type": "Context",
+      "front": "Besides the (defunct) Sumerian city laments, what other Mesopotamian lament genre existed, and why does this unit set it aside?",
+      "back": "Mesopotamian scribes also preserved 'cultic laments' (balag/eršemma-type texts) mourning city and temple destruction, which — unlike the city laments — remained in continuous liturgical use from the third millennium BCE down to the Hellenistic period, meaning they *were* still current when Lamentations was written. The unit deliberately sets them aside because, despite their chronological availability, they are judged thematically less closely related to the biblical book than the older, defunct city-lament corpus is.",
+      "context_logic": "A genre-map exam point: students must not confuse the (chronologically compatible but thematically distant) cultic laments with the (chronologically impossible but thematically close) city laments — this is exactly the kind of distinction an exam would probe.",
+      "source": "",
+      "tags": ["overview", "Unit_12", "historical_transmission", "exam_focus"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the first axis of typological contrast between the two traditions: how do they conceive of destruction itself?",
+      "back": "In the Sumerian city laments, destruction is cosmic: it is inseparable from the overturning of the city's me (its divinely-fixed cosmic operating principles) and the gishur gaza (its plans/rituals), and it spills over into nature itself — fire merges with storm, day is confused with night. In Lamentations, destruction is concrete and historical: siege, famine, sword, and a real fire that burned the Temple, with no violation of natural law. The underlying theological difference: biblical theology (in its major strands) locates divine action within history, while many ANE traditions locate it in nature/cosmos — though the lecturer flags this boundary is not absolute (cf. prophetic 'Day of the Lord' imagery, treated elsewhere).",
+      "context_logic": "This is the first leg of the unit's three-part typology and the clearest big-picture takeaway: cosmic collapse vs. historical catastrophe. Complements, rather than repeats, the granular per-verse cards on the me and on specific fire/nature imagery.",
+      "source": "",
+      "tags": ["overview", "Unit_12", "cosmic_destruction", "exam_focus"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the second axis of typological contrast: who is responsible for the destruction in each tradition?",
+      "back": "The Sumerian laments split divine responsibility between the great gods (Anu, Enlil), who decree and enact destruction, and the city's patron gods, who fail to intercede, are forced into exile, and become the ones who mourn and eventually restore the city — a 'division of labor' typical of polytheism (destroyer gods vs. compassionate gods). Lamentations, as a monotheistic text, has no such division: the same God both destroys and redeems. Sumerian theology operates on a triangle of great gods–patron gods–people; biblical theology operates on a triangle of God–human enemies–Israel.",
+      "context_logic": "Second leg of the typology; the single-God-as-both-destroyer-and-redeemer point is the sharpest monotheism/polytheism contrast in the unit and a natural exam question.",
+      "source": "",
+      "tags": ["overview", "Unit_12", "divine_responsibility", "exam_focus"]
+    },
+    {
+      "type": "Concept",
+      "front": "Is Lamentations' portrayal of divine responsibility theologically uniform across its chapters?",
+      "back": "No. Lamentations 2 presents God as the sole, almost enemy-like agent of destruction, with human agency nearly vanishing from the account. Lamentations 1, by contrast, partially shifts responsibility onto human enemies while still acknowledging divine involvement. The lesson: monotheism constrains the theology (one God, not a cast of competing deities) but does not force a single uniform account of responsibility even within one biblical book.",
+      "context_logic": "A nuance card that prevents over-flattening the God-as-sole-destroyer contrast into a monolithic claim — a common exam trap this unit explicitly warns against.",
+      "source": "Lamentations 1; Lamentations 2",
+      "tags": ["overview", "Unit_12", "divine_responsibility"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the third axis of typological contrast: why does destruction happen, according to each tradition?",
+      "back": "The Sumerian laments offer no coherent doctrine of causation unrelated to human behavior: destruction is variously incomprehensible divine will, the simple expiration of a city's allotted 'reign,' or unchecked human overmultiplying — in no case can humans avert it by changing their conduct, so Sumerian lament theology is not retributive. Lamentations, by contrast, presupposes a sin-and-punishment framework ('Jerusalem sinned grievously, therefore she has become a mockery'), in which human moral failure explains the catastrophe and repentance ('let us test and examine our ways, and return to the Lord,' 3:40) opens a path to restoration.",
+      "context_logic": "Third and final leg of the typology, completing the triad the lecture itself uses to summarize the unit: cosmic vs. historical, great-gods/patron-gods vs. God/enemies/Israel, inexplicable fate vs. sin-and-punishment.",
+      "source": "Lamentations 1; Lamentations 3:40",
+      "tags": ["overview", "Unit_12", "sin_and_punishment", "exam_focus"]
+    },
+    {
+      "type": "Context",
+      "front": "Even though sin-and-punishment is the causal logic of Lamentations, is explaining suffering the book's main purpose?",
+      "back": "No — the book's primary focus is describing and giving voice to suffering, not systematically explaining or justifying it; the sin-and-punishment framework is presupposed rather than argued at length, and it functions mainly to make future restoration possible through acknowledgment of guilt.",
+      "context_logic": "Prevents students from over-reading Lamentations as a treatise on theodicy rather than what it primarily is: a literature of lament and mourning that assumes, rather than defends, a retributive framework.",
+      "source": "",
+      "tags": ["overview", "Unit_12", "sin_and_punishment"]
+    },
+    {
+      "type": "Concept",
+      "front": "Methodologically, what does this unit model about how to compare biblical and ANE texts when direct influence is impossible?",
+      "back": "It models typological (structural/theological) comparison as a legitimate and productive alternative to genetic (historical-influence) comparison: when two literatures cannot have touched, their shared and divergent handling of a common human problem (here, the trauma of national destruction) still illuminates each culture's distinctive theology — cosmology, view of the divine, and view of human responsibility. This is a transferable method for the whole course, not unique to Lamentations.",
+      "context_logic": "This is a 'what this unit teaches about comparative study' card — the meta-lesson the unit is really testing, since most other units in the course DO involve plausible historical contact.",
+      "source": "",
+      "tags": ["overview", "Unit_12", "comparative_method", "exam_focus"]
+    },
+    {
+      "type": "Context",
+      "front": "What historical event anchors the Sumerian city-lament genre, and what event anchors the book of Lamentations?",
+      "back": "The Sumerian city laments (Lament for Ur, for Sumer and Ur, for Uruk, for Eridu, for Nippur) mourn the destruction tied to the collapse of the Third Dynasty of Ur (Ur III) in 2004 BCE. The book of Lamentations mourns the destruction of Jerusalem and its Temple in 586 BCE — the two catastrophes that anchor the genre in each culture, separated by roughly 1,400 years.",
+      "context_logic": "A high-altitude 'anchor the dates' card students need before they can reason about the impossibility of direct transmission argued elsewhere in the unit.",
+      "source": "",
+      "tags": ["overview", "Unit_12", "historical_transmission"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the big-picture takeaway of this unit for exam purposes — the one sentence a student should be able to reconstruct the whole lecture from?",
+      "back": "Lamentations and the Sumerian city laments share vivid genre-level motifs but no possible line of literary transmission, so instead of asking 'who influenced whom,' the unit compares them typologically along three axes — cosmic vs. historical destruction, polytheistic divine division-of-labor vs. monotheistic single-agent responsibility, and non-retributive fate vs. sin-and-punishment — showing how each culture's theology shapes its response to the same universal trauma of a city's fall.",
+      "context_logic": "The single synthesis card meant to sit above all the granular per-motif and per-verse cards, tying the three typological axes back to the unit's opening methodological claim.",
+      "source": "",
+      "tags": ["overview", "Unit_12", "exam_focus", "thesis"]
+    }
+  ]
+}

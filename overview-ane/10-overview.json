@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "book": "Job / Babylonian Theodicy, Ludlul bēl nēmeqi",
+    "work": "Unit 10 — Wisdom: Job",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "10 Wisdom: Job::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is the central thesis of this unit regarding the book of Job?",
+      "back": "Job is not an isolated theological work but the most prominent biblical representative of a broader ancient Near Eastern genre — the 'literature of the righteous sufferer' — a genre known throughout Mesopotamia that disappeared and was rediscovered only in modern times. Reading Job comparatively reframes its central question (why do the innocent suffer?) as part of a shared ANE literary-theological tradition rather than a uniquely biblical problem.",
+      "context_logic": "This is the unit's organizing claim: everything else (the individual Mesopotamian texts, the point-by-point comparisons) serves to substantiate this reframing of Job as generic rather than sui generis.",
+      "source": "",
+      "tags": ["overview", "Unit_10", "thesis", "righteous_sufferer_genre"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Across the three Mesopotamian righteous-sufferer texts, what is the single most important theological variable that determines how close each one comes to Job?",
+      "back": "Whether the sufferer is actually guilt-free. 'Man and His God' resolves its tension by having the sufferer admit likely unknown sin; Ludlul bēl nēmeqi keeps the sufferer's innocence largely intact and only briefly entertains doubt; the Babylonian Theodicy stages open, unresolved argument about it. Job stands at the extreme end: its narrative frame (the divine wager) guarantees the reader's certainty of Job's innocence, which none of the Mesopotamian texts formally guarantees for their protagonists.",
+      "context_logic": "This is the master comparative axis of the unit — not 'do the innocent suffer' (shared by all) but 'does the text let us be SURE they are innocent' (where Job is distinctive), which the granular cards note text-by-text but never state as a single ranking principle.",
+      "source": "",
+      "tags": ["overview", "Unit_10", "innocence", "comparative_axis"]
+    },
+    {
+      "type": "Concept",
+      "front": "What formal literary device makes the book of Job's theological problem sharper than any of its Mesopotamian counterparts?",
+      "back": "The prologue's wager between God and Satan, disclosed to the reader but withheld from Job himself. This narrative frame certifies Job's innocence beyond any doubt he himself could raise, and creates dramatic irony absent from the Mesopotamian texts, whose sufferers must reason about their own possible guilt from the inside with no external confirmation of innocence.",
+      "context_logic": "This is a structural point the unit uses to explain WHY Job's theological protest reads as more radical than the Mesopotamian parallels — a synthesis point, not just restating the wager as plot (which the granular deck already covers).",
+      "source": "Job",
+      "tags": ["overview", "Unit_10", "dramatic_irony", "innocence", "Job"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Which Mesopotamian text is the closest formal/structural parallel to Job, and why — versus which is closest in individual motifs?",
+      "back": "The Babylonian Theodicy is the closest FORMAL parallel: like Job, it is built as an alternating dialogue between a suffering protagonist and a friend defending the gods, marked on the tablets themselves by section dividers per speaker. Ludlul bēl nēmeqi is closer in individual MOTIFS (social degradation by former inferiors, near-death affliction, dream-revealed salvation, public temple thanksgiving) but is a monologue/lament, not a dialogue.",
+      "context_logic": "Synthesizes across texts to distinguish two different kinds of 'closeness' (structural/generic vs. thematic/motivic) that the granular cards treat only text-by-text; this is exam-relevant because students often conflate 'most similar' with a single text.",
+      "source": "Babylonian Theodicy; Ludlul bēl nēmeqi; Job",
+      "tags": ["overview", "Unit_10", "genre_classification", "Babylonian_Theodicy", "Ludlul_bel_nemeqi"]
+    },
+    {
+      "type": "Concept",
+      "front": "What common four-part narrative pattern unites nearly all the righteous-sufferer texts discussed in this unit (Mesopotamian and biblical)?",
+      "back": "Social/physical suffering → the sufferer's questioning or lament → divine deliverance → public thanksgiving/pilgrimage to the temple. This pattern appears in 'Man and His God,' Ludlul bēl nēmeqi, and — per Weinfeld — biblical complaint psalms like Psalm 22, Isaiah 38, and Job 33.",
+      "context_logic": "This is the genre's shared narrative skeleton, useful as a single memorizable template rather than absorbing each text's plot separately; it also sets up why Job itself is an outlier (it lacks a clean thanksgiving-at-the-temple ending in the same stylized form).",
+      "source": "Psalm 22; Isaiah 38; Job 33",
+      "tags": ["overview", "Unit_10", "narrative_pattern", "complaint_psalms"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is Moshe Weinfeld's scholarly contribution to this comparative debate, and why does it complicate a simple 'Job = Mesopotamian sufferer' equation?",
+      "back": "Weinfeld showed that biblical complaint psalms (e.g., Psalm 22) match the Mesopotamian pious-sufferer pattern (suffering, deliverance, temple thanksgiving) more closely than the book of Job itself does. This means the tightest biblical analogue to the Mesopotamian genre is not Job but a different biblical corpus — the psalms of individual lament — complicating any simple one-to-one mapping of 'Job = the biblical righteous-sufferer text.'",
+      "context_logic": "This is the unit's central scholarly-position card: it names the scholar and states the counterintuitive conclusion (Job is the famous case but not the closest structural match), which students must remember as a nuance rather than assuming Job is simply 'the biblical version' of the Mesopotamian genre.",
+      "source": "",
+      "tags": ["overview", "Unit_10", "Moshe_Weinfeld", "scholarly_debate"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the 'personal god' concept found in 'Man and His God' complicate a simple monotheism-vs-polytheism contrast between Job and its Mesopotamian parallels?",
+      "back": "Even within a polytheistic system, the individual sufferer relates to a single, personal, closest god as his own intermediary — a relational structure that resembles, in form, the one-on-one relationship monotheism assumes between a person and God. This means the comparative point is not simply 'Job's monotheism vs. Mesopotamian polytheism' but that the lived religious experience of an individual sufferer's relationship to 'his god' can look strikingly similar across the two systems, even though the surrounding theological frameworks differ.",
+      "context_logic": "A methodological synthesis point: it warns against the naive comparative move of reducing Israel-vs-Mesopotamia to monotheism-vs-polytheism, showing that individual religious experience can converge even where cosmology diverges — a key 'what this unit teaches about comparative method' takeaway.",
+      "source": "Man and His God",
+      "tags": ["overview", "Unit_10", "personal_god", "comparative_method"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does this unit illustrate about how ANE discoveries can change the interpretation of a canonical biblical book, beyond just adding 'parallel texts'?",
+      "back": "For centuries Job was read as a stand-alone theological treatise unique to Israel. The recovery of Mesopotamian righteous-sufferer texts did not just supply 'parallels' — it revealed that Job's central question (why do the innocent suffer?) was being asked, in comparable literary forms, across the ancient Near East for centuries before and alongside Job. This shows comparative ANE study can relocate a book's genre identity, not merely illuminate isolated verses.",
+      "context_logic": "This is the 'method' card the contract requires: what this unit teaches about comparative study as a discipline, distinct from the content-level facts about any single text.",
+      "source": "",
+      "tags": ["overview", "Unit_10", "comparative_method", "ANE_discoveries"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Exam focus: if asked to rank the three Mesopotamian texts by theological closeness to Job, what is the correct order and one-line justification for each?",
+      "back": "1) Babylonian Theodicy — closest overall (dialogue form + friend's arguments nearly identical to Job's friends); 2) Ludlul bēl nēmeqi — close in motif and unresolved suffering, but a monologue/lament, not a dialogue; 3) 'Man and His God' — least close theologically, since its sufferer ultimately accepts probable guilt, undermining true 'righteous sufferer' status despite sharing the basic suffering-then-redemption arc.",
+      "context_logic": "A ranked synthesis card explicitly for exam use, pulling together the separate contrast cards in the granular deck into one ordered, defensible answer — exactly the kind of high-altitude summary the granular deck doesn't provide.",
+      "source": "Babylonian Theodicy; Ludlul bēl nēmeqi; Man and His God; Job",
+      "tags": ["overview", "Unit_10", "exam_focus", "ranking"]
+    },
+    {
+      "type": "Concept",
+      "front": "Exam focus: what should a student cite as the single most 'striking and significant' point of correspondence between Job and the Babylonian Theodicy specifically?",
+      "back": "The friend's argumentative repertoire: nearly every rhetorical move used by the Babylonian Theodicy's friend (implying hidden guilt/improper ritual, promising eventual justice for the sufferer and punishment for the wicked, urging pious submission without full understanding, and boasting of his own devotion as a model) reappears in the speeches of Job's three friends — a correspondence in argumentative CONVENTION, not just shared theme.",
+      "context_logic": "Distills the unit's strongest single piece of evidence for genre-level (not just thematic) kinship between Job and a Mesopotamian text, which is the kind of specific, citable comparison an exam question is likely to target.",
+      "source": "Babylonian Theodicy; Job",
+      "tags": ["overview", "Unit_10", "exam_focus", "friend_rhetoric"]
+    },
+    {
+      "type": "Concept",
+      "front": "What open question does the unit deliberately leave unresolved about Job and the Babylonian Theodicy, and why does this matter for how students should use the comparison?",
+      "back": "Despite the strong formal and rhetorical parallels, the unit flags unspecified but 'significant dissimilarities' between how the Babylonian Theodicy and Job approach the problem of suffering, without detailing them. This is a methodological caution: shared genre and shared argumentative moves do not amount to theological identity — students should use the comparison to illuminate structure and convention, not to collapse Job's distinct theological stance into its Mesopotamian counterpart.",
+      "context_logic": "Captures the unit's built-in caveat against over-reading the parallel — an exam-relevant nuance likely to be tested as a 'don't overstate the comparison' point, and a natural closing synthesis card.",
+      "source": "Babylonian Theodicy; Job",
+      "tags": ["overview", "Unit_10", "exam_focus", "caveat"]
+    }
+  ]
+}

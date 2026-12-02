@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "book": "Genesis 1 / Enuma Elish",
+    "work": "Unit 02 — Biblical Creation Traditions",
+    "chapter": "2.1 Introduction: The Mesopotamian Creation Myth Enuma Elish",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "02 Biblical Creation Traditions",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is Enuma Elish and what does it describe?",
+      "back": "Enuma Elish (Akkadian, 'When above') is the most important and detailed Mesopotamian creation myth. It describes the creation of the world by the Babylonian god Marduk, out of the body of the primeval Sea, personified as the monster Tiamat.",
+      "context_logic": "Establishes the baseline Mesopotamian text against which Genesis 1 will be compared throughout the unit.",
+      "source": "Enuma Elish",
+      "source_snippet": "describes the creation of the world by the Babylonian god Marduk",
+      "tags": ["Concept", "Unit_02", "Enuma_Elish", "Marduk", "creation_myth"]
+    },
+    {
+      "type": "Concept",
+      "front": "What happens in the central battle of Enuma Elish between Marduk and Tiamat?",
+      "back": "Marduk, patron god of Babylon and chief of the pantheon, fights and defeats Tiamat, the primeval Sea. He kills her, rips her body into two halves, and uses those halves to construct the world.",
+      "context_logic": "This battle-and-dismemberment sequence is the key structural element later compared (and contrasted) with the calm, non-violent divine action in Genesis 1.",
+      "source": "Enuma Elish",
+      "source_snippet": "Marduk wins the battle, kills Tiamat, rips her body into two halves",
+      "tags": ["Concept", "Unit_02", "Enuma_Elish", "Tiamat", "Marduk"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does Enuma Elish matter for the comparative study of Genesis 1?",
+      "back": "Enuma Elish 'exhibits several interesting similarities to the biblical creation story in Genesis 1,' making it the primary Mesopotamian text scholars use to illuminate the background, structure, and theology of Genesis 1.",
+      "context_logic": "Frames the entire unit's comparative method: using a well-preserved ANE parallel to surface both shared conceptions and biblical innovations.",
+      "source": "Enuma Elish",
+      "source_snippet": "exhibits several interesting similarities to the biblical creation story in Genesis 1",
+      "tags": ["Context", "Unit_02", "Enuma_Elish", "Genesis_1", "comparative_method"]
+    },
+    {
+      "type": "Context",
+      "front": "When was Enuma Elish composed, and how was it used at the Babylonian New Year festival?",
+      "back": "Enuma Elish was probably composed in the second millennium BCE. During the first millennium BCE it was read annually before Marduk's statue as part of the Babylonian New Year festival; some scholars believe it was even dramatized in the temple.",
+      "context_logic": "Shows the myth was not merely literary but had an active cultic function, underscoring its centrality to Babylonian religious life.",
+      "source": "Enuma Elish",
+      "source_snippet": "read annually before Marduk's statue as part of the Babylonian New Year festival",
+      "tags": ["Context", "Unit_02", "Enuma_Elish", "New_Year_festival", "cultic_use"]
+    },
+    {
+      "type": "Context",
+      "front": "What does the survival of Enuma Elish tablets, including a school-exercise copy, reveal about its cultural role?",
+      "back": "Most surviving copies come from Assurbanipal's library in fine library script (per Assyriologist Dr. Jon Taylor), but one tablet is a school exercise — learning Enuma Elish was part of the standard scribal curriculum alongside word lists and name-writing, so scribes already knew the story before producing library manuscripts.",
+      "context_logic": "Demonstrates how deeply embedded the myth was in scribal education, explaining its wide diffusion and stability across copies.",
+      "source": "Enuma Elish",
+      "source_snippet": "learning Enuma Elish was part of the standard scribal curriculum",
+      "tags": ["Context", "Unit_02", "Enuma_Elish", "scribal_curriculum", "Assurbanipal"]
+    }
+  ]
+}

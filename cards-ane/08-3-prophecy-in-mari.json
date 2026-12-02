@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "book": "Prophets / Mari & Neo-Assyrian prophecy",
+    "work": "Unit 08 — ANE & Biblical Prophecy",
+    "chapter": "8.3 Prophecy in Mari",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "08 ANE & Biblical Prophecy",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What was Mari, and how and when was it discovered?",
+      "back": "Mari was an Old Babylonian-period kingdom on the Middle Euphrates in what is now Syria. It was accidentally discovered in 1933 and excavated by French archaeologists, yielding a royal palace of over 300 rooms and more than 25,000 clay tablets, before being destroyed by Hammurabi of Babylon in 1760 BCE.",
+      "context_logic": "Provides the historical/archaeological grounding for why Mari's tablets are a major source for ANE prophecy studies.",
+      "source": "",
+      "source_snippet": "it was finally destroyed by the Babylonian king Hammurabi in 1760 BCE",
+      "tags": ["Concept", "Unit_08", "Mari", "archaeology", "Hammurabi"]
+    },
+    {
+      "type": "Context",
+      "front": "What kinds of information do the Mari tablets, mostly written in Akkadian, provide?",
+      "back": "They shed light on political and military events, the royal court and its officials, and religious and daily life at Mari.",
+      "context_logic": "Establishes the breadth of the Mari archive as a historical source before narrowing to its prophecy-related letters.",
+      "source": "",
+      "source_snippet": "shed light on political and military events, the royal court and its officials, and religious and daily life",
+      "tags": ["Context", "Unit_08", "Mari_tablets", "Akkadian"]
+    },
+    {
+      "type": "Concept",
+      "front": "Who were the Amorites, and why are the Mari texts especially valuable for illuminating biblical institutions?",
+      "back": "The Amorites were West-Semitic nomadic sheep-herders who, from the late third millennium BCE, settled and became the dominant ethnic group at Mari. Because Amorites and Israelites belong to the same West-Semitic branch, the Akkadian Mari texts — colored by Amorite culture — shed unusually direct light on biblical institutions and customs.",
+      "context_logic": "Explains the ethnolinguistic basis for treating Mari as a uniquely close comparative source for biblical studies, more so than other Mesopotamian sites.",
+      "source": "",
+      "source_snippet": "Because the Amorites and Israelites share a common West-Semitic branch, the Akkadian Mari texts shed unusually direct light on biblical institutions",
+      "tags": ["Concept", "Unit_08", "Amorites", "West_Semitic", "Mari"]
+    },
+    {
+      "type": "Context",
+      "front": "Why do no texts exist in the Amorite language itself, even though Amorites dominated Mari?",
+      "back": "As nomads, the Amorites had no tradition of writing in their own language; their culture and language influence is known only indirectly, through the distinctively Amorite color they gave to the Akkadian texts of Mari.",
+      "context_logic": "Clarifies a common misconception and explains the indirect nature of the evidence for Amorite culture.",
+      "source": "",
+      "source_snippet": "As nomads, the Amorites wrote nothing in their own language, so no Amorite-language texts exist",
+      "tags": ["Context", "Unit_08", "Amorites", "orality"]
+    },
+    {
+      "type": "Concept",
+      "front": "How do we know about Mari prophecies, and what does this imply about their reliability as verbatim quotations?",
+      "back": "Almost all evidence comes from letters written by officials, royal representatives, or court ladies reporting prophets' words to the king; only one known letter was sent by a prophet himself, implying most reported prophecies were paraphrased and perhaps shortened by the letter's author.",
+      "context_logic": "A crucial methodological caveat: the Mari prophetic corpus is largely secondhand and filtered through officials' selective reporting, unlike direct prophetic speech in the Bible.",
+      "source": "",
+      "source_snippet": "the prophecies were not cited verbatim, but were probably paraphrased and perhaps shortened by the letter's author",
+      "tags": ["Concept", "Unit_08", "Mari_letters", "textual_reliability"]
+    },
+    {
+      "type": "Context",
+      "front": "Who typically sent the letters that reported Mari prophecies to the king?",
+      "back": "Officials, royal representatives, and even ladies of the court — not, in almost all cases, the prophets themselves.",
+      "context_logic": "Reinforces the mediated nature of the Mari evidence and who controlled what the king actually heard.",
+      "source": "",
+      "source_snippet": "sent by officials, royal representatives, and even ladies of the court",
+      "tags": ["Context", "Unit_08", "Mari_letters", "royal_court"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the main epithets used for Mari prophets, and what do they mean?",
+      "back": "Muhhû(m)/muhhūtum, meaning 'ecstatic,' referring to their state while prophesying; āpilum/āpiltum, 'the answerer'; and the rare nabû (attested in a single text), thought by many scholars to be an etymological parallel to the biblical title navi.",
+      "context_logic": "Provides the key terminological data used throughout the unit to compare Mesopotamian and biblical prophetic titles.",
+      "source": "",
+      "source_snippet": "A rarer epithet, nabû, known from a single text, is thought by many scholars to be an etymological parallel to the biblical title navi",
+      "tags": ["Concept", "Unit_08", "muhhum", "apilum", "nabu"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does 1 Samuel 19:23-24 illuminate the meaning of the Mari term muhhûm ('ecstatic')?",
+      "back": "Saul's behavior when the spirit of God comes upon him — stripping off his clothes, prophesying, and lying naked before Samuel — illustrates the same association between prophecy and an altered, ecstatic state that underlies the Mari term muhhûm for 'prophet.'",
+      "context_logic": "Connects the Mesopotamian terminology for prophetic frenzy directly to a concrete biblical narrative depicting the same phenomenon.",
+      "source": "1 Samuel 19:23-24",
+      "source_snippet": "he stripped off his clothes also, and prophesied before Samuel in like manner, and lay naked all that day",
+      "tags": ["Verse-Text Relation", "Unit_08", "ecstatic_prophecy", "Saul", "muhhum"]
+    },
+    {
+      "type": "Concept",
+      "front": "What biblical institution have some scholars linked to the Mari epithet āpilum ('the answerer')?",
+      "back": "Some scholars link āpilum to a role of answering human questions on the god's behalf, comparable to the biblical Urim and Thummim, used to obtain a divine answer.",
+      "context_logic": "Draws a functional (not just etymological) parallel between a Mari prophetic title and a specific biblical oracular mechanism.",
+      "source": "",
+      "source_snippet": "some scholars link this to answering human questions, perhaps like the biblical Urim and Thummim",
+      "tags": ["Concept", "Unit_08", "apilum", "Urim_and_Thummim"]
+    }
+  ]
+}

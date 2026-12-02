@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "book": "Exodus–Deuteronomy / Hammurabi; Genesis 16;21",
+    "work": "Unit 07 — Biblical Law Literature in Its Ancient Near Eastern Context, Part II",
+    "chapter": "7.3 Sara and Hagar, Part I",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "07 Biblical Law II",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "How does this lecture shift the use of ANE legal material, compared to previous lectures?",
+      "back": "Instead of using ANE law to illuminate biblical law, this lecture uses it to illuminate biblical narrative — specifically passages describing social norms and customs — using the Abraham-Hagar-Sarah story as the case study.",
+      "context_logic": "Marks the pivot from legal-form comparison (Alt, Paul) to narrative-context comparison, the throughline for the rest of Unit 07.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_07", "comparative_method", "narrative"]
+    },
+    {
+      "type": "Verse",
+      "front": "What is the basic plot of Genesis 16:1-6, the case study for this lecture?",
+      "back": "Sarai, childless, gives her Egyptian servant Hagar to Abram as a wife so she may \"obtain children by her.\" Once pregnant, Hagar treats Sarai with contempt; Sarai blames Abram, who tells her to deal with Hagar as she sees fit; Sarai treats Hagar harshly, and Hagar runs away.",
+      "context_logic": "This narrative is the anchor text for the entire lecture sequence on Sarah, Hagar, and Mesopotamian marriage/slave-girl customs.",
+      "source": "Genesis 16:1-6",
+      "source_snippet": "Behold now, the Lord has prevented me from bearing children...it may be that I shall obtain children by her",
+      "tags": ["Verse", "Unit_07", "Sarah_Hagar", "Genesis_16"]
+    },
+    {
+      "type": "Context",
+      "front": "What does Hammurabi Law §146 say about a slave-woman who bears her master's children and then claims equal status with her mistress?",
+      "back": "If a nadītu gives her husband a slave-woman who then bears children and aspires to equal status with her mistress, the mistress may not sell her (since she bore children) but may mark her inferior status by placing the slave-hairlock on her and counting her among the slave women.",
+      "context_logic": "This is the specific Mesopotamian law scholars connected to Sarah's harsh treatment of Hagar after Hagar 'looked with contempt' on her mistress.",
+      "source": "Code of Hammurabi §146",
+      "source_snippet": "she shall place upon her the slave-hairlock, and she shall reckon her with the slave women",
+      "tags": ["Context", "Unit_07", "Hammurabi", "nadītu"]
+    },
+    {
+      "type": "Concept",
+      "front": "What specific rights and restrictions does Hammurabi §146 grant to the wife regarding the slave-woman?",
+      "back": "The wife cannot sell the slave-woman once she has borne children, but she may assert the slave's inferior status through recognized social conventions — cutting her hair in slave-style and grouping her with the other slave women.",
+      "context_logic": "Clarifies the precise legal content that scholars use to compare with Sarah's 'harsh treatment' of Hagar.",
+      "source": "Code of Hammurabi §146",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "Hammurabi", "nadītu"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Hammurabi §146 parallel the situation of Sarah and Hagar in Genesis 16?",
+      "back": "Both involve a wife giving her husband a slave-girl to bear him children; in both, the slave-girl's status shifts once she bears a child, and the wife responds by asserting her authority over the now-elevated slave — Hammurabi §146 spelling out exactly what the wife may and may not do (cannot sell her, but may mark inferior status).",
+      "context_logic": "The parallel is what first drew scholarly attention to Hammurabi §146 as background for interpreting Sarah's harsh treatment of Hagar.",
+      "source": "Genesis 16:1-6; Code of Hammurabi §146",
+      "source_snippet": "",
+      "tags": ["Verse-Text Relation", "Unit_07", "Sarah_Hagar", "Hammurabi"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why is it problematic to use Hammurabi §146 as direct justification for Sarah's treatment of Hagar?",
+      "back": "§146 does not address an ordinary wife but specifically a nadītu — a class of priestess who lived outside the normal patriarchal family structure — so the law may not straightforwardly apply to Sarah, an ordinary wife.",
+      "context_logic": "This limitation is why the lecture turns to additional, broader legal sources (in Part II) to contextualize the story beyond the special nadītu case.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_07", "Hammurabi", "nadītu", "critique"]
+    },
+    {
+      "type": "Context",
+      "front": "What is a nadītu, and why does her legal status matter for interpreting Hammurabi §146?",
+      "back": "A nadītu was a special class of priestess in Mesopotamia who lived outside the ordinary patriarchal household structure; because her legal situation was atypical, laws written for her (like §146) may not generalize to an ordinary wife like Sarah.",
+      "context_logic": "Understanding the nadītu's special status is essential to correctly scoping what Hammurabi §146 can and cannot tell us about the Sarah-Hagar story.",
+      "source": "Code of Hammurabi §146",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_07", "nadītu"]
+    }
+  ]
+}

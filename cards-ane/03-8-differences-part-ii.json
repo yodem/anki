@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "book": "Genesis 6–9 / Atrahasis, Gilgamesh XI",
+    "work": "Unit 03 — Biblical Flood Story",
+    "chapter": "3.8 The Flood in Mesopotamia and the Bible — Differences Part II",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "03 Biblical Flood Story",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Contrast",
+      "front": "How does the general temperament of the gods/God differ between the Mesopotamian and biblical flood accounts?",
+      "back": "The Mesopotamian gods behave like unstable, impulsive human beings throughout the flood narrative, while the biblical God — though also described in human terms — conducts himself more rationally and reasonably throughout the story.",
+      "context_logic": "Sets up the specific examples (control over nature, the offering scene) that follow, all illustrating this broader contrast in divine temperament and composure.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_03", "divine-temperament"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does God's control over ending the flood in Genesis 8:1 contrast with the Mesopotamian gods' control over their own flood?",
+      "back": "The Mesopotamian gods have limited control over the universe — during the flood they understand its consequences and regret their decision but cannot bring it to an immediate end, and are forced to flee to heaven; the biblical God's control over nature is absolute — when He decides to end the flood, He does so immediately by making a wind blow over the earth so the waters subside (Gen 8:1).",
+      "context_logic": "A concrete narrative payoff of the polytheism-vs-monotheism contrast: divine omnipotence versus divine helplessness before a force the gods themselves unleashed.",
+      "source": "Genesis 8:1",
+      "source_snippet": "God made a wind to blow over the earth, and the waters subsided",
+      "tags": ["Verse-Text Relation", "Unit_03", "divine-omnipotence"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does the biblical God's response to Noah's offering (Gen 8:20–21) both echo and reinterpret the Mesopotamian gods' reaction to Utnapishtim's sacrifice?",
+      "back": "Like the Mesopotamian gods who 'gathered like flies' around the sacrifice out of hunger, God 'smelled the pleasing odor' of Noah's offering — but unlike the starving gods who are physically sustained by the smell, God is only pleased by it and remains independent of any need for sustenance; the Bible preserves the detail of divine smelling while reinterpreting it to maintain God's self-sufficiency.",
+      "context_logic": "A precise example of literary borrowing combined with theological correction: the same physical detail (smelling the offering) is retained but stripped of its original meaning (divine hunger), illustrating exactly how biblical scribes adapted shared material.",
+      "source": "Genesis 8:20-21",
+      "source_snippet": "the LORD smelled the pleasing odor",
+      "tags": ["Verse-Text Relation", "Unit_03", "sacrifice", "divine-independence"]
+    },
+    {
+      "type": "Context",
+      "front": "How did later Jewish interpreters, from late antiquity onward, react to the description of God 'smelling' Noah's offering (Gen 8:21)?",
+      "back": "They often perceived it as an exaggerated anthropomorphism and attempted to soften it in various ways — evidence that the process of refining and de-anthropomorphizing the concept of God, already begun by the biblical scribes themselves, continued developing in post-biblical Jewish thought.",
+      "context_logic": "Shows the same verse being reworked twice over: once by the original biblical authors adapting Mesopotamian material, and again by later exegetes further softening the biblical text's own anthropomorphism.",
+      "source": "Genesis 8:21",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_03", "anthropomorphism", "post-biblical-exegesis"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does Noah's character and reward differ from that of the Mesopotamian flood heroes?",
+      "back": "Unlike the Mesopotamian flood heroes, Noah is not a mythological hero, is not granted exceptional wisdom like Atrahasis, and certainly does not receive eternal life or divinity like Utnapishtim; his greatness lies solely in his righteousness and devotion to God, and he is depicted as exceptionally passive, mostly just following God's instructions.",
+      "context_logic": "Ties together the unit's moral-criterion argument (Noah saved for righteousness, not divine favoritism) with the theme of God's total control — Noah's passivity highlights, by contrast, God's absolute agency over events.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_03", "Noah", "passivity"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How might God's repeated blessing of fruitfulness to Noah and his sons (Gen 9:1, 9:7) function as a polemic against the Mesopotamian flood tradition?",
+      "back": "God blesses humanity twice to 'be fruitful and multiply, and fill the earth' (Gen 9:1) and again to 'abound on the earth and increase on it' (Gen 9:7) — a strikingly positive divine attitude toward human procreation that contrasts with, and may polemically respond to, the Mesopotamian view in which the gods feel threatened by humanity's growing numbers and act to curb them.",
+      "context_logic": "Bookends the unit's central noise/procreation contrast: where the flood began (in Atrahasis) because the gods resented human multiplication, it ends (in Genesis) with God actively commanding and blessing that same multiplication.",
+      "source": "Genesis 9:1; Genesis 9:7",
+      "source_snippet": "Be fruitful and multiply, and fill the earth",
+      "tags": ["Verse-Text Relation", "Unit_03", "fruitful-and-multiply", "polemic"]
+    }
+  ]
+}

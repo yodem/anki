@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "book": "Genesis / Kaufmann",
+    "work": "Unit 04 — The Creating God — Theology",
+    "chapter": "4.8 Conclusion and Evaluation: To What Extent Is Biblical Thought Revolutionary?",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "04 The Creating God — Theology",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "Why does the unit suggest that the scholarly debate over the uniqueness of biblical religion cannot be fully separated from ideology?",
+      "back": "Scholars stressing Israelite religion's uniqueness were often committed to religious or national ideals about the Bible's distinctiveness, while scholars minimizing cultural differences tended to belong to other ideological schools — so the underlying commitments of scholars shape how they read the same comparative evidence.",
+      "context_logic": "Encourages critical awareness that comparative conclusions (e.g., Kaufmann's vs. Wellhausen's) are not purely neutral historical findings but are entangled with the scholars' own religious/political commitments.",
+      "source": "",
+      "source_snippet": "cannot be detached from contemporary religious and political discourse",
+      "tags": ["Context", "Unit_04", "historiography", "ideology"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the choice between the terms 'idolatry' and 'polytheism' reflect a scholar's ideological stance in this debate?",
+      "back": "Kaufmann's use of the loaded biblical term 'idolatry' (from 'idol') signals a commitment to biblical religion's essential distinctiveness, while scholars who downplay that distinctiveness prefer the religiously neutral, descriptive term 'polytheism.'",
+      "context_logic": "Ties back directly to Kaufmann's terminological choice explained in Unit 4.2, now framed explicitly as a marker of ideological position rather than a neutral descriptive decision.",
+      "source": "",
+      "source_snippet": "Kaufmann uses the loaded term \"idolatry\"... while scholars who downplay biblical distinctiveness prefer the neutral term \"polytheism\"",
+      "tags": ["Concept", "Unit_04", "terminology", "Kaufmann", "ideology"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why does the unit suggest that Kaufmann's monolithic, unified picture of Israelite faith is bound to include some hard-pressed claims or inaccuracies?",
+      "back": "Because the biblical corpus spans centuries, dozens of genres, and many different sources reflecting different perceptions of God — expecting complete religious-philosophical unity across such a complex, multi-authored corpus is unrealistic, so any single unifying theory (like Kaufmann's) will strain against some of the evidence.",
+      "context_logic": "Explains the structural reason Kaufmann's critics (Wellhausen and others) can point to counter-examples like Psalm 74 or the territorial-deity verses without wholly refuting his core insight.",
+      "source": "",
+      "source_snippet": "complete religious-philosophical unity across such a complex corpus would be unrealistic",
+      "tags": ["Argument", "Unit_04", "Kaufmann_critique", "biblical_diversity"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is the unit's final verdict on the relationship between Kaufmann's model and the critiques raised by Wellhausen and others?",
+      "back": "The critical discussions (monolatry/henotheism, other-gods verses, the Psalm 74 sea-battle, Akhenaten) mainly serve to soften and broaden Kaufmann's dogmatic philosophy rather than negate it: Kaufmann's fundamental observations remain valid for large sections of biblical literature, while other sections reflect the more gradual, complicated historical process by which monotheism emerged — enriching, not undermining, the overall picture of the Bible as fundamentally monotheistic.",
+      "context_logic": "This is the unit's capstone synthesis: it resolves the Kaufmann-vs-Wellhausen tension not by declaring a winner but by integrating both as complementary levels of description.",
+      "source": "",
+      "source_snippet": "the main contribution of these critical discussions is thus to soften and broaden Kaufmann's dogmatic philosophy, not to negate it",
+      "tags": ["Argument", "Unit_04", "synthesis", "Kaufmann", "Wellhausen"]
+    },
+    {
+      "type": "Context",
+      "front": "What methodological caution does the unit raise about future comparisons between the Bible and the ancient Near East later in the course?",
+      "back": "Not every comparison will yield as sharp a set of theological differences as the Flood story did; in some later cases the Bible's similarities to its ANE environment will outweigh the differences. An approach that constantly seeks to maximize cultural differences risks misleading researchers and distorting the findings, so a balanced weighing of similarity and difference is needed case by case.",
+      "context_logic": "Sets expectations for the rest of the course: the difference-emphasizing method (Cassuto/Kaufmann) that worked well for the Flood/creation material should not be applied dogmatically to every future comparison.",
+      "source": "",
+      "source_snippet": "in some cases the Bible's similarities to its environment outweigh the differences",
+      "tags": ["Context", "Unit_04", "methodology", "comparative_method"]
+    }
+  ]
+}

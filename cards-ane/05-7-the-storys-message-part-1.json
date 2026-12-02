@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "book": "Genesis 11 / Mesopotamian ziggurats",
+    "work": "Unit 05 — Tower of Babel",
+    "chapter": "5.7 The Story's Message Part 1",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "05 Tower of Babel",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "What broad question does this lecture set out to answer about the Tower of Babel story?",
+      "back": "What is the meaning/message of the narrative, and how does it use the comparative Mesopotamian information (building technology, ziggurats, Babylon's centrality, name etymology) presented in earlier lectures? Scholars have proposed a range of answers.",
+      "context_logic": "Frames the shift from descriptive comparative background to interpretive synthesis.",
+      "source": "",
+      "source_snippet": "Scholars have proposed a broad range of answers to this question",
+      "tags": ["Context", "Unit_05", "story_message", "interpretation"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the general thrust of the 'satirical' reading of the Tower of Babel story, and who is named as a leading proponent?",
+      "back": "It reads the story as designed to mock Mesopotamian culture and its ideas about the world, the gods, and humanity; Cassuto is named as a leading advocate of this view.",
+      "context_logic": "Introduces the satirical/polemical reading before its detailed defense via Cassuto's commentary.",
+      "source": "",
+      "source_snippet": "the story is designed to mock Mesopotamian culture",
+      "tags": ["Context", "Unit_05", "cassuto", "satire"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to Cassuto, what attitude does the Tower of Babel narrative take toward Babylonian pride in their city, temple, and ziggurat?",
+      "back": "Cassuto calls it 'a kind of satire...a parody,' arguing the Israelites regarded the Babylonians' boastful pride in their city and ziqqurat 'with a smile.'",
+      "context_logic": "Presents Cassuto's core interpretive claim in his own words.",
+      "source": "U. Cassuto, A Commentary on the Book of Genesis, trans. I. Abrahams, Jerusalem 1961, Vol. 2, pp. 227-230",
+      "source_snippet": "a kind of satire...a parody of their customary assertions and narrations",
+      "tags": ["Concept", "Unit_05", "cassuto", "satire"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Cassuto interpret the claim that the tower's top should be 'in heaven,' relative to the Babylonian name Bāb-ilāni ('Gate of the gods')?",
+      "back": "Cassuto argues the story mocks Babylonian pretension: 'God alone, not a human being, can determine where the Gate of God is' — no matter how high the ziqqurat rises, its builders are no closer to heaven than when standing on the ground.",
+      "context_logic": "Shows Cassuto directly connecting the name etymology (Unit 5.6) to the satirical reading of the tower's height.",
+      "source": "U. Cassuto, A Commentary on the Book of Genesis, Vol. 2, pp. 227-230",
+      "source_snippet": "God alone, not a human being, can determine where the 'Gate of God' is",
+      "tags": ["Concept", "Unit_05", "cassuto", "satire"]
+    },
+    {
+      "type": "Concept",
+      "front": "What material shortcoming does Cassuto say the Babylonians failed to reckon with, per his reading of Genesis 11:3?",
+      "back": "That they lacked strong, durable building material — forced by their country's nature to use bricks for stone and asphalt (bitumen) for mortar — meaning their buildings could not be expected to endure.",
+      "context_logic": "Ties Cassuto's satirical reading back to the building-technology contrast discussed in earlier lectures.",
+      "source": "Genesis 11:3",
+      "source_snippet": "you lack strong and durable material...you use bricks for stone and asphalt for mortar",
+      "tags": ["Concept", "Unit_05", "cassuto", "building_material"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to Cassuto, what is the theological lesson behind the destruction and scattering of Babylon's builders?",
+      "back": "That human self-exaltation ('pride of man') is regarded by God as iniquity leading to downfall — 'it is forbidden to man to exalt himself, for only the Lord is truly exalted' — so the shattering of their dominion is a fitting punishment.",
+      "context_logic": "Summarizes the theological/moral conclusion Cassuto draws from the punishment described in the narrative.",
+      "source": "",
+      "source_snippet": "it is forbidden to man to exalt himself, for only the Lord is truly exalted",
+      "tags": ["Concept", "Unit_05", "cassuto", "hubris"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Cassuto interpret the symbolic meaning of 'the city' versus 'the tower' in the Tower of Babel story?",
+      "back": "The city represents political hubris — the ambition to build a metropolis so important that all humanity would live there; the tower represents religious hubris — the ambition to build a structure connecting heaven and earth.",
+      "context_logic": "Breaks Cassuto's single satirical reading into its two distinct symbolic components.",
+      "source": "",
+      "source_snippet": "The city represents political hubris...The tower represents religious hubris",
+      "tags": ["Concept", "Unit_05", "cassuto", "hubris"]
+    },
+    {
+      "type": "Concept",
+      "front": "How, according to Cassuto, does the Tower of Babel story mock the Mesopotamian etymology of Babylon's name?",
+      "back": "The story denies that Babel is the 'gate of the gods' or the meeting-point of heaven and earth; instead it recasts Babel as a place of schism and confusion.",
+      "context_logic": "Connects Cassuto's reading directly back to the wordplay analyzed in the prior lecture (5.6).",
+      "source": "",
+      "source_snippet": "Babel is not the gate of the gods...Babel is a place of schism and confusion",
+      "tags": ["Concept", "Unit_05", "cassuto", "babel_wordplay"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to Cassuto, why does the comparison between Israelite and Mesopotamian building materials serve a mocking function?",
+      "back": "By presenting Mesopotamian materials (brick, bitumen) as inferior to Israelite stone and clay/lime, the story implies the Babylonians lacked the basic material means for their ambitious project, making the whole enterprise ridiculous.",
+      "context_logic": "Shows how Cassuto reads the earlier building-technology material (Units 5.2-5.3) as part of the satire, not neutral description.",
+      "source": "",
+      "source_snippet": "presents Mesopotamian building materials as inferior to those used by the Israelites",
+      "tags": ["Concept", "Unit_05", "cassuto", "building_material"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does God's action of 'going down' in Genesis 11:5 support Cassuto's satirical reading?",
+      "back": "Cassuto reads God's need to 'go down' to see the tower as underscoring how laughably far the structure actually is from the heavens, despite the builders' pretensions.",
+      "context_logic": "Ties a specific verb in the verse to the satirical interpretation of the tower's supposed grandeur.",
+      "source": "Genesis 11:5",
+      "source_snippet": "The tower is so far from the heavens that God above must 'go down'",
+      "tags": ["Verse-Text_Relation", "Unit_05", "cassuto", "genesis_11"]
+    },
+    {
+      "type": "Context",
+      "front": "How widely held is the satirical/anti-Mesopotamian-polemic reading of the Tower of Babel story among scholars?",
+      "back": "Many scholars besides Cassuto have proposed similar interpretations, reading the narrative as a satirical polemic against Mesopotamian pride and pretension.",
+      "context_logic": "Signals that Cassuto's view represents a broader scholarly camp, contrasted in the next lecture with a competing universalist reading.",
+      "source": "",
+      "source_snippet": "Similar interpretations...have been proposed by many other scholars",
+      "tags": ["Context", "Unit_05", "satire", "scholarly_consensus"]
+    },
+    {
+      "type": "Context",
+      "front": "What other Genesis episode is noted as also potentially reflecting an anti-Babylonian polemic?",
+      "back": "Jacob's dream in Genesis 28 has been understood by some scholars as an anti-Babylonian polemic, though this unit does not elaborate further and refers students to the course website.",
+      "context_logic": "Points to a related comparative case beyond the Tower of Babel, without asserting details not given in the paragraph.",
+      "source": "Genesis 28",
+      "source_snippet": "another episode in the book of Genesis has been understood as an anti-Babylonian polemic",
+      "tags": ["Context", "Unit_05", "jacobs_dream", "genesis_28"]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "book": "Genesis / Kaufmann",
+    "work": "Unit 04 — The Creating God — Theology",
+    "chapter": "4.4 Kaufmann's Theological Model, Part 3",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "04 The Creating God — Theology",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Contrast",
+      "front": "How does the status of the sea differ between Enūma Eliš and Genesis 1?",
+      "back": "In Enūma Eliš, the primordial sea Tiamat is a divine/semi-divine entity belonging to the same sphere as Marduk and subject to nature's laws like him, so Marduk's victory over her is only a matter of degree within the divine realm. In Genesis 1, the primordial waters are an inanimate element of nature, entirely external to God, who alone belongs to the transcendent, supernatural sphere.",
+      "context_logic": "This is Kaufmann's central illustration of the God/nature separation: the same mythic element (cosmic sea) is divine in Mesopotamia but merely natural (non-divine) in the Bible.",
+      "source": "Genesis 1; Enuma Elish",
+      "source_snippet": "between God and the world there is an unsurmountable, fundamental separation",
+      "tags": ["Contrast", "Unit_04", "Kaufmann", "Enuma_Elish", "Tiamat", "Marduk"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Kaufmann mean by describing the biblical God's relation to nature as an 'unsurmountable, fundamental separation'?",
+      "back": "Kaufmann holds that the ideal of a single supreme god removed all of nature entirely from the divine sphere: nature became an object, a creation, devoid of any divine element, so that God and the world belong to two categorically different, unbridgeable orders of existence.",
+      "context_logic": "Generalizes the Tiamat/primordial-waters contrast into Kaufmann's overarching principle that distinguishes Israelite monotheism from ANE polytheism.",
+      "source": "",
+      "source_snippet": "Nature was reduced to the level of an object, a creation, devoid of any divine element",
+      "tags": ["Concept", "Unit_04", "Kaufmann", "God_and_nature", "transcendence"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does biblical Noah differ from his Mesopotamian flood-hero counterparts?",
+      "back": "Noah remains fully human throughout and after the Flood — he is not elevated to immortality and possesses no extraordinary wisdom or might, unlike Mesopotamian flood heroes (e.g., Utnapishtim/Ziusudra) who typically attain divine or semi-divine status.",
+      "context_logic": "Extends Kaufmann's God/nature separation to a human/divine separation: just as nature cannot cross into the divine sphere, humans cannot cross into it either (no apotheosis).",
+      "source": "",
+      "source_snippet": "Biblical Noah, unlike his Mesopotamian counterparts, remains fully human throughout the Flood story",
+      "tags": ["Contrast", "Unit_04", "Kaufmann", "Noah", "Flood"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is 'apotheosis,' and why does Kaufmann say Israelite religion contains none?",
+      "back": "Apotheosis is the elevation of humans to the level of deity; idolatry believes in it and populates its world with demigods and deified 'forefathers.' Kaufmann argues Israelite religion contains no apotheosis, no demigods, and no blending of divine and human seed, because of the absolute separation between God and all created beings, human or natural.",
+      "context_logic": "Completes Kaufmann's three-part separation (divine/nature, divine/human, no myth) and leads into Oppenheimer's summarizing concept of the 'entity continuum.'",
+      "source": "",
+      "source_snippet": "There is no blending of divine and human seed",
+      "tags": ["Concept", "Unit_04", "Kaufmann", "apotheosis", "demigods"]
+    },
+    {
+      "type": "Concept",
+      "front": "What did Binyamin Oppenheimer mean by describing monotheism as rejecting the idolatrous 'entity continuum'?",
+      "back": "Oppenheimer summarized Kaufmann's model by saying idolatry assumes a continuum linking gods, humankind, and nature (allowing movement between categories, e.g. apotheosis), whereas biblical monotheism's uniqueness lies in God's absolute separation from the world — 'an entity void gapes between heaven and earth.'",
+      "context_logic": "Provides the scholarly vocabulary ('entity continuum' / 'entity void') used to synthesize Kaufmann's separate arguments about nature, myth, and humanity into one unifying concept.",
+      "source": "",
+      "source_snippet": "an entity void gapes between heaven and earth",
+      "tags": ["Concept", "Unit_04", "Oppenheimer", "entity_continuum"]
+    }
+  ]
+}

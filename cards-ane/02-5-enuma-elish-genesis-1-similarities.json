@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "book": "Genesis 1 / Enuma Elish",
+    "work": "Unit 02 — Biblical Creation Traditions",
+    "chapter": "2.5 Enuma Elish and Genesis 1 — Similarities",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "02 Biblical Creation Traditions",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What shared water motif appears at the start of both Enuma Elish and Genesis 1?",
+      "back": "In both, the world at the beginning consisted only (or nearly only) of water, called tehom in Hebrew and Tiamat in Akkadian — probably two versions of the same ancient word.",
+      "context_logic": "Consolidates similarities #1-2 from the lecturer's six-point list: shared primeval substance and shared name for it.",
+      "source": "",
+      "source_snippet": "the world consisted only (or nearly only) of water",
+      "tags": ["Concept", "Unit_02", "tehom", "Tiamat", "primeval_waters"]
+    },
+    {
+      "type": "Concept",
+      "front": "What common act of dividing the primeval waters appears in both traditions?",
+      "back": "One of the first acts of creation in both texts was dividing the vast body of water into two parts — forming the heavens above and the groundwater/seawater below — with the god placing an impermeable sheet beneath the upper water to preserve the separation.",
+      "context_logic": "Consolidates similarities #3-4: the splitting of the waters and the barrier preventing the upper water from leaking (raqia / Tiamat's skin).",
+      "source": "",
+      "source_snippet": "dividing the vast body of water into two parts, forming the heavens above and the groundwater/seawater below",
+      "tags": ["Concept", "Unit_02", "firmament", "Tiamat", "splitting_waters"]
+    },
+    {
+      "type": "Concept",
+      "front": "What common final elements do both Enuma Elish and Genesis 1 share in their creation sequences?",
+      "back": "Both traditions have the god create the luminaries and fix their role as calendar markers, and in both the very last creature added to creation is the human being.",
+      "context_logic": "Consolidates similarities #5-6: shared calendrical function of the lights, and humanity as the climactic final creation.",
+      "source": "",
+      "source_snippet": "the last creature added to creation was the human being",
+      "tags": ["Concept", "Unit_02", "creation_of_man", "calendar"]
+    },
+    {
+      "type": "Argument",
+      "front": "What claim do some scholars make about Genesis 1's relationship to Enuma Elish?",
+      "back": "Some scholars believe the biblical creation story is directly based on Enuma Elish — that the author of Genesis 1 knew the Babylonian story and made extensive use of it.",
+      "context_logic": "States the direct-dependence thesis that the paragraph will go on to challenge.",
+      "source": "",
+      "source_snippet": "the biblical creation story is directly based on Enuma Elish",
+      "tags": ["Argument", "Unit_02", "literary_dependence", "Enuma_Elish"]
+    },
+    {
+      "type": "Argument",
+      "front": "What are the three reasons offered against direct literary dependence of Genesis 1 on Enuma Elish?",
+      "back": "(1) The stories' basic plots differ too much to be the same story retold; (2) the tehom/Tiamat linguistic relationship shows Hebrew tehom cannot derive from Akkadian Tiamat, implying a shared third source rather than direct borrowing; (3) myths of a hero-god overcoming the sea are attested across the whole ancient Near East, not only in Mesopotamia.",
+      "context_logic": "The linchpin argument of the section — it reframes the relationship from 'borrowing' to 'common ancient heritage,' a key methodological point for comparative biblical study.",
+      "source": "",
+      "source_snippet": "myths similar to Enuma Elish... are known from all over the ancient Near East, not just Mesopotamia",
+      "tags": ["Argument", "Unit_02", "literary_dependence", "shared_source"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the 'modest conclusion' about the relationship between Genesis 1 and Enuma Elish?",
+      "back": "Genesis 1 does not borrow directly from Enuma Elish; rather, both texts draw on a shared nucleus of common ancient Near Eastern tradition about the world emerging from primordial waters, which the author of Genesis 1 integrated into his own theological framework.",
+      "context_logic": "The unit's guiding methodological takeaway: similarity implies shared tradition, not direct literary copying.",
+      "source": "",
+      "source_snippet": "both texts draw on a shared nucleus of common ancient tradition",
+      "tags": ["Concept", "Unit_02", "shared_source", "comparative_method"]
+    }
+  ]
+}

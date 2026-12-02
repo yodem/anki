@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "book": "Genesis / Kaufmann",
+    "work": "Unit 04 — The Creating God — Theology",
+    "chapter": "4.7 The Limits of Israelite Monotheism: Is There No Mythology in the Bible?",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "04 The Creating God — Theology",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What did Kaufmann argue about the sea creatures (yam, liwyatan, tannin, nahash) mentioned in biblical poetry — are they independent divine powers?",
+      "back": "Kaufmann denied it: he argued the biblical legend never imagines these figures as primeval 'divine' forms of existence; rather, they are always presented as God's own creations, subjugated to him. Thus any 'battle' involving them is a battle between God and his rebellious creations, not a mythic battle between independent divine forces — meaning, for Kaufmann, the Bible contains no true mythology.",
+      "context_logic": "This is Kaufmann's direct application of his no-myth thesis (Unit 4.3) to the biblical sea-monster imagery, and it is precisely the claim the next card's evidence (Psalm 74) is used to challenge.",
+      "source": "",
+      "source_snippet": "the battle as taking place ... between God and His creations, who rebelled against Him",
+      "tags": ["Concept", "Unit_04", "Kaufmann", "sea_monsters", "no_myth"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Psalm 74:13-14 describe God doing to the sea and the Tanninim/Leviathan?",
+      "back": "\"You broke yam in pieces by Your strength; You shattered the heads of the tanninim in the waters. You crushed the heads of Liwyatan, You gave him to be food to sea creatures\" (Ps 74:13-14) — a violent divine battle against the sea and sea-monsters, echoing ANE combat myths (e.g., Baal vs. Yam, Marduk vs. Tiamat).",
+      "context_logic": "The key proof-text scholars use against Kaufmann: the language depicts an actual cosmic battle rather than simple dominion over inert creations.",
+      "source": "Psalm 74:13-14",
+      "source_snippet": "You crushed the heads of Liwyatan",
+      "tags": ["Verse", "Unit_04", "Psalm_74", "sea_battle"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "Why does the sequence of Psalm 74:13-14 followed by 74:16-17 undermine Kaufmann's claim that biblical sea creatures are merely God's subjugated creations?",
+      "back": "Psalm 74 describes the battle against yam/tanninim/Liwyatan (vv. 13-14) and only afterward describes creation itself — 'Yours is the day and yours the night, You have established luminary and sun... You made them' (vv. 16-17). If creation is narrated after the battle, the sea creatures cannot yet have been God's creations when he fought them — implying they were independent, rebellious primeval beings, which is exactly the kind of mythological battle Kaufmann denied exists in the Bible.",
+      "context_logic": "This is the core textual argument in the unit against Kaufmann's 'no mythology' thesis: the ordering of events in Ps 74, not merely the imagery, is what makes the case for genuine biblical myth.",
+      "source": "Psalm 74:13-14, 16-17",
+      "source_snippet": "This sequence suggests the rebellious sea creatures were independent beings threatening God's control before creation",
+      "tags": ["Verse-Text_Relation", "Unit_04", "Psalm_74", "Kaufmann_critique", "biblical_myth"]
+    },
+    {
+      "type": "Context",
+      "front": "What claim did Sigmund Freud make in Moses and Monotheism about Pharaoh Akhenaten and the origin of biblical monotheism?",
+      "back": "Freud proposed that Akhenaten — who in the 14th century BCE elevated the sun-god Aten to sole supremacy and suppressed the cult of Amun — was effectively the father of monotheism, and that the Bible borrowed its monotheistic idea from Akhenaten's reform (a reverse direction of influence, from Israel to Akhenaten, has also been proposed by others).",
+      "context_logic": "Introduces a further challenge to Kaufmann's 'Mosaic monotheism': if a form of monotheism existed in Egypt before or alongside early Israel, biblical monotheism may not be the sui generis 'revelation' Kaufmann described, and ANE religion was not always exclusively polytheistic.",
+      "source": "",
+      "source_snippet": "Freud, in Moses and Monotheism, first proposed that Akhenaten was the father of monotheism",
+      "tags": ["Context", "Unit_04", "Akhenaten", "Freud", "Egyptian_religion"]
+    }
+  ]
+}

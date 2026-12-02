@@ -40,7 +40,7 @@ async function main() {
   logger.banner();
   logger.info(`📂 Documents: ${DOCS_DIR}`);
   logger.info(`🎯 Parent Deck: ${PARENT_DECK}`);
-  logger.info(`🤖 Proxy: ${GEMINI_PROXY_URL}`);
+  logger.info(`🤖 Engine: Gemini SDK (gemini-2.5-pro, in-repo)`);
   
   // Check Anki connection
   logger.divider('Checking Anki');
@@ -69,13 +69,18 @@ async function main() {
   logger.divider('Checking Existing Decks');
   const documentsToProcess: ParsedDocument[] = [];
   const skippedDocuments: string[] = [];
-  
+
   for (const doc of allDocuments) {
-    const subdeckName = getSubdeckName(doc.meta, PARENT_DECK);
-    const exists = await deckExists(subdeckName);
-    
-    if (exists) {
-      skippedDocuments.push(`${doc.filename} (deck: ${subdeckName})`);
+    // Use parent-deck from meta if specified, otherwise use PARENT_DECK env var
+    const effectiveParentDeck = doc.meta.parentDeck || PARENT_DECK;
+    // When parent-deck is specified, we only check if the parent deck exists
+    // We don't skip documents based on thinker-work subdecks anymore
+    const deckToCheck = doc.meta.parentDeck ? effectiveParentDeck : getSubdeckName(doc.meta, effectiveParentDeck);
+    const exists = await deckExists(deckToCheck);
+
+    if (exists && !doc.meta.parentDeck) {
+      // Only skip if using the old thinker-work naming scheme
+      skippedDocuments.push(`${doc.filename} (deck: ${deckToCheck})`);
       logger.debug(`⏭️  Skipping ${doc.filename} - deck already exists`);
     } else {
       documentsToProcess.push(doc);
@@ -131,20 +136,44 @@ async function main() {
         paragraph: para.paragraph,
         meta: para.meta,
         extraCards: para.extraCards,
+        subDeck: para.subDeck,
         flashcards,
         timestamp: new Date().toISOString()
       }, null, 2));
       logger.debug(`  💾 Cached to ${cacheFilename}`);
       
+      // Determine effective parent deck:
+      // 1. If parent-deck is in meta, use that
+      // 2. Else if it's a bible doc with course, use course
+      // 3. Otherwise use PARENT_DECK env var
+      const effectiveDeck = para.meta.parentDeck
+        ? para.meta.parentDeck
+        : (para.meta.domain === 'bible' && para.meta.course)
+          ? para.meta.course
+          : PARENT_DECK;
+
       // Ensure deck exists before adding notes
-      const fullDeckName = para.subDeck
-        ? `${PARENT_DECK}::${para.subDeck}`
-        : getSubdeckName(para.meta, PARENT_DECK);
+      // When parent-deck is specified in meta, we ONLY use subdeck markers
+      // We NEVER fall back to thinker-work naming scheme
+      let fullDeckName: string;
+      if (para.meta.parentDeck) {
+        // Must have a subdeck when using parent-deck
+        if (!para.subDeck) {
+          logger.error(`Paragraph ${para.paragraphIndex} has parent-deck but no subdeck marker`);
+          throw new Error(`Missing subdeck marker for paragraph ${para.paragraphIndex}`);
+        }
+        fullDeckName = `${effectiveDeck}::${para.subDeck}`;
+      } else {
+        // Legacy mode: use thinker-work or custom subdeck
+        fullDeckName = para.subDeck
+          ? `${effectiveDeck}::${para.subDeck}`
+          : getSubdeckName(para.meta, effectiveDeck);
+      }
       await ensureDeck(fullDeckName);
 
       // Add to Anki
       for (const card of flashcards) {
-        const note = flashcardToNote(card, para.meta, PARENT_DECK, para.paragraph, para.subDeck);
+        const note = flashcardToNote(card, para.meta, effectiveDeck, para.paragraph, para.subDeck);
         const result = await addNote(note);
 
         if (result.success) {

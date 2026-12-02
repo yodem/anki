@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "book": "Ecclesiastes / Gilgamesh, Egyptian wisdom",
+    "work": "Unit 11 — Wisdom: Qohelet",
+    "chapter": "Unit 11 Wisdom: Qohelet",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "11 Wisdom: Qohelet",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "In what way is Qohelet an exceptional book within the biblical canon?",
+      "back": "Its language, themes, ideas, and rhetoric all deviate from the mainstream of biblical literature, and it often reveals a skeptical outlook unparalleled in other biblical books.",
+      "context_logic": "Frames the entire unit's approach: Qohelet must be read comparatively because it does not fit the normal biblical mold.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_11", "Qohelet", "biblical_canon"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Why do the usual Mesopotamian/Egyptian comparanda used elsewhere in this course NOT apply to Qohelet?",
+      "back": "Modern research concludes Qohelet is one of the latest books in the Bible — its late biblical Hebrew points to a post-exilic date, and further features suggest it was composed at the beginning of the Hellenistic period rather than the Persian period. This pushes its comparative context away from Mesopotamia toward the Greek and Hellenistic world.",
+      "context_logic": "This is the pivot for the whole unit: unlike Genesis, law, prophecy, and other wisdom books compared to Mesopotamia/Egypt/Canaan, Qohelet's late Hellenistic date requires Greek and Second Temple Jewish comparanda instead.",
+      "source": "",
+      "source_snippet": "late biblical Hebrew",
+      "tags": ["Contrast", "Unit_11", "Qohelet", "Hellenistic_period", "dating"]
+    },
+    {
+      "type": "Concept",
+      "front": "What linguistic evidence points to a late date for Qohelet?",
+      "back": "The book is written in late biblical Hebrew, indicating composition in the post-exilic period; other features suggest an even later date, placing it at the start of the Hellenistic period rather than the Persian period.",
+      "context_logic": "Establishes the philological basis for redating Qohelet, which in turn justifies comparing it to Greek philosophy and Second Temple literature instead of ANE material.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_11", "Qohelet", "late_biblical_Hebrew", "dating"]
+    },
+    {
+      "type": "Concept",
+      "front": "What two philosophical questions does Qohelet intertwine in Qohelet 3:18–22?",
+      "back": "First, whether humanity is superior to animals; second, the fate of the ruach (which may mean soul or breath) after death.",
+      "context_logic": "Identifies the two threads the rest of the unit's close reading will trace through Greek philosophy and Second Temple Jewish thought respectively.",
+      "source": "Qohelet 3:18-22",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_11", "Qohelet", "ruach"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Qohelet argue in Qohelet 3:18–22 about human superiority over animals, and what evidence does he cite?",
+      "back": "Qohelet rejects the common idea that God chose humans to be superior to animals, arguing there is no real difference between them because both die in the same way — the identical fate (death) shows humans have no advantage.",
+      "context_logic": "This is the core skeptical claim of the passage, directly opposed to the dominant biblical view of human dominion over animals (Genesis 1:28, Psalm 8).",
+      "source": "Qohelet 3:18-22",
+      "source_snippet": "",
+      "tags": ["Verse", "Unit_11", "Qohelet", "human_animal_equality"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "In Qohelet 3:19–21, what does Qohelet consider and then doubt regarding the ruach of humans versus animals?",
+      "back": "He entertains the idea that death equalizes humans and animals only in body, while their ruach may differ in fate — the human ruach rising upward, the animal ruach descending downward — but he doubts this distinction and leans toward thinking both spirits undergo the same process at death.",
+      "context_logic": "Shows Qohelet weighing (and ultimately being skeptical of) exactly the kind of soul/body separation belief that becomes prominent in Second Temple Jewish literature and Greek philosophy discussed later in the unit.",
+      "source": "Qohelet 3:18-22",
+      "source_snippet": "",
+      "tags": ["Verse-Text_Relation", "Unit_11", "Qohelet", "ruach", "afterlife"]
+    },
+    {
+      "type": "Argument",
+      "front": "What practical conclusion does Qohelet draw in 3:18–22 from his uncertainty about the fate of the ruach?",
+      "back": "In the absence of reliable information about what happens after death, it is better for humans to focus on enjoying their lives on earth.",
+      "context_logic": "This carpe-diem conclusion is the practical upshot of Qohelet's skepticism and reappears in the unit's summary as one pole of a Second Temple debate over the afterlife.",
+      "source": "Qohelet 3:18-22",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_11", "Qohelet", "carpe_diem"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does Qohelet's doubt about human superiority over animals conflict with mainstream biblical ideas found in the primeval stories?",
+      "back": "Mainstream biblical literature repeatedly emphasizes human dominion over animals, e.g., Genesis 1:28 ('have dominion over the fish of the sea and over the birds of the air and over every living thing that moves upon the earth') and Psalm 8 ('you have put all things under their feet, all sheep and oxen... the beasts of the field, the birds of the air, and the fish of the sea'). Qohelet's skepticism about any real difference between humans and animals directly challenges this convention.",
+      "context_logic": "Demonstrates Qohelet's deviation from standard biblical anthropology, setting up the later explanation that this deviation reflects engagement with Greek philosophical debates over human/animal distinction.",
+      "source": "Genesis 1:28; Psalm 8",
+      "source_snippet": "have dominion over the fish of the sea",
+      "tags": ["Contrast", "Unit_11", "Qohelet", "human_animal_equality", "dominion"]
+    },
+    {
+      "type": "Concept",
+      "front": "How much interest does the Bible generally show in the afterlife, and how does this compare to neighboring cultures?",
+      "back": "The Bible shows relatively little interest in the afterlife in general, especially compared to neighboring cultures such as Mesopotamia, Ugarit, and Egypt, though it still portrays a certain picture of post-death reality (Sheol).",
+      "context_logic": "Sets the baseline First Temple-period picture of death against which Qohelet's unusual ideas about the ruach will later be shown to deviate.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_11", "afterlife", "Sheol"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Genesis 37:35 (Jacob's statement) tell us about the biblical conception of Sheol?",
+      "back": "Jacob says 'I shall go down to Sheol,' showing that the dead are conceived as descending to Sheol, which is located under the earth.",
+      "context_logic": "One of the primary verses establishing the standard First Temple picture of Sheol as a subterranean realm of the dead.",
+      "source": "Genesis 37:35",
+      "source_snippet": "I shall go down to Sheol",
+      "tags": ["Verse", "Unit_11", "Sheol", "afterlife"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the key characteristics of Sheol in classical biblical literature, and what verses illustrate each?",
+      "back": "Sheol is under the earth (Jacob: 'I shall go down to Sheol,' Genesis 37:35); it is often identified with the grave and is dark ('are your wonders known in the darkness?', Psalm 88); it is quiet/silent; and there is no return from it (Job: 'those who go down to Sheol do not come up,' Job 7:9). A dead person can nonetheless be temporarily summoned from Sheol, as in Saul's summoning of Samuel's spirit (1 Samuel 28).",
+      "context_logic": "Builds the full profile of the standard biblical afterlife picture — dark, silent, permanent — against which Qohelet's speculation about a distinct, possibly ascending ruach stands out as anomalous.",
+      "source": "Genesis 37:35; Psalm 88; Job 7:9; 1 Samuel 28",
+      "source_snippet": "those who go down to Sheol do not come up",
+      "tags": ["Concept", "Unit_11", "Sheol", "afterlife", "darkness"]
+    },
+    {
+      "type": "Concept",
+      "front": "How are the dead in Sheol described in terms of their existence and capacities, and what other names are used for them?",
+      "back": "The dead — also called Rephaim or Metim — exist in a kind of eternal sleep (Psalm 13); their physical existence is faint and minimal, like a dim shadow of the living person. They are silent and, unlike the living, cannot praise God (Psalm 6); they are forgotten by God, who performs no miracles for them.",
+      "context_logic": "Completes the picture of First Temple-period Sheol as diminished, passive existence, reinforcing that a soul with independent, conscious, potentially immortal existence is foreign to this worldview.",
+      "source": "Psalm 13; Psalm 6",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_11", "Sheol", "Rephaim", "afterlife"]
+    },
+    {
+      "type": "Concept",
+      "front": "Does the idea of a soul existing separately from the body after death, granting eternal life, appear in First Temple biblical literature?",
+      "back": "No — this idea is simply not known in biblical literature from the First Temple period, despite rare exceptions like the ascension of Elijah, which do not change the overall picture.",
+      "context_logic": "Explicitly states the absence of soul-body dualism and immortality of the soul in earlier biblical thought, which is the baseline the unit will show changing by the Second Temple period.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_11", "afterlife", "immortality_of_soul", "First_Temple_period"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the term ruach primarily denote in the Bible, and how is this illustrated in Genesis 2:7?",
+      "back": "Ruach primarily denotes the breath-capacity of living creatures — the air inhaled and exhaled in breathing, hence the life force within them. In Genesis 2:7, God breathes a breath of life into man (an exhalation from the creator's mouth into man's nostrils), turning the dust-body into a living being.",
+      "context_logic": "Establishes the basic First Temple meaning of ruach as breath/life-force, which the unit later contrasts with the broader, more spirit/soul-like meaning ruach acquires in Second Temple literature and in Qohelet.",
+      "source": "Genesis 2:7",
+      "source_snippet": "God breathed a breath of life into man",
+      "tags": ["Concept", "Unit_11", "ruach", "Genesis_2_7"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to the basic biblical mechanism, what happens to a person's ruach at death, and does it persist independently?",
+      "back": "At death, God reclaims the breath and the body returns to dust ('when you take away their breath, they die and return to their dust'). The Bible does not imply this reclaimed breath is preserved — it simply returns and merges with God, ceasing to exist as an independent entity.",
+      "context_logic": "This is the key point of difference from later belief: in First Temple thought the ruach does not survive as a distinct, identity-bearing entity after death, unlike the later immortality-of-soul concept.",
+      "source": "Job",
+      "source_snippet": "when you take away their breath, they die and return to their dust",
+      "tags": ["Concept", "Unit_11", "ruach", "death", "First_Temple_period"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What secondary meanings did ruach and nephesh acquire in the Bible, and what dichotomy do they NOT express in First Temple usage?",
+      "back": "Ruach also came to denote a living creature, and nephesh sometimes refers to a person's essence or inner character. However, these biblical uses do not reflect a spirit/body dichotomy, and do not express the notion that the spirit could separate from the body after death and be preserved independently while retaining the dead person's identity.",
+      "context_logic": "Clarifies that even the more figurative First Temple uses of ruach/nephesh fall short of true soul-body dualism, sharpening the later contrast with Qohelet's and Second Temple literature's usage.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_11", "ruach", "nephesh", "soul_body_dualism"]
+    },
+    {
+      "type": "Argument",
+      "front": "What three unusual features of Qohelet 3:18–22 does the lecture set out to explain via historical context?",
+      "back": "(1) The idea that the spirit is distinct from the body and may exist after it; (2) the idea that both human and animal spirits are preserved after death but occupy separate cosmic spheres; (3) Qohelet's inability to decide between competing views, and his unusual claim that there is no fundamental difference between humans and animals.",
+      "context_logic": "This transition paragraph poses the questions that the rest of the unit answers by locating Qohelet in Hellenistic Judea rather than earlier Israelite tradition.",
+      "source": "Qohelet 3:18-22",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_11", "Qohelet", "ruach", "human_animal_equality"]
+    },
+    {
+      "type": "Argument",
+      "front": "Where and when does modern research place the composition of Qohelet, and why does this matter?",
+      "back": "Qohelet was written during the Second Temple period, specifically by an author living in Ptolemaic-period Jerusalem in the 3rd century BC. This identification of Hellenistic Judea as the setting explains many of the book's unique linguistic and ideational features, including why Qohelet's doubt about human/animal distinction fits a Hellenistic environment where Greek philosophy frequently addressed these questions.",
+      "context_logic": "This is the central historical claim of the lecture: dating and localizing Qohelet to Ptolemaic Jerusalem is what licenses reading it against Greek philosophy rather than Mesopotamian/Egyptian material.",
+      "source": "",
+      "source_snippet": "Ptolemaic-period Jerusalem",
+      "tags": ["Argument", "Unit_11", "Qohelet", "Hellenistic_period", "Ptolemaic_Jerusalem"]
+    },
+    {
+      "type": "Concept",
+      "front": "What did Diogenes of Apollonia (5th century BC) argue about the spirit shared by humans and animals?",
+      "back": "He believed humans and animals share the same spirit, manifested both in the air both species breathe and in their soul and intellect, which he held to be similar to each other.",
+      "context_logic": "Direct Greek philosophical parallel to Qohelet's 'one spirit for all' idea, supporting the claim that Qohelet's questioning of human/animal distinction reflects Greek intellectual currents.",
+      "source": "",
+      "source_snippet": "one spirit for all",
+      "tags": ["Concept", "Unit_11", "Greek_philosophy", "Diogenes_of_Apollonia", "human_animal_equality"]
+    },
+    {
+      "type": "Concept",
+      "front": "What did Pythagoras argue regarding the spirit shared among humans, animals, and gods?",
+      "back": "Pythagoras was credited with the argument that humans, animals, and gods all share the same spirit, which also constitutes the soul of the world.",
+      "context_logic": "A second Greek philosophical precedent for the 'one spirit for all' idea Qohelet entertains, reinforcing the Hellenistic-context reading of the passage.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_11", "Greek_philosophy", "Pythagoras", "human_animal_equality"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What was the opposing Greek philosophical view to Diogenes' and Pythagoras' 'shared spirit' idea, and what criteria did it use?",
+      "back": "The idea that humans are essentially different from animals gained popularity among important philosophical schools, which proposed various defining characteristics — such as aspiration for justice, the ability to create culture and technology, speech, and proximity to the divine.",
+      "context_logic": "Shows that Qohelet's back-and-forth in 3:18-22 mirrors a genuine live debate in Greek philosophy between 'shared spirit' and 'human distinctiveness' camps, not a personal invention.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_11", "Greek_philosophy", "human_animal_equality"]
+    },
+    {
+      "type": "Context",
+      "front": "What major change in the perception of death occurred in Israel starting from the early Second Temple period?",
+      "back": "New and diverse ideas about life after death emerged, especially belief in a future resurrection of the dead, seen in Daniel and 2 Maccabees, both dating from that period.",
+      "context_logic": "Establishes the Second Temple shift away from the passive Sheol picture, one of two new afterlife concepts (alongside immortality of the soul) that help explain Qohelet's dilemmas.",
+      "source": "Daniel; 2 Maccabees",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_11", "Second_Temple", "resurrection", "afterlife"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the belief in the 'immortality of the soul,' and how did it relate to the expanding meaning of ruach/nephesh?",
+      "back": "It is the belief in the eternal life of the human spirit after its separation from the body. This developed alongside an expansion of ruach/nephesh: ruach, which in the First Temple period sometimes already denoted a person's identity or inner quality, came to more distinctly represent a person's full mental dimension — consciousness, thoughts, memories, feelings — with spirit and body sometimes described as oppositional and the spirit as immortal.",
+      "context_logic": "This is the second (and more directly relevant) Second Temple afterlife development, providing the semantic and conceptual background for Qohelet's expanded use of ruach in 3:18-22.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Concept", "Unit_11", "immortality_of_soul", "ruach", "Second_Temple"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the Book of Enoch (specifically the Book of Watchers) illustrate the developing belief in the immortality of the soul?",
+      "back": "Enoch is an apocryphal Second Temple text whose earliest parts are probably contemporary with Qohelet (3rd century BCE); many passages emphasize the contrast between soul and body. Its Book of Watchers section (roughly 3rd–2nd century BC) describes Enoch's journey to the ends of the earth, where he is shown the places where the souls of the dead are kept — the righteous separately from the wicked — awaiting the great day of judgment.",
+      "context_logic": "Provides a contemporary Second Temple Jewish literary parallel (rather than a Greek one) for the soul/body dualism Qohelet entertains, showing the idea was in the air in his own cultural milieu.",
+      "source": "Book of Enoch / Book of Watchers",
+      "source_snippet": "the places where the souls of the dead are kept",
+      "tags": ["Concept", "Unit_11", "Book_of_Enoch", "immortality_of_soul", "Second_Temple"]
+    },
+    {
+      "type": "Context",
+      "front": "How does Josephus's account of Eleazar ben Yair's speech at Masada reflect the development of the immortality-of-soul belief?",
+      "back": "Josephus, writing three centuries after Qohelet by which time the idea was more widespread, presents the immortality of the soul as a central component of Jewish theology in the Roman period. He places in Eleazar ben Yair's speech before the mass suicide at Masada a long passage describing the soul's immortal qualities, the burden the body imposes on it while alive (pulling it down to earth), and its liberation to eternal life at death.",
+      "context_logic": "Shows the trajectory of the belief from Qohelet's tentative 3rd-century BCE questioning to its full, widespread articulation three centuries later, and its further development in rabbinic literature.",
+      "source": "Josephus",
+      "source_snippet": "the burden imposed on it by the body pulling it down to earth",
+      "tags": ["Context", "Unit_11", "Josephus", "immortality_of_soul", "Masada"]
+    },
+    {
+      "type": "Contrast",
+      "front": "With which figure is the belief in the soul's eternal, separable nature especially associated in Greek heritage, and how does this differ from him?",
+      "back": "The belief is particularly associated with Socrates, who explained how the soul is united with the divine after death and lives forever. The belief in the immortality of the soul likely entered Jewish discourse through contact with Greek culture.",
+      "context_logic": "Identifies the specific Greek philosophical source-tradition for the immortality-of-soul idea that entered Second Temple Judaism and that Qohelet is grappling with.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_11", "Socrates", "immortality_of_soul", "Greek_philosophy"]
+    },
+    {
+      "type": "Context",
+      "front": "Why was the idea of the soul's immortality controversial in Second Temple Judaism, according to Josephus?",
+      "back": "Because immortality was a new idea in Jewish discourse of the period, it was controversial — Josephus testifies that the different Jewish sects of the time disagreed on whether there is life after death and, if so, what its nature is.",
+      "context_logic": "Explains why Qohelet himself seems undecided in 3:18-22 — he is reflecting a genuinely unsettled, contested question among his contemporaries, not merely being enigmatic.",
+      "source": "Josephus",
+      "source_snippet": "",
+      "tags": ["Context", "Unit_11", "Josephus", "immortality_of_soul", "Second_Temple"]
+    },
+    {
+      "type": "Argument",
+      "front": "How should the term ruach be interpreted in Qohelet 3:18–22, according to the lecture's summary, and why?",
+      "back": "It should be interpreted in its broad Second Temple sense — not as the 'breath of life' common in First Temple sources, but as a spiritual entity holding a person's essence and consciousness — because the passage reflects the Second Temple controversy over life after death, not earlier biblical usage.",
+      "context_logic": "This is the interpretive payoff of the whole unit: reading ruach through its expanded Second Temple meaning resolves the apparent strangeness of Qohelet 3:18-22.",
+      "source": "Qohelet 3:18-22",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_11", "Qohelet", "ruach", "Second_Temple"]
+    },
+    {
+      "type": "Argument",
+      "front": "What two competing views does Qohelet's dilemma in 3:18–22 represent, and which does he end up leaning toward?",
+      "back": "One view advocates the eternal life of the soul after death; the other denies this and suggests instead enjoyment of the present world. In the absence of evidence for the first view, Qohelet tends to embrace the second.",
+      "context_logic": "Summarizes Qohelet's resolution of the debate, tying together the human/animal question and the fate-of-the-ruach question into a single carpe-diem conclusion grounded in skepticism about the newer immortality belief.",
+      "source": "Qohelet 3:18-22",
+      "source_snippet": "",
+      "tags": ["Argument", "Unit_11", "Qohelet", "immortality_of_soul", "carpe_diem"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Why does Qohelet's comparative context differ from that of earlier biblical wisdom books like Proverbs and Job?",
+      "back": "Because Qohelet is a late, Hellenistic-era book, its comparanda are Greek philosophy and Second Temple Jewish literature (Enoch, Daniel, 2 Maccabees, Josephus), rather than the Mesopotamian and Egyptian material used for earlier biblical wisdom books like Proverbs and Job.",
+      "context_logic": "This is the unit's closing methodological statement, explicitly confirming why the comparative method shifts away from ANE material for this one book.",
+      "source": "",
+      "source_snippet": "",
+      "tags": ["Contrast", "Unit_11", "Qohelet", "Hellenistic_period", "comparative-method"]
+    }
+  ]
+}

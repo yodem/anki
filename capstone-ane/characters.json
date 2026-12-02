@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "book": "Whole course",
+    "work": "Course Capstone",
+    "chapter": "Characters",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "00 Course Overview::Characters",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Contrast",
+      "front": "Who is Marduk, and why is his status relative to Tiamat the central point of contrast between Enuma Elish and Genesis 1?",
+      "back": "Marduk is the young hero-god and patron deity of Babylon who defeats the primordial sea-goddess Tiamat in single combat, splits her corpse to build the cosmos, and is crowned king of the gods. Because Marduk himself belongs to the same divine-natural continuum as Tiamat, his victory (per Kaufmann) is only a difference of degree, not of kind — unlike Genesis 1's God, who stands wholly outside and above the material he shapes.",
+      "context_logic": "Marduk is the course's paradigm case (Units 2 and 4) for the qualitative-vs-quantitative distinction between polytheism and monotheism; every subsequent theological contrast in the course traces back to this single comparison.",
+      "source": "",
+      "tags": ["capstone", "character", "Marduk"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is Tiamat, and what linguistic and narrative connections tie her to the biblical tehom?",
+      "back": "Tiamat is the personified primordial sea-goddess of Enuma Elish, slain by Marduk and split into the heavens and the waters below. Her name is likely etymologically related to Hebrew tehom ('the deep') in Genesis 1:2, though grammatically feminine versus the Hebrew's masculine form — a similarity too close for coincidence, yet not close enough (per the shared-source argument) to prove Genesis 1 borrowed directly from Enuma Elish.",
+      "context_logic": "Tiamat anchors Unit 2's methodological lesson that a striking parallel (shared name, shared splitting-of-waters motif) does not by itself prove direct literary dependence — it may instead point to shared ancient background.",
+      "source": "Gen 1:2",
+      "tags": ["capstone", "character", "Tiamat"]
+    },
+    {
+      "type": "Concept",
+      "front": "Who is Apsu in Enuma Elish, and what role does his death play in setting up the Marduk-Tiamat conflict?",
+      "back": "Apsu is the primordial fresh-water god, Tiamat's mate, whose plan to destroy the noisy younger gods leads to his own defeat and killing by the god Ea. His death provokes Tiamat's later war against the gods, which Marduk ultimately wins — situating both Apsu (fresh water) and Tiamat (sea) as the two personified bodies of water that, in Genesis 1:2, are demythologized into a single, inanimate primeval 'deep.'",
+      "context_logic": "Apsu completes Unit 2's picture of the two-waters cosmology shared by Enuma Elish and Genesis 1, and demonstrates how Israelite religion strips personhood from natural elements that remain divine agents in Mesopotamian myth.",
+      "source": "",
+      "tags": ["capstone", "character", "Apsu"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What recurring role does the god Ea play across the Mesopotamian flood tradition, and what does his position reveal about Mesopotamian theology of divine conflict?",
+      "back": "Ea, the god of wisdom, secretly warns Atrahasis/Utnapishtim of Enlil's flood decree despite an oath of secrecy among the gods, and later persuades an angry Enlil that indiscriminate destruction was excessive. Ea's quiet defiance shows Mesopotamian gods checking one another through private loyalty and negotiation — a stark contrast to the Bible's single sovereign God, who alone decides both to destroy and to save, with no rival deity to circumvent Him.",
+      "context_logic": "Ea is the course's key example (Unit 3) of Mesopotamian polytheism's internal politics — a plot mechanism entirely absent from Genesis, where God's decision to save Noah answers to no other divine will.",
+      "source": "",
+      "tags": ["capstone", "character", "Ea"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Why does Enlil decide to send the flood in Atrahasis and Gilgamesh, and how does this motive shape the course's argument about biblical monotheism?",
+      "back": "Enlil, chief god of the Mesopotamian pantheon, is disturbed by the growing noise of an overpopulated humanity and, after three failed lesser measures (plague, drought, blocked water), decrees total annihilation by flood, later scolded by Ea for using an indiscriminate method. This capricious, self-interested motive contrasts with Genesis 6, where God's decision rests on a moral judgment about human 'violence' and 'corruption' — the same 'noise' motif that the Bible echoes at Sodom is reinterpreted there as sin, not disturbance.",
+      "context_logic": "Enlil is the throughline connecting Unit 3 (flood) and Unit 12 (Sumerian city laments, where he and Anu jointly decree cities' destruction) — a single Mesopotamian pattern of divine caprice that the Bible consistently converts into moral causation.",
+      "source": "",
+      "tags": ["capstone", "character", "Enlil"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Ishtar function across two different genres discussed in this course, and what does she reveal about the range of ANE goddess-imagery available for comparison?",
+      "back": "Ishtar (goddess of love, fertility, and war) appears as the divine speaker reassuring King Esarhaddon through prophetesses at Nineveh ('I am Ishtar of Arbela... fear not!'), and separately as addressee of the Akkadian 'Great Prayer to Ishtar,' whose lament structure (crisis, enemies, animal imagery, praise) parallels Psalms 42-43. Across both contexts she exemplifies how a single major Mesopotamian deity could occupy roles — royal protector and personal petitionary god — that the Bible splits between God's care for the king/nation and God's care for the individual sufferer.",
+      "context_logic": "Ishtar links Unit 8 (Neo-Assyrian prophecy to kings) and Unit 16 (personal lament prayer) — a cross-unit thread showing the same deity operating in genres the Bible keeps rhetorically distinct but structurally comparable.",
+      "source": "",
+      "tags": ["capstone", "character", "Ishtar"]
+    },
+    {
+      "type": "Context",
+      "front": "What is the Epic of Gilgamesh's structural role in transmitting the Mesopotamian flood story, and how was it discovered?",
+      "back": "Gilgamesh, legendary hero-king, undertakes a quest for eternal life after his friend Enkidu's death; his search leads him to Utnapishtim, the flood's sole survivor, who narrates the flood story that occupies Tablet XI of the canonical twelve-tablet epic (compiled by Sîn-lēqi-unninni). This tablet was the first Mesopotamian flood account ever recovered — by George Smith in 1872 — proving for the first time that the biblical flood story had a genuine cuneiform parallel.",
+      "context_logic": "Gilgamesh anchors Unit 3's origin story for the entire field of Bible-ANE comparative study; its discovery is the course's founding 'detective story' for why comparative research became possible at all.",
+      "source": "",
+      "tags": ["capstone", "character", "Gilgamesh"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does Utnapishtim's reward for surviving the flood differ from Noah's, and what does this reveal about the two traditions' view of the human/divine boundary?",
+      "back": "Utnapishtim (Gilgamesh Tablet XI) is granted eternal life and elevated to divine status by Enlil after surviving the flood — 'Utnapishtim and his woman shall be like us gods!' — an act of apotheosis Gilgamesh himself can never attain. Noah, by contrast, remains fully human throughout and after the flood, gaining no immortality or special wisdom; his sole distinction is moral righteousness, reflecting the Bible's rejection of any blurring between human and divine categories.",
+      "context_logic": "The Noah/Utnapishtim contrast is the course's central case (Units 3-4) for demythologization: identical plot, opposite theological payoff regarding what a human being can become.",
+      "source": "Gen 6:9",
+      "tags": ["capstone", "character", "Utnapishtim"]
+    },
+    {
+      "type": "Context",
+      "front": "What does the Atrahasis epic uniquely contribute to the Mesopotamian flood tradition that Gilgamesh Tablet XI does not fully preserve?",
+      "back": "Atrahasis ('Most Wise'), the Old Babylonian epic's protagonist, survives a divine escalation — plague, drought, blocked water, then flood — each averted (except the last) through Ea's covert intervention, giving the fullest account of the gods' motive (human noise) and their graduated attempts at population control before the flood itself. The Ark Tablet (deciphered by Irving Finkel) later added the detail that Atrahasis's boat was round and that animals boarded 'two by two,' paralleling Genesis 6-7.",
+      "context_logic": "Atrahasis is the course's model for how the flood story survived for over a millennium in more or less stable form, and demonstrates that no single Mesopotamian text is the exclusive source of the biblical account — the parallels are spread across several versions.",
+      "source": "",
+      "tags": ["capstone", "character", "Atrahasis"]
+    },
+    {
+      "type": "Context",
+      "front": "Who is Ziusudra, and what does his fragmentary Sumerian source contribute to the flood-tradition landscape?",
+      "back": "Ziusudra ('long life') is the flood hero of the earliest known Mesopotamian version, a fragmentary Sumerian tablet describing humanity's creation followed by the gods' plan to destroy it by flood. Along with Atrahasis and Utnapishtim, he represents a third, independent naming tradition for the same flood hero, showing the story's deep roots and wide circulation in Sumerian as well as Akkadian long before any possible contact with Israel.",
+      "context_logic": "Ziusudra completes the course's map of Mesopotamian flood-hero names (Unit 3) that a student must keep straight — one story, three names, across Sumerian and two stages of Akkadian tradition.",
+      "source": "",
+      "tags": ["capstone", "character", "Ziusudra"]
+    },
+    {
+      "type": "Argument",
+      "front": "Across the whole course, how does Noah's characterization function as the paradigm case for 'demythologization' of ANE material?",
+      "back": "Noah is chosen for righteousness ('blameless in his age... walked with God,' Gen 6:9), remains passive and fully human, gains no immortality, and receives God's blessing to 'be fruitful and multiply' — directly inverting the Mesopotamian flood motif where population growth angers the gods. Every element of the Mesopotamian flood hero that implies divine caprice, human apotheosis, or theogony is systematically absent from or reversed in Noah's story.",
+      "context_logic": "Noah is the course's single most reused example (Units 3 and 4) for demonstrating how biblical authors adapted a borrowed ANE narrative skeleton to a monotheistic, non-mythological theology.",
+      "source": "Gen 6:9; 9:1,7",
+      "tags": ["capstone", "character", "Noah"]
+    },
+    {
+      "type": "Argument",
+      "front": "How does the course reframe the book of Job's central question by situating it in the Mesopotamian 'righteous sufferer' genre?",
+      "back": "Job — a blameless man whose suffering the reader (but not Job) knows stems from a divine wager with Satan — is presented as the most prominent biblical exemplar of a wider ANE genre attested in Sumerian ('Man and His God'), Akkadian (Ludlul bēl nēmeqi), and the dialogic Babylonian Theodicy. What distinguishes Job is that its narrative frame guarantees the reader's certainty of his innocence, a certainty none of the Mesopotamian sufferer-texts formally provides for their own protagonists.",
+      "context_logic": "Job (Units 9-10) reframes 'why do the innocent suffer' from a uniquely biblical crisis into a shared ANE literary-theological problem, with innocence-certainty as the master comparative axis across all the parallel texts.",
+      "source": "Job 30; Job 9:8-13",
+      "tags": ["capstone", "character", "Job"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does Qohelet require a completely different set of comparanda than every other book studied in this course?",
+      "back": "Qohelet's late biblical Hebrew and skeptical ideas (doubting human superiority over animals, uncertain fate of the ruach after death) place its composition in Ptolemaic-period Jerusalem, the 3rd century BCE — centuries after the Mesopotamian world that grounds the rest of the course. Its authentic comparanda are therefore Greek philosophy (Diogenes of Apollonia, Pythagoras, Socrates) and Second Temple Jewish literature (Enoch, Daniel, Josephus), not Mesopotamia or Egypt.",
+      "context_logic": "Qohelet (Unit 11) is the course's explicit methodological pivot: comparative work must match comparanda to a text's actual date and milieu, not apply Mesopotamia reflexively to 'the Bible' as a monolith.",
+      "source": "Eccl 3:18-22",
+      "tags": ["capstone", "character", "Qohelet"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the Babylonian Chronicles' independent record of Nebuchadnezzar's campaigns let historians cross-check and explain Jeremiah's own chronology?",
+      "back": "Several of Jeremiah's oracles (chs. 25, 36, 46) are precisely dated to the fourth year of King Jehoiakim; the externally-dated Babylonian Chronicles show this was the year of Nebuchadnezzar's decisive victory at Carchemish (605 BCE), confirming Jeremiah's long-standing warning that reliance on Egypt against Babylon would fail. The following year's unscheduled fast (Jer 36:9) likewise lines up with the Chronicles' report of Nebuchadnezzar sacking nearby Ashkelon.",
+      "context_logic": "Jeremiah is the course's case study (Unit 13) for using ANE administrative records for historical reconstruction rather than cultural or theological comparison — a distinct comparative method from the rest of the course.",
+      "source": "Jer 25:1-5; 36:9-10; 46:2",
+      "tags": ["capstone", "character", "Jeremiah"]
+    },
+    {
+      "type": "Concept",
+      "front": "What role does Baruch son of Neriah play in transmitting Jeremiah's prophecies, and how does the Babylonian Chronicles illuminate the reaction to his public reading?",
+      "back": "Baruch is Jeremiah's scribe, who writes down twenty-three years of the prophet's oracles at his dictation (Jer 36) and reads them aloud in the Temple in Jehoiakim's fifth year — provoking fear among officials but cold defiance from the king, who burns the scroll. The Babylonian Chronicles show this reading coincided with Nebuchadnezzar's sack of nearby Ashkelon, explaining why a message previously ignored for years suddenly terrified Judah's court.",
+      "context_logic": "Baruch's personal oracle (Jer 45) and his role as scribe make him the course's human lens (Unit 13) for how externally-dated ANE records can explain an otherwise-puzzling shift in a biblical audience's emotional reaction.",
+      "source": "Jer 36; 45",
+      "tags": ["capstone", "character", "Baruch"]
+    },
+    {
+      "type": "Argument",
+      "front": "How does King Jehoiakim's Egypt-aligned policy, read against the Babylonian Chronicles, vindicate Jeremiah's prophetic warnings within the course's historical unit?",
+      "back": "Jehoiakim, installed on Judah's throne by Egypt, pursued a pro-Egyptian, anti-Babylonian policy against Jeremiah's repeated warnings; the Babylonian Chronicles' account of Nebuchadnezzar's crushing victory at Carchemish (605 BCE) and subsequent campaigns confirms that this policy was a historic miscalculation. Jehoiakim's defiant burning of Jeremiah's scroll (Jer 36) crystallizes the clash between prophetic and royal assessments of Babylonian power.",
+      "context_logic": "Jehoiakim is the course's political anchor (Unit 13) for demonstrating how an externally-dated ANE administrative source (not myth, law, or theology) can resolve a purely historical puzzle internal to a biblical book.",
+      "source": "Jer 36; 2 Kings 24",
+      "tags": ["capstone", "character", "Jehoiakim"]
+    },
+    {
+      "type": "Context",
+      "front": "How does Hammurabi Law 146 both illuminate and complicate Sarah's treatment of Hagar in Genesis 16?",
+      "back": "Sarah, unable to bear children, gives her slave-girl Hagar to Abraham to obtain offspring through her ('It may be that I shall obtain children by her,' Gen 16:2) — paralleling Hammurabi Law 146, where a nadītu-priestess who gives her husband a slave-girl may not sell her once she has borne children, but may mark her lowered status. The parallel only partially applies, however, since the Hammurabi law addresses a special priestly class, not an ordinary wife like Sarah.",
+      "context_logic": "Sarah's case (Unit 7) is the course's example of moving from law-to-law to law-to-narrative comparison, using ANE legal custom to illuminate — but not simply justify — a biblical character's actions.",
+      "source": "Gen 16:2",
+      "tags": ["capstone", "character", "Sarah"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What do the Hammurabi and Nuzi-type legal parallels reveal about the two different moments of Sarah's mistreatment of Hagar?",
+      "back": "Hagar, Sarah's Egyptian slave-girl who bears Abraham's son Ishmael, is first mistreated (Gen 16) in a manner Hammurabi Law 146 seems to permit for a childless wife's slave, but is later banished with her son (Gen 21:10) in a way an Old Assyrian/Nuzi-type contract explicitly forbids — protecting a slave-girl's children from expulsion once she has given her husband offspring. The two Mesopotamian legal sources thus offer contrasting verdicts on Sarah's conduct at two different points in the story.",
+      "context_logic": "Hagar's story (Unit 7) shows how comparative law can nuance rather than flatten a biblical narrative — different ANE legal sources apply differently to different moments of the same story, and some scholars use these parallels to argue for the patriarchal narratives' historicity.",
+      "source": "Gen 16; Gen 21:10",
+      "tags": ["capstone", "character", "Hagar"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Moses's speech in Deuteronomy recast Israel's relationship to God using a human political genre attested across the ANE?",
+      "back": "In Deuteronomy, Moses delivers laws under the term berit ('covenant') and twice invokes 'heaven and earth' as eternal witnesses (Deut 4:26; 30:19) — a structure paralleling ANE vassal treaties (the Hittite Suppiluliuma-Huqqana treaty, the Aramaic Sefire inscriptions, and Esarhaddon's VTE), where kings bound subjects to loyalty under divine witness. Unlike those treaties' human kings, however, God is never subject to the witnesses Moses invokes — only Israel is bound.",
+      "context_logic": "Moses's covenant speech is Unit 14's central comparative case: the same treaty genre, terminology, and structure recur across three languages/cultures, with God consistently occupying the overlord role that human kings hold elsewhere.",
+      "source": "Deut 4:26; 5:2; 29:1; 30:19",
+      "tags": ["capstone", "character", "Moses"]
+    },
+    {
+      "type": "Context",
+      "front": "Why is Hammurabi's law code treated as a 'foundation stone' of ANE-Bible comparative research, even though he ruled over a millennium before any prophet discussed in this course?",
+      "back": "Hammurabi transformed Babylon into the leading Old Babylonian kingdom (from 1763 BCE) and issued the ~300-law code inscribed on his famous stele, showing him receiving justice-symbols from the sun-god Shamash. His goring-ox laws (LH 250-252) supply the course's flagship example (Unit 6) of a specific, structural, point-for-point parallel with biblical law (Exod 21:28-32) — distinguishing genuine textual/legal kinship from vaguer cultural resemblance.",
+      "context_logic": "Hammurabi anchors the course's law units (6-7) and recurs in the patriarchal-narrative units (7) via his nadītu law, making him the single most cross-referenced ANE king in the syllabus after Nebuchadnezzar.",
+      "source": "LH 250-252; 146",
+      "tags": ["capstone", "character", "Hammurabi"]
+    },
+    {
+      "type": "Concept",
+      "front": "What two very different roles does King Esarhaddon play across the units on ANE prophecy and covenant?",
+      "back": "Esarhaddon is both a Neo-Assyrian king reassured by prophetesses speaking for Ishtar of Arbela ('fear not!') in Unit 8's prophecy material, and the author of the Vassal Treaties of Esarhaddon (672 BCE) in Unit 14 — a succession treaty binding subjects to love and report disloyalty against his heir Ashurbanipal, whose terminology (dabab surate) closely parallels Deuteronomy 13's language for a treacherous prophet inciting rebellion (dibber sarah).",
+      "context_logic": "Esarhaddon's VTE is the tightest verbal/structural parallel to Deuteronomy in the whole course precisely because it is closest in language and date to biblical Hebrew among the three treaty comparanda.",
+      "source": "Deut 13:6",
+      "tags": ["capstone", "character", "Esarhaddon"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Ashurbanipal connect the course's discussion of Mesopotamian textual survival to the covenant-treaty unit?",
+      "back": "Ashurbanipal built the great library at Nineveh (30,000+ tablets) that preserves most surviving copies of Enuma Elish and other core texts discussed throughout the course, marking his reign a cultural 'Golden Age'; he is also named as the designated heir in his father Esarhaddon's Vassal Treaties, which demand that subjects 'love Ashurbanipal... like yourselves' — the closest verbal parallel to Deuteronomy's command to love God.",
+      "context_logic": "Ashurbanipal links Unit 1 (historical framework, library/Golden Age) to Unit 2 (Enuma Elish's manuscript source) and Unit 14 (VTE's 'love' language) — a single figure threading three separate units together.",
+      "source": "",
+      "tags": ["capstone", "character", "Ashurbanipal"]
+    },
+    {
+      "type": "Context",
+      "front": "How does Sennacherib's Lachish campaign illustrate the course's point about corroborating biblical and Assyrian sources?",
+      "back": "Sennacherib's palace reliefs at Nineveh depict his 701 BCE siege of Lachish in vivid detail, with a captioned scene showing the king receiving the city's surrender — matching the biblical account of his Judah campaign (2 Kings 18-19), in which Jerusalem was spared but Lachish destroyed. He is later named, via his seal, in his son Esarhaddon's Vassal Treaties as the source of the treaty's authenticating seal of destinies.",
+      "context_logic": "Sennacherib is the course's example (Unit 1) of direct, mutually corroborating Assyrian and biblical evidence for a single historical campaign — a rarer and more concrete case than the literary/theological parallels dominating most of the course.",
+      "source": "2 Kings 18-19",
+      "tags": ["capstone", "character", "Sennacherib"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are Nebuchadnezzar II's two very different legacies across the course's units on building technology and biblical history?",
+      "back": "Nebuchadnezzar II both destroyed Jerusalem and the First Temple (2 Kings 24-25) and rebuilt Babylon's temple, ziggurat, and famous Ishtar Gate, embodying the same Mesopotamian building achievements the Tower of Babel story evokes; the Babylonian Chronicles' account of his victory over Egypt at Carchemish (605 BCE) also independently confirms and dates Jeremiah's prophetic chronology under King Jehoiakim.",
+      "context_logic": "Nebuchadnezzar is the course's most cross-referenced ANE king, linking Unit 1 (empire history), Unit 5 (ziggurat/Tower of Babel material culture), and Unit 13 (Jeremiah's historical anchoring).",
+      "source": "2 Kings 24:12-16; 25",
+      "tags": ["capstone", "character", "Nebuchadnezzar"]
+    },
+    {
+      "type": "Context",
+      "front": "How does Cyrus the Great mark the transition point between the course's Babylonian and Persian-period material?",
+      "back": "Cyrus, founder of the Persian Empire, defeated Nabonidus in 539 BCE, ending the Babylonian Empire and eventually issuing the edict (Ezra 1) permitting Judean exiles to return; the Al-Yahudu tablets show that the cuneiform administrative record remained stable across this transition, simply substituting a Persian king's name for a Babylonian one on otherwise identical documents.",
+      "context_logic": "Cyrus closes the course's historical arc (Unit 1) and reappears in Unit 17 as the marker separating the tablets' Neo-Babylonian and Persian-period phases, illustrating administrative continuity beneath imperial change.",
+      "source": "Ezra 1",
+      "tags": ["capstone", "character", "Cyrus"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is Yehezkel Kaufmann's central claim about the difference between monotheism and polytheism, and how does it organize multiple units of the course?",
+      "back": "Kaufmann argued the gap between Israelite religion and its ANE environment is qualitative, not quantitative — the Bible's God is transcendent and external to nature, with no theogony, myth, or apotheosis, while Mesopotamian gods are embedded in and subject to nature's laws. His seven-volume The History of the Israelite Faith frames Unit 4's entire treatment of the theological difference between the two cultures, and is the explicit intellectual foundation Moshe Greenberg cites for his own theory of biblical law (Unit 6).",
+      "context_logic": "Kaufmann is the course's most influential single scholar, since his 'transcendence thesis' is the shared ancestor of both the creation-theology unit (4) and the biblical-law-uniqueness unit (6) via Greenberg's acknowledged debt to him.",
+      "source": "",
+      "tags": ["capstone", "character", "Kaufmann"]
+    },
+    {
+      "type": "Argument",
+      "front": "What is Moshe Greenberg's argument about the source of biblical law, and how did Raymond Westbrook's research qualify it?",
+      "back": "Greenberg argued that because God alone (not any king) legislates in the Bible, biblical crimes become sins against God, explaining features like the death penalty for a goring ox's owner and the rejection of vicarious punishment. Westbrook's broader survey of ANE legal collections showed that Israelite and Mesopotamian law actually share far more principles than they differ, meaning Greenberg's distinctive features must be read as exceptions within a shared legal culture, not proof of a wholly separate biblical system.",
+      "context_logic": "The Greenberg-Westbrook sequence (Units 6-7) is the course's model of a two-step scholarly debate: a strong uniqueness thesis, followed by a broader comparative correction that narrows but does not eliminate its force.",
+      "source": "M. Greenberg, 'Some postulates of biblical criminal law' (1960)",
+      "tags": ["capstone", "character", "Greenberg"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does Umberto Cassuto's reading strategy differ from a plain direct-borrowing hypothesis, and where does the course apply it?",
+      "back": "Cassuto argued that the Bible's creation, sea-monster, and Tower of Babel narratives are not neutral retellings of Mesopotamian material but deliberate, quiet polemics — 'the Torah intended to sound a protest' against Babylonian myths and against Babylonian pride in the ziggurat and city of Babel. His method, building on Kaufmann's transcendence thesis, treats comparative parallels as evidence of conscious theological argument rather than passive cultural borrowing.",
+      "context_logic": "Cassuto's polemical reading is applied across three separate units (2, 4, 5 — Genesis 1, sea monsters, Tower of Babel), making him the course's key exponent of reading biblical differences as intentional rather than incidental.",
+      "source": "U. Cassuto, A Commentary on the Book of Genesis (1961)",
+      "tags": ["capstone", "character", "Cassuto"]
+    },
+    {
+      "type": "Argument",
+      "front": "What broader claim does Raymond Westbrook's research support about biblical law's place within ANE legal culture as a whole?",
+      "back": "Westbrook demonstrated, through numerous cross-cultural legal parallels (e.g., medical compensation laws, laws on miscarriage from blows, and betrothed-girl rape laws shared across the Bible, Hammurabi's code, the Hittite laws, and others), that Israel possessed a legal legacy common to the whole ANE — meaning the features shared between Israelite and Mesopotamian law outweigh their disparities.",
+      "context_logic": "Westbrook is the necessary corrective (Unit 7) to Greenberg's uniqueness thesis, shifting the course's argument from isolated case studies (the goring ox) to a systematic, discipline-wide comparative claim.",
+      "source": "",
+      "tags": ["capstone", "character", "Westbrook"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What did Albrecht Alt conclude about the origin of apodictic law, and how does this parallel the Kaufmann/Greenberg debates elsewhere in the course?",
+      "back": "Alt (1934) distinguished casuistic law ('if a man...') — the general ANE legal inheritance, dominant in Mesopotamian codes — from apodictic law (direct, unconditional commands like the Ten Commandments), which he found largely absent from Mesopotamian codes and therefore argued was a specifically Israelite legal innovation, later linked by Shalom Paul to Israel's unique covenantal, personal relationship with God.",
+      "context_logic": "Alt's casuistic/apodictic distinction (Unit 7) is structurally the same move as Kaufmann's qualitative/quantitative distinction (Unit 4) and Greenberg's divine-vs-royal legislator claim (Unit 6) — the course's recurring pattern of locating Israel's difference in kind, not degree.",
+      "source": "",
+      "tags": ["capstone", "character", "Alt"]
+    }
+  ]
+}

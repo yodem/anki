@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "book": "Genesis 11 / Mesopotamian ziggurats",
+    "work": "Unit 05 — Tower of Babel",
+    "chapter": "5.3 Building Technology in Israel",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "05 Tower of Babel",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "What two variables differentiate Israelite from Mesopotamian building technology according to this material?",
+      "back": "The building material itself (stone vs. brick) and the adhesive/cement used to bind it (clay/lime vs. bitumen), both dependent on the availability of raw materials in each region.",
+      "context_logic": "Sets up the systematic two-axis contrast developed across the following paragraphs.",
+      "source": "",
+      "source_snippet": "differences relate both to the building material itself and to the cement",
+      "tags": ["Context", "Unit_05", "building_technology", "israel_mesopotamia_contrast"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why was stone the dominant building material in the hill country of Israel while brick dominated in Mesopotamia?",
+      "back": "Israel's mountainous heartland is rich in stone, whereas Mesopotamia's great rivers supply abundant clay, so each region built with its locally abundant raw material.",
+      "context_logic": "Explains the geographic/environmental logic behind the material contrast.",
+      "source": "",
+      "source_snippet": "the Land of Israel's mountain area is abundant with stone",
+      "tags": ["Concept", "Unit_05", "stone", "israel"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the key material contrast between Israelite and Mesopotamian construction highlighted in this lecture?",
+      "back": "Israel used stone as its primary building material, while Mesopotamia used brick made from river and canal clay.",
+      "context_logic": "States the core contrast directly, setting up its application to Genesis 11:3's 'brick for stone.'",
+      "source": "",
+      "source_snippet": "brick, made from clay, became the dominant Mesopotamian building material",
+      "tags": ["Contrast", "Unit_05", "stone", "brick"]
+    },
+    {
+      "type": "Context",
+      "front": "How does regional geography, rather than differing skill or preference, explain the stone/brick divide between Israel and Mesopotamia?",
+      "back": "The choice of building material tracked the natural resources available in each region — stone in Israel's hills, clay along Mesopotamia's rivers — not differing technological sophistication.",
+      "context_logic": "Reinforces that the material contrast is environmentally, not culturally, determined — important for correctly reading the biblical author's stance.",
+      "source": "",
+      "source_snippet": "this difference is naturally dependent on the availability of the appropriate raw materials",
+      "tags": ["Context", "Unit_05", "geography", "building_material"]
+    },
+    {
+      "type": "Concept",
+      "front": "What adhesive materials were used in Israelite construction, and for what purpose?",
+      "back": "Clay, sometimes combined with lime, was used to strengthen and seal buildings in Israel.",
+      "context_logic": "Establishes the Israelite counterpart to Mesopotamian bitumen, needed to interpret Genesis 11:3's second half.",
+      "source": "",
+      "source_snippet": "the adhesive was usually clay, sometimes combined with lime",
+      "tags": ["Concept", "Unit_05", "clay", "israel"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the two-axis contrast between Israelite and Mesopotamian building technology?",
+      "back": "Building material: stone (Israel) vs. brick (Mesopotamia); binding material: clay/lime (Israel) vs. bitumen (Mesopotamia) — two parallel, systematic regional differences.",
+      "context_logic": "Synthesizes both axes of contrast established in this and the previous paragraph.",
+      "source": "",
+      "source_snippet": "the two regions differ systematically along two parallel axes",
+      "tags": ["Contrast", "Unit_05", "building_material", "adhesive"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why did Mesopotamia rely on bitumen rather than clay/lime as an adhesive?",
+      "back": "Bitumen was a locally abundant natural resource in Mesopotamia, serving the same binding and sealing function that clay and lime served in Israelite construction.",
+      "context_logic": "Explains the environmental basis for Mesopotamia's adhesive choice, mirroring the material-choice logic already established.",
+      "source": "",
+      "source_snippet": "bitumen was used for similar adhesive purposes",
+      "tags": ["Concept", "Unit_05", "bitumen", "mesopotamia"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does the second half of Genesis 11:3 state, and in what language does the lecture quote it?",
+      "back": "In Hebrew, 'ותהי להם הלבנה לאבן והחמר היה להם לחמר' — 'And they had brick for stone, and bitumen for clay' — describing Mesopotamian building practice.",
+      "context_logic": "Provides the exact verse whose interpretation depends on the Israel/Mesopotamia material contrast just established.",
+      "source": "Genesis 11:3",
+      "source_snippet": "And they had brick for stone, and bitumen for clay",
+      "tags": ["Verse", "Unit_05", "genesis_11", "hemar"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How does Genesis 11:3's phrase 'brick for stone, bitumen for clay' frame Mesopotamian technology from an Israelite point of view?",
+      "back": "It presents Mesopotamian materials (brick, bitumen) as substitutes standing in for the materials normal in Israel (stone, clay), framing the foreign practice as an inversion of what was customary at home.",
+      "context_logic": "Shows how the verse encodes an Israelite perspective on a foreign technology rather than a neutral, foreign-eye description.",
+      "source": "Genesis 11:3",
+      "source_snippet": "presents Mesopotamian building methods from an Israelite point of view",
+      "tags": ["Verse-Text_Relation", "Unit_05", "genesis_11", "israelite_perspective"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Genesis 11:3 reveal about the biblical author's knowledge of Mesopotamian building technology?",
+      "back": "It shows detailed, accurate familiarity with real Mesopotamian construction methods, even though the description is filtered through a local Israelite viewpoint that treats those methods as an inversion of the norm.",
+      "context_logic": "Draws the broader conclusion about the author's ethnographic accuracy that underlies the whole comparative reading of the unit.",
+      "source": "Genesis 11:3",
+      "source_snippet": "the biblical author is familiar with Mesopotamian building technologies",
+      "tags": ["Concept", "Unit_05", "authorial_knowledge", "genesis_11"]
+    },
+    {
+      "type": "Concept",
+      "front": "Until when were kiln-baked (fired) bricks unknown in ancient Israel?",
+      "back": "Kiln-baked bricks were unknown in Israelite building practice until Roman times; only simple sun-dried bricks were occasionally used, mainly in the valleys.",
+      "context_logic": "Establishes the factual basis for why mentioning fired bricks signals genuine Mesopotamian, not local, knowledge.",
+      "source": "",
+      "source_snippet": "the use of the more prestigious kiln-baked bricks was unknown in Israel until Roman times",
+      "tags": ["Concept", "Unit_05", "kiln_baked_brick", "israel"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "Why does the mention of burned/kiln-baked bricks in Genesis 11:3 point to first-hand Mesopotamian knowledge rather than local experience?",
+      "back": "Kiln-baked brick was a technology Israelite audiences would not have encountered in their own building practice, so its specific mention indicates the author's genuine familiarity with Mesopotamian, not local, construction methods.",
+      "context_logic": "Connects the archaeological fact about kiln-baked brick to the interpretation of the verse's authorial voice.",
+      "source": "Genesis 11:3",
+      "source_snippet": "reflects the author's first-hand familiarity with Mesopotamian civilization",
+      "tags": ["Verse-Text_Relation", "Unit_05", "kiln_baked_brick", "genesis_11"]
+    },
+    {
+      "type": "Context",
+      "front": "What distinguishes ordinary sun-dried brick use from the more prestigious kiln-baked variety in ancient Israel and Mesopotamia?",
+      "back": "Simple sun-dried brick appeared occasionally in Israelite valleys, but the more prestigious, technologically demanding kiln-baked brick remained a distinctly Mesopotamian practice absent from Israel until the Roman period.",
+      "context_logic": "Sharpens the distinction between the two brick technologies, reinforcing why the biblical mention of burning is diagnostic.",
+      "source": "",
+      "source_snippet": "was known here and there in ancient Israel, especially in the valleys",
+      "tags": ["Context", "Unit_05", "kiln_baked_brick", "sun_dried_brick"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does the use of kiln-baked bricks in the Tower of Babel story signal an especially ambitious, prestigious project?",
+      "back": "In Mesopotamia, kiln-baked bricks were reserved for prestigious public construction rather than ordinary houses; the builders' investment of capital and energy in burned bricks marks their tower and city as an unusually grand undertaking.",
+      "context_logic": "Sets up the following lecture's identification of the tower as a ziggurat, a prestigious public monument.",
+      "source": "",
+      "source_snippet": "they therefore invested much capital and energy in the preparation of burned bricks",
+      "tags": ["Concept", "Unit_05", "kiln_baked_brick", "prestige_construction"]
+    }
+  ]
+}

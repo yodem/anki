@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "book": "Genesis / Kaufmann",
+    "work": "Unit 04 — The Creating God — Theology",
+    "chapter": "4.1 Introduction",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "04 The Creating God — Theology",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Context",
+      "front": "How does Unit 4 build on the comparative work done in earlier units on the Flood story?",
+      "back": "Earlier units compared the biblical Flood story to extra-biblical (Mesopotamian) parallels and found both similarities and differences, many of them theological (the nature of God, his relationship to humans, his interaction with the world). Unit 4 widens the scope from a single story to the theological dimension in general, surveying scholars who use comparison to characterize biblical religion as a whole.",
+      "context_logic": "Frames the unit as moving from literary/narrative comparison to systematic theological comparison, setting up Kaufmann's model as the central case.",
+      "source": "",
+      "source_snippet": "This unit widens the scope of the theological dimension of comparative research",
+      "tags": ["Context", "Unit_04", "comparative_method", "unit_overview"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is Umberto Cassuto's scholarly agenda when comparing the Bible to extra-biblical literature?",
+      "back": "Cassuto represents a school of thought that emphasizes the theological differences between the Bible and its ancient Near Eastern parallels, using comparative research specifically to sketch the outline of the Bible's religious revolution — i.e., comparison as a tool to highlight biblical distinctiveness rather than shared background.",
+      "context_logic": "Establishes the 'difference-emphasizing' school (Cassuto, later Kaufmann, Sarna, Muffs, Wright) that the unit will contrast with scholars like Wellhausen who stress continuity.",
+      "source": "",
+      "source_snippet": "using comparative research to sketch the outline of the Bible's religious revolution",
+      "tags": ["Concept", "Unit_04", "Cassuto", "religious_revolution"]
+    }
+  ]
+}

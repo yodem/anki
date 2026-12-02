@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "book": "Ancient Near East (Mesopotamian history)",
+    "work": "Unit 01 — Historical & Cultural Introduction",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "01 Historical & Cultural Introduction::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Argument",
+      "front": "What is the central thesis of this course about why the ancient Near East matters for reading the Bible?",
+      "back": "The Bible is not an isolated, self-contained revelation but part of a rich multicultural fabric formed through constant dialogue with neighboring civilizations. Modern archaeology recovered that lost context (Sumerians, Akkadians, Hittites, Hurrians, Elamites, Ugaritians, etc.), making it possible — for the first time since antiquity — to read biblical stories, genres, and theology as responses to, not products of, a vacuum.",
+      "context_logic": "This is the course's founding claim: everything that follows (creation myths, law, prophecy, wisdom) is built on the premise that the Bible must be read against its cultural environment, not purely from within itself.",
+      "source": "",
+      "tags": ["overview", "Unit_01", "comparative_method", "thesis"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How did the pre-modern view of the Bible differ from the modern comparative view, and what caused the shift?",
+      "back": "Pre-modern exegetes saw the Bible as an utterly unique, isolated divine work, interpretable only internally or through later religious tradition — not because they chose isolation, but because the ancient Near Eastern world was simply lost to them. The 19th-20th century archaeological recovery of Mesopotamian languages and cultures triggered a 'scientific revolution' that made the original cultural context accessible for the first time, enabling genuinely comparative (rather than purely internal) biblical interpretation.",
+      "context_logic": "Frames the epistemological turning point of the whole discipline: comparative ANE-biblical study is only ~200 years old and depends entirely on archaeology, which is why this unit front-loads Mesopotamian history before any textual comparison begins.",
+      "source": "",
+      "tags": ["overview", "Unit_01", "comparative_method", "archaeology"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does this course focus specifically on Mesopotamia rather than surveying all ancient Near Eastern cultures equally?",
+      "back": "Mesopotamia is treated as the single most fertile source for understanding the Bible, both qualitatively (the range of relevant genres — myth, law, prophecy, wisdom) and quantitatively (the sheer volume of surviving cuneiform documentation, e.g. tens of thousands of tablets from single periods like Ur III or Ashurbanipal's library).",
+      "context_logic": "Justifies the unit's structure: rather than a broad ANE survey, the course builds a Mesopotamian historical backbone because that is where the richest comparative material lies.",
+      "source": "",
+      "tags": ["overview", "Unit_01", "Mesopotamia", "method"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the linguistic relationship between Sumerian, Akkadian, and Hebrew, and why does it matter methodologically?",
+      "back": "Sumerian is the oldest attested written language (~3200 BCE) but is a linguistic isolate with no known relatives. Akkadian (with its Babylonian and Assyrian dialects), by contrast, is a Semitic language and a direct relative of Hebrew, Aramaic, and Arabic. This kinship is part of why Akkadian/Babylonian-Assyrian sources offer especially close linguistic and conceptual parallels to biblical Hebrew texts.",
+      "context_logic": "A student must know this distinction to understand why Akkadian material (law codes, myths, wisdom texts) is comparatively closer to the Bible than Sumerian material, even though Sumerian is older.",
+      "source": "",
+      "tags": ["overview", "Unit_01", "Akkadian", "Sumerian", "language"]
+    },
+    {
+      "type": "Concept",
+      "front": "Sketch the Mesopotamian chronological framework this unit establishes, period by period.",
+      "back": "Early Dynastic (c. 2800–2350 BCE, first literary/royal texts) → Akkadian Empire (24th–23rd c. BCE, Sargon, first true empire) → Ur III (21st c. BCE, Ur-Nammu, first law code, peak bureaucracy) → Old Babylonian/Old Assyrian (2000–1600 BCE, Amorite penetration, Mari, Hammurabi) → Kassite/Middle Assyrian (1595–1155 BCE, Ludlul Bel Nemeqi) → Neo-Assyrian Empire (934–610 BCE, first direct contact with Israel) → Neo-Babylonian Empire (626–539 BCE, Nebuchadnezzar II to Cyrus's conquest in 539 BCE).",
+      "context_logic": "This sequence is the backbone students must hold in memory to place every later unit's textual parallel (Enuma Elish, Gilgamesh, Hammurabi's Code, Mari prophecy, Ludlul Bel Nemeqi) in its correct historical slot.",
+      "source": "",
+      "tags": ["overview", "Unit_01", "chronology", "Mesopotamia"]
+    },
+    {
+      "type": "Context",
+      "front": "At what point does Mesopotamian history first intersect directly with biblical/Israelite history in independently datable sources, and why is that moment significant?",
+      "back": "Direct historical overlap begins only with the Neo-Assyrian Empire (934–610 BCE): Shalmaneser III's inscriptions and the Black Obelisk name Israelite kings Ahab and Jehu — the first point where Mesopotamian royal records and biblical narrative can be cross-checked against each other rather than merely compared culturally.",
+      "context_logic": "Marks the pivot from cultural/literary comparison (creation myths, flood stories, law) to genuine historical synchronism, which is the exam-relevant turning point separating 'background culture' from 'documented contact.'",
+      "source": "",
+      "tags": ["overview", "Unit_01", "Neo-Assyrian_Empire", "chronology", "exam_focus"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the biblical timeline of destruction that the Assyrian and Babylonian empires map onto, and which kings are the key anchors?",
+      "back": "The Neo-Assyrian kings Tiglath-Pileser III, Shalmaneser V, and Sargon II progressively conquered and exiled the northern Kingdom of Israel (culminating 722 BCE); Sennacherib's 701 BCE campaign against Judah destroyed Lachish but spared Jerusalem. Later, the Neo-Babylonian king Nebuchadnezzar II destroyed Jerusalem and the Temple, ending with Cyrus the Great's conquest of Babylon in 539 BCE.",
+      "context_logic": "This is the single most exam-relevant chronological chain in the unit: it converts an abstract Mesopotamian king-list into the concrete historical scaffolding behind Kings, Chronicles, Isaiah, and Jeremiah.",
+      "source": "2 Kings 16; 2 Kings 18-19; 2 Kings 24-25; 2 Chronicles 28; Isaiah 7-9",
+      "tags": ["overview", "Unit_01", "chronology", "exam_focus", "biblical_history"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the key similarity AND key difference illustrated by the Lachish episode (2 Kings 19 vs. the Lachish reliefs)?",
+      "back": "Similarity: both the Bible and Sennacherib's palace reliefs describe the same 701 BCE campaign against Judah as a single historical event. Difference in emphasis: the biblical account foregrounds Jerusalem's miraculous survival, while the Assyrian relief foregrounds Lachish's thorough conquest and the deportation of its population — each source telling the story from its own ideological vantage point (Judahite/religious vs. Assyrian/imperial propaganda).",
+      "context_logic": "The paradigm case in this unit for how two independent, contemporaneous sources can corroborate the same event while diverging in what they choose to record and celebrate — a template for comparative method used throughout the course.",
+      "source": "2 Kings 19; Lachish reliefs",
+      "tags": ["overview", "Unit_01", "comparative_method", "Sennacherib", "contrast"]
+    },
+    {
+      "type": "Contrast",
+      "front": "The Black Obelisk names Jehu 'of the house of Omri' even though Jehu overthrew that dynasty. What does this teach about using ANE royal sources as historical evidence?",
+      "back": "Extrabiblical Mesopotamian sources can independently confirm the existence of biblical figures and events while still containing errors or simplifications from their own perspective — here, the Assyrians likely used 'house of Omri' as a standing label for the kingdom of Israel regardless of actual dynastic change. Such sources corroborate but must be read critically, not treated as simply objective checks on the biblical text.",
+      "context_logic": "A key methodological caution embedded in this unit: comparative/extrabiblical evidence is powerful but not infallible, and scholars must weigh the ideological bias of each source (Assyrian royal propaganda no less than biblical religious narrative) rather than naively privileging the 'foreign' source as more factual.",
+      "source": "",
+      "tags": ["overview", "Unit_01", "method", "source_criticism", "Black_Obelisk"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does cuneiform textual survival change across Mesopotamian periods, and why does that matter for what we can know?",
+      "back": "Some periods left extraordinarily dense documentation (Ur III: ~150,000 documents in under a century; Ashurbanipal's library: 30,000+ tablets), enabling detailed reconstruction of politics, economy, and literature, while others (e.g. the Kassite period, or Babylonian imperial history generally, since royal inscriptions favored building projects over military reports) are comparatively thin. The unevenness of the evidence base directly shapes how confidently historians can reconstruct any given period — a caution students must apply before treating any comparative claim as equally well-attested across all eras.",
+      "context_logic": "An exam-level methodological point: 'how much we know' about a period is itself a historiographical variable, not a constant, and comparative claims are only as strong as the surviving documentation behind them.",
+      "source": "",
+      "tags": ["overview", "Unit_01", "method", "historiography", "cuneiform"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does the case of Ludlul Bel Nemeqi (the 'Babylonian Job') illustrate about how ANE parallels function even without direct historical contact?",
+      "back": "Ludlul Bel Nemeqi, a Kassite-period (1595–1155 BCE) Akkadian poem about a righteous sufferer who questions divine justice and is ultimately redeemed by Marduk, is treated as a literary/thematic parallel to the biblical Book of Job — not because of direct historical contact between the two texts' eras, but because both cultures independently grappled with the same theological problem (innocent suffering) using structurally similar literary forms.",
+      "context_logic": "Demonstrates that comparative value does not require proven direct influence or chronological overlap; a shared theme and genre across cultures separated by centuries is itself methodologically significant for interpreting biblical wisdom/theodicy literature.",
+      "source": "",
+      "tags": ["overview", "Unit_01", "Ludlul_Bel_Nemeqi", "Job", "comparative_method"]
+    },
+    {
+      "type": "Argument",
+      "front": "What methodological skill is this entire historical/cultural introduction unit designed to equip a student with, beyond memorizing dates?",
+      "back": "The ability to correctly locate any given ANE text or biblical episode within its precise historical-cultural period, so that comparative claims can be evaluated for what kind of relationship they represent: direct historical synchronism and mutual corroboration (e.g. Assyrian annals and 2 Kings), cultural/legal precedent without contact (e.g. Ur-Nammu's or Hammurabi's law codes preceding biblical law), or thematic/literary parallel without provable contact (e.g. Ludlul Bel Nemeqi and Job). Without this chronological and source-critical grounding, comparative claims elsewhere in the course risk becoming vague 'parallelomania' rather than disciplined analysis.",
+      "context_logic": "This is the unit's ultimate 'so what': it is not trivia about kings and dates, but the historical scaffolding that makes every later comparative argument in the course (myth, law, prophecy, wisdom) precise and defensible rather than impressionistic.",
+      "source": "",
+      "tags": ["overview", "Unit_01", "method", "exam_focus", "comparative_method"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does the course treat the British Museum's cuneiform tablet collection as its symbolic starting point?",
+      "back": "The Museum holds roughly 140,000 cuneiform tablets spanning c. 3000 BCE to the 1st century AD — a physical, ongoing testament to the fact that the ancient Near Eastern world is not a closed subject of speculation but an actively studied, still-expanding body of primary evidence (tablets are still being deciphered today), which is precisely what makes rigorous comparative biblical study possible in the first place.",
+      "context_logic": "Reinforces the unit's opening thesis in concrete, memorable form: the material basis for comparative study is a real, physical, still-growing archive, not an abstraction.",
+      "source": "",
+      "tags": ["overview", "Unit_01", "archaeology", "British_Museum", "cuneiform"]
+    }
+  ]
+}

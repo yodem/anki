@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "book": "Deuteronomy / Neo-Assyrian treaties (VTE)",
+    "work": "Unit 14 — Book of Deuteronomy",
+    "chapter": "Overview",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "14 Book of Deuteronomy::Overview",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is the central thesis of this unit's reading of Deuteronomy in its ancient Near Eastern context?",
+      "back": "Deuteronomy presents Israel's relationship with God using the human-to-human political model of a vassal treaty: the book's own term for the laws, berit (\"covenant\"), is the same institution kings across the region used to bind subjects to themselves, and Deuteronomy's structure, terminology, and enforcement mechanisms are drawn from that political genre.",
+      "context_logic": "This is the organizing claim of the whole unit — every subsequent comparison (witnesses, love/loyalty, curses) is a demonstration of this single thesis, not an isolated parallel.",
+      "source": "",
+      "tags": ["overview", "Unit_14", "covenant", "treaty_structure", "berit"]
+    },
+    {
+      "type": "Context",
+      "front": "What three ancient Near Eastern treaty texts anchor the comparative argument of this unit, and why does their range matter?",
+      "back": "The Hittite treaty between Suppiluliuma and his vassal Huqqana of Hayasa (14th century BCE, Hittite), the Aramaic Sefire inscriptions between Bar-Ga'yah and Mati'el (mid-8th century BCE), and Esarhaddon's Vassal Treaties (VTE, 672 BCE, Neo-Assyrian Akkadian). Spanning roughly seven centuries and three languages/cultures, they show that the vassal-treaty genre — not any single source — is the shared ancient Near Eastern background against which Deuteronomy's covenant language should be read; the VTE, being closest in language and date to biblical Hebrew, supplies the tightest verbal parallels.",
+      "context_logic": "Establishes the comparative scope before any individual parallel is drawn — a student must know these three texts as the unit's toolkit, not just isolated VTE quotes.",
+      "source": "",
+      "tags": ["overview", "Unit_14", "Hittite_treaty", "Sefire", "VTE", "method"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What is the core structural comparison between Deuteronomy's covenant and Near Eastern vassal treaties, and where does the parallel stop?",
+      "back": "Similarity: God occupies the position of overlord and Israel the position of vassal, and the book's commandments correspond in content and terminology to standard treaty stipulations, ratified before witnesses and enforced by curses. Difference: unlike the human kings of the Near Eastern treaties — who are themselves subject to divine witnesses like the god Ashur — Israel's God is never subject to the witnesses; it is Moses, not God, who invokes heaven and earth, and in Deuteronomy heaven and earth are natural entities, not deities.",
+      "context_logic": "This is the single most exam-relevant card: it states both the similarity that makes the comparison work and the theological limit that keeps Deuteronomy's monotheism intact.",
+      "source": "",
+      "tags": ["overview", "Unit_14", "covenant", "treaty_structure", "witnesses", "theology"]
+    },
+    {
+      "type": "Concept",
+      "front": "Why does Deuteronomy summon heaven and earth (rather than deities) as covenant witnesses, and how does this compare to the ANE treaties' witness lists?",
+      "back": "Heaven and earth are chosen for their permanence (they outlast any generation, fitting a covenant meant to last forever) and because Deuteronomy's theology ties covenant observance directly to agricultural/heavenly outcomes (rain, produce), making them the most fitting guarantors of the promised future. ANE treaties achieve the same permanence differently: they summon actual gods — including deities of heaven and earth — as witnesses, and the VTE even bears physical cylinder-seal impressions of the god Ashur on the tablet itself as tangible proof of divine witnessing.",
+      "context_logic": "Synthesizes the multiple witness-related granular cards (Deut 4:26, 11:16-17, VTE seals) into one big-picture point: same function (permanent witness/guarantor), different ontology (natural forces vs. actual deities).",
+      "source": "Deuteronomy 4:26; Deuteronomy 11:16-17",
+      "tags": ["overview", "Unit_14", "witnesses", "covenant", "VTE"]
+    },
+    {
+      "type": "Argument",
+      "front": "What does the VTE's physical evidence (the Ashur seals) add to the comparison that the biblical text alone cannot show?",
+      "back": "The VTE tablet carries three actual cylinder-seal impressions naming the god Ashur (one over a thousand years older than the treaty itself) as tangible, dated proof that the treaty's divine witnesses were not merely rhetorical — the god's own seal, with a legend threatening death to anyone who alters it, functioned as real ritual/administrative enforcement. This shows the vassal-treaty tradition's witnessing language reflected genuine legal practice, strengthening the case that Deuteronomy's parallel witness language draws on a real institutional model, not just a literary trope.",
+      "context_logic": "A methodological point: material/archaeological evidence corroborates the textual parallel, which matters for exam questions about why the comparison is taken seriously rather than dismissed as coincidence.",
+      "source": "Vassal Treaties of Esarhaddon (VTE)",
+      "tags": ["overview", "Unit_14", "VTE", "witnesses", "method"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does 'love' mean in Deuteronomy 6:5's command to love God, once read against the ANE treaty tradition?",
+      "back": "\"Love\" is technical political vocabulary for exclusive vassal loyalty, not romantic or purely emotional devotion. The Hittite treaty demands Huqqana hold his king as dear as himself and \"in a protective embrace\"; the VTE plainly commands, \"You shall love Ashurbanipal... like yourselves.\" All three texts — Deuteronomy, the Hittite treaty, and the VTE — use nearly identical language to demand a positive bond of allegiance between vassal and overlord, and specifically loyalty to the exclusion of all rival lords.",
+      "context_logic": "This is the unit's single most striking reinterpretive payoff — reframing one of Deuteronomy's most famous verses as political-treaty language rather than devotional poetry — and a prime exam topic.",
+      "source": "Deuteronomy 6:5",
+      "tags": ["overview", "Unit_14", "love_language", "treaty_terminology", "VTE"]
+    },
+    {
+      "type": "Argument",
+      "front": "How does Deuteronomy 13 operationalize the 'love as exclusive loyalty' idea into concrete law, and what is its ANE parallel?",
+      "back": "Deuteronomy 13 legislates against anyone — a prophet, or even a brother, child, spouse, or closest friend — who incites worship of other gods: such a person must not be heeded, pitied, or shielded, and is to be put to death. The VTE and Sefire treaties impose the identical structure: subjects must report and reject treacherous speech against the sovereign even from intimates, with no concealment permitted. Deuteronomy 13 is thus the legal enforcement mechanism for the loyalty demanded in 6:5, translating the political crime of sedition into the religious crime of urging apostasy.",
+      "context_logic": "Connects the abstract 'love' concept to its concrete legal consequence, and shows the parallel operates at the level of legal structure (who must report whom, and why), not just isolated phrases.",
+      "source": "Deuteronomy 13; Deuteronomy 13:9",
+      "tags": ["overview", "Unit_14", "Deuteronomy_13", "lese_majeste", "VTE", "Sefire"]
+    },
+    {
+      "type": "Concept",
+      "front": "What philological evidence links Deuteronomy 13's language of prophetic 'sedition' directly to Neo-Assyrian treaty vocabulary?",
+      "back": "Deuteronomy 13:6 describes the false prophet as having \"spoken sedition\" (dibber sarah); VTE §57 has subjects swear to report \"treacherous, disloyal talk\" (dabab surate) against the crown prince. Dabab and dibber are cognate Akkadian/Hebrew speech verbs, and surate/sarah are cognate terms for treachery — an audible, consonantal match. This shows the Bible frames the prophet's incitement as an act of lèse-majesté (treasonous speech against a monarch), with a human monarch in Assyria and God as the monarch in the Bible.",
+      "context_logic": "A concrete linguistic 'smoking gun' for the treaty-model thesis, valuable as a specific, citable exam fact beyond the broader thematic parallels.",
+      "source": "Deuteronomy 13:6",
+      "tags": ["overview", "Unit_14", "dibber_sarah", "VTE", "lese_majeste", "philology"]
+    },
+    {
+      "type": "Concept",
+      "front": "How does the curse section of Deuteronomy 28 function as the closing element of the treaty pattern, and what is its closest ANE parallel?",
+      "back": "Chapter 28 — Deuteronomy's longest chapter — supplies the treaty's enforcement clause: a long series of curses for violating the covenant, mirroring how ANE treaties conclude with curse formulas for breach. The VTE offers the closest verbal parallels: its curse of an iron ground and a brazen (rain-blocking) heaven closely matches Deuteronomy 28:23-24's copper skies and iron earth (though in inverted order), and VTE §41's image of blood-soaked ground and flesh fed to eagles and vultures closely echoes Deuteronomy 28:26's unburied corpses eaten by birds and beasts.",
+      "context_logic": "Synthesizes the curse-parallel cards into the unit's third major comparative pillar (after witnesses and love/loyalty), and flags the VTE specifically as offering the tightest verbal matches.",
+      "source": "Deuteronomy 28:23-24; Deuteronomy 28:26",
+      "tags": ["overview", "Unit_14", "Deuteronomy_28", "curses", "VTE"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How do the Sefire and VTE curse traditions differ in technique, and what does this show about the range of ANE curse conventions Deuteronomy draws on?",
+      "back": "The VTE mostly uses direct verbal cursing (declaring a fate: iron ground, no rain, blood-soaked plains), closely matching Deuteronomy's phrasing. The Sefire treaty additionally uses sympathetic magic — a symbolic ritual act meant to enact the curse, such as breaking a bow to symbolize the vassal's military defeat — a technique less directly mirrored in Deuteronomy's own wording but part of the same broader curse tradition. This shows Deuteronomy sits within a spectrum of ANE curse conventions, most closely aligned with the VTE's style specifically.",
+      "context_logic": "Prevents over-simplification — not every ANE comparandum matches Deuteronomy equally closely; the VTE is consistently the tightest parallel, which matters for precise exam answers about which text is being compared.",
+      "source": "",
+      "tags": ["overview", "Unit_14", "curses", "Sefire", "VTE", "method"]
+    },
+    {
+      "type": "Context",
+      "front": "What does this unit teach more broadly about how to read a biblical book's self-description against its ancient Near Eastern context?",
+      "back": "It models a comparative method centered on a key native term: Deuteronomy calls itself a berit, and taking that term seriously as a technical legal-political label (rather than reading it as generic 'promise' or 'religion') opens the door to systematic comparison with a whole known genre of ANE documents — treaties — with a defined structure (parties, witnesses, stipulations, curses) that then maps point-by-point onto the biblical text.",
+      "context_logic": "A methodological takeaway distinct from the content parallels: exam questions may ask what the unit teaches about comparative method itself, not just about Deuteronomy content.",
+      "source": "",
+      "tags": ["overview", "Unit_14", "method", "berit", "comparative_method"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is the exam-level summary chain a student should be able to reproduce for this unit?",
+      "back": "Deuteronomy calls its laws berit (\"covenant\") → this is the same term/institution as ANE vassal treaties (Hittite, Sefire, VTE) → God = overlord, Israel = vassal → the treaty is ratified before permanent witnesses (heaven/earth in Deuteronomy; deities, including Ashur via seal, in the ANE texts) → loyalty is demanded as exclusive \"love\" (political, not romantic) → disloyalty (even by family) must be reported and punished (Deut 13 / VTE §§10, 29, 57) → the covenant closes with curses for breach (Deut 28), closely paralleled by VTE curse formulas (iron ground, brazen sky, corpses for birds).",
+      "context_logic": "The single most exam-testable synthesis, chaining every sub-comparison in the unit into one causal/structural sequence.",
+      "source": "",
+      "tags": ["overview", "Unit_14", "exam_focus", "covenant", "treaty_structure"]
+    }
+  ]
+}

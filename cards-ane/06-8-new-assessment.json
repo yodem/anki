@@ -1,0 +1,165 @@
+{
+  "meta": {
+    "book": "Exodus (Covenant Code) / Laws of Hammurabi",
+    "work": "Unit 06 — Biblical Law I",
+    "chapter": "6.8 Biblical Law and ANE Law — A New Assessment",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "06 Biblical Law I",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "After presenting Greenberg's theory of biblical legal uniqueness, what key question does this lecture raise about its scope?",
+      "back": "Whether the phenomenon Greenberg identified (the Bible adapting Mesopotamian law to reflect a different legal philosophy) covers the entire biblical legal system, or only isolated cases.",
+      "context_logic": "Reframes the unit's arc: Greenberg's examples were selective, so the real test of his theory requires broader comparative evidence.",
+      "source": "",
+      "source_snippet": "how extensive is this phenomenon?",
+      "tags": ["Concept", "Unit_06", "Greenberg", "comparative_law", "ANE_law"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why does answering the scope of Greenberg's theory require turning to broader ANE comparative research rather than his selected examples alone?",
+      "back": "Because Greenberg built his case on a limited set of examples; only a systematic survey of ANE law as a whole can show whether biblical legal distinctiveness is pervasive or exceptional.",
+      "context_logic": "Sets up the methodological pivot to Raymond Westbrook's broader comparative legal scholarship in the next paragraph.",
+      "source": "",
+      "source_snippet": "broader comparative research on ancient Near Eastern law as a whole",
+      "tags": ["Argument", "Unit_06", "Greenberg", "methodology", "comparative_law"]
+    },
+    {
+      "type": "Context",
+      "front": "What had Greenberg's theory already shown about the Bible's relationship to Mesopotamian law?",
+      "back": "That in some cases the Bible adapts Mesopotamian law in ways that reflect a different underlying legal philosophy.",
+      "context_logic": "Establishes the baseline claim being tested for scope in this lecture.",
+      "source": "",
+      "source_snippet": "the Bible adapts Mesopotamian law in a way that seems to reflect a different legal view",
+      "tags": ["Context", "Unit_06", "Greenberg", "ANE_law"]
+    },
+    {
+      "type": "Context",
+      "front": "Who is Raymond Westbrook and what was his central contribution to ANE legal studies?",
+      "back": "A leading scholar of ancient Near Eastern law who published dozens of detailed comparative studies; he demonstrated that the ancient Near East, including Israel, shared a common legal legacy.",
+      "context_logic": "Introduces the scholar whose broad comparative findings answer the scope question raised in the previous paragraph.",
+      "source": "",
+      "source_snippet": "the ancient Near East—including Israel—possessed a common legal legacy",
+      "tags": ["Context", "Unit_06", "Raymond_Westbrook", "comparative_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "What did Westbrook conclude about Israelite law's relationship to the wider ANE legal tradition, based on numerous shared legal principles?",
+      "back": "That Israel shared many legal principles common to all known ancient Near Eastern legal traditions, i.e. Israel was part of a broader regional legal legacy rather than legally isolated.",
+      "context_logic": "This is the thesis that the following paragraphs (three case studies) will substantiate.",
+      "source": "",
+      "source_snippet": "many legal principles shared by all the ancient Near Eastern legal traditions known to us",
+      "tags": ["Concept", "Unit_06", "Raymond_Westbrook", "comparative_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "What law about an injured person's right to compensation is shared across the Bible, the Code of Hammurabi, and the Hittite laws?",
+      "back": "A law providing for medical compensation to a person who has been injured, found in all three legal corpora — one of Westbrook's examples of a common ANE legal legacy.",
+      "context_logic": "First of three case studies Westbrook cites to show shared legal legacy across independent ANE corpora and the Bible.",
+      "source": "Laws of Hammurabi; Hittite Laws",
+      "source_snippet": "an injured person's right to medical compensation",
+      "tags": ["Concept", "Unit_06", "Raymond_Westbrook", "Hammurabi", "Hittite_laws"]
+    },
+    {
+      "type": "Concept",
+      "front": "Which ANE legal corpora, alongside the Bible, contain laws addressing a pregnant woman who miscarries after being struck?",
+      "back": "The Lipit-Ishtar Laws, the Code of Hammurabi, the Middle Assyrian Laws, and the Hittite Laws — in addition to the biblical law — making this the most widely attested of Westbrook's three example cases.",
+      "context_logic": "Shows the depth of the shared legacy: this law appears in four independent Mesopotamian/Anatolian corpora plus the Bible.",
+      "source": "Lipit-Ishtar Laws; Laws of Hammurabi; Middle Assyrian Laws; Hittite Laws",
+      "source_snippet": "pregnant women who suffer blows that cause them to miscarry",
+      "tags": ["Concept", "Unit_06", "Raymond_Westbrook", "miscarriage_law", "comparative_law"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What distinction does the shared Bible/Hittite law on the rape of a betrothed girl draw, and why does it matter comparatively?",
+      "back": "Both legal traditions distinguish between rape occurring in the field versus in the city (affecting the girl's culpability/consequences), showing a shared legal logic rather than an independent biblical innovation.",
+      "context_logic": "Third case study; demonstrates that even a nuanced legal distinction (not just a general prohibition) is shared between Israel and a specific ANE tradition.",
+      "source": "Hittite Laws",
+      "source_snippet": "rape in the field and rape in the city",
+      "tags": ["Contrast", "Unit_06", "Raymond_Westbrook", "Hittite_laws", "betrothed_girl"]
+    },
+    {
+      "type": "Argument",
+      "front": "According to Westbrook's overall findings, do similarities or differences dominate between Israelite and other ANE legal systems?",
+      "back": "The features common to Israelite and other ANE legal systems outweigh the disparities between them, both in philosophy and in specific legal details.",
+      "context_logic": "This is Westbrook's central quantitative/qualitative conclusion, which reframes how Greenberg's distinctive features should be read.",
+      "source": "",
+      "source_snippet": "features common to Israelite and other ancient Near Eastern legal systems outweigh the disparities",
+      "tags": ["Argument", "Unit_06", "Raymond_Westbrook", "comparative_law"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Why would it be a mistake, per this new assessment, to portray biblical law as a fundamentally unique system?",
+      "back": "Because Westbrook's comparative data show the Israelite legal system, in both philosophy and detail, generally belongs to a shared global ANE legal tradition rather than standing apart from it.",
+      "context_logic": "Directly counters an oversimplified reading of Greenberg's theory as claiming total biblical legal uniqueness.",
+      "source": "",
+      "source_snippet": "it would be a mistake to portray biblical law as a unique system",
+      "tags": ["Contrast", "Unit_06", "Greenberg", "Raymond_Westbrook", "comparative_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "How should Greenberg's 'exclusive features' of biblical law be reinterpreted in light of Westbrook's findings?",
+      "back": "As exceptions within an otherwise shared ANE legal culture, not as evidence that biblical law is a wholly separate system.",
+      "context_logic": "This is the synthesis/balanced conclusion the lecture is building toward — reconciling Greenberg's distinctiveness claims with Westbrook's shared-legacy findings.",
+      "source": "",
+      "source_snippet": "Greenberg's distinctive features must be understood as exceptions within an otherwise shared legal culture",
+      "tags": ["Concept", "Unit_06", "Greenberg", "Raymond_Westbrook", "comparative_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "What did Greenberg identify as the single most striking distinctive feature of biblical law?",
+      "back": "The point of origin of the law: the Bible repeatedly stresses that God alone, not any Israelite king, is the source of law.",
+      "context_logic": "Having established that most of biblical law is shared with the ANE, the lecture now isolates the one feature that truly stands apart.",
+      "source": "",
+      "source_snippet": "the only source of law is God rather than any Israelite king",
+      "tags": ["Concept", "Unit_06", "Greenberg", "source_of_law", "divine_lawgiver"]
+    },
+    {
+      "type": "Context",
+      "front": "What recurring biblical formula expresses that God, not a king, is the source of Israelite law?",
+      "back": "\"And God spoke to Moses saying\" — a formula that recurs throughout biblical legal literature to introduce legal passages.",
+      "context_logic": "Concrete textual evidence for Greenberg's claim about the divine origin of biblical law.",
+      "source": "",
+      "source_snippet": "And God spoke to Moses saying",
+      "tags": ["Context", "Unit_06", "Greenberg", "source_of_law", "divine_lawgiver"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the biblical presentation of law's origin contrast with other ANE legal traditions regarding kingship?",
+      "back": "Surrounding ANE traditions credited kings as lawgivers, whereas biblical law is consistently presented as divinely originated rather than royally promulgated.",
+      "context_logic": "This contrast is the core exception Westbrook's balanced view still preserves as genuinely distinctive.",
+      "source": "",
+      "source_snippet": "unlike surrounding ancient Near Eastern legal traditions where kings were credited as lawgivers",
+      "tags": ["Contrast", "Unit_06", "source_of_law", "divine_lawgiver", "ANE_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "According to Weinfeld, how does Israelite law's treatment of the king differ from ancient Near Eastern law?",
+      "back": "Israelite law does not recognize the king as legislator; the king is subject to the law just like his brethren and subjects, since it is God, not the king, who is the righteous judge giving 'just statutes and ordinances.'",
+      "context_logic": "Weinfeld's quotation closes the unit by reinforcing, from a second scholar, the same exception Greenberg identified: the divine (not royal) origin of biblical law.",
+      "source": "",
+      "source_snippet": "the king is subject to the law in the same manner as his brethren and subjects",
+      "tags": ["Concept", "Unit_06", "Weinfeld", "source_of_law", "divine_lawgiver"]
+    },
+    {
+      "type": "Context",
+      "front": "Who, according to Weinfeld, first noted the exceptional attribution of Israelite law to God rather than a king?",
+      "back": "Diodorus Siculus, who wrote that the Jews attribute the law of Moses to God Himself — showing this feature was recognized already in antiquity.",
+      "context_logic": "Provides ancient external corroboration (outside the Bible itself) for the divine-origin claim.",
+      "source": "",
+      "source_snippet": "noted as early as Diodorus the Sicilian",
+      "tags": ["Context", "Unit_06", "Weinfeld", "Diodorus_Siculus", "divine_lawgiver"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does Weinfeld formulate the fundamental contrast between the Mesopotamian and Israelite conceptions of law?",
+      "back": "Mesopotamian law forms part of a royal, secular system, while Israelite law forms part of a religious-sacral system: Israelite law is a divine command, not a royal edict as elsewhere in the ANE.",
+      "context_logic": "This is the unit's closing thesis, crystallizing the one durable point of biblical legal distinctiveness within an otherwise shared ANE legal culture.",
+      "source": "",
+      "source_snippet": "The former forms part of a royal, secular system, the latter part of a religious-sacral system",
+      "tags": ["Contrast", "Unit_06", "Weinfeld", "source_of_law", "divine_lawgiver"]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "meta": {
+    "book": "Exodus (Covenant Code) / Laws of Hammurabi",
+    "work": "Unit 06 — Biblical Law I",
+    "chapter": "6.3 Mesopotamian and Biblical Goring Ox Laws — Similarities",
+    "parentDeck": "Bible & the Ancient Near East",
+    "subDeck": "06 Biblical Law I",
+    "domain": "bible"
+  },
+  "cards": [
+    {
+      "type": "Concept",
+      "front": "What is the general relationship between biblical law and other ancient Near Eastern (ANE) legal collections, according to comparative legal scholarship?",
+      "back": "Biblical law shares many formal and thematic characteristics with other ANE legal collections. In most cases the affinities are of a general nature, but in some instances specific parallels can be identified that seem to suggest direct literary dependence.",
+      "context_logic": "Frames the goring-ox comparison as a test case for the stronger claim of direct literary dependence, rather than merely generic ANE legal resemblance.",
+      "source": "",
+      "source_snippet": "in some instances specific parallels can be identified that seem to suggest a direct literary dependence",
+      "tags": ["Concept", "Unit_06", "comparative_law", "literary_dependence", "biblical_law"]
+    },
+    {
+      "type": "Context",
+      "front": "Which two legal texts does this lecture compare as its main case study of a specific (not merely general) biblical–Mesopotamian legal parallel?",
+      "back": "The goring-ox law in the Book of the Covenant (Exodus 21:28-32) is compared to the parallel Mesopotamian legislation in the Laws of Hammurabi, LH §250-252.",
+      "context_logic": "Identifies the primary texts anchoring the whole comparative unit.",
+      "source": "Exodus 21:28-32; Laws of Hammurabi §250-252",
+      "source_snippet": "we will compare it to the parallel Mesopotamian legislation in the Laws of Hammurabi, LH §250-252",
+      "tags": ["Context", "Unit_06", "goring_ox", "Laws_of_Hammurabi"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Exodus 21:28 legislate regarding an ox that gores a man or woman to death for the first time?",
+      "back": "The ox is to be stoned and its flesh is not to be eaten, but the owner of the ox is not punished — since the goring was unforeseeable.",
+      "context_logic": "Establishes the 'innocent ox' baseline case of no owner liability, against which the 'warned ox' cases are measured.",
+      "source": "Exodus 21:28",
+      "source_snippet": "the ox shall be stoned and its flesh shall not be eaten, but the owner of the ox is not to be punished",
+      "tags": ["Verse", "Unit_06", "goring_ox", "innocent_ox"]
+    },
+    {
+      "type": "Verse",
+      "front": "According to Exodus 21:29, what happens if an ox already known to gore kills someone after its owner was warned but failed to restrain it?",
+      "back": "Both the ox is stoned and the owner is put to death; however, if a ransom is imposed on him, he must pay whatever is laid upon him to redeem his life.",
+      "context_logic": "Defines the 'warned ox' case, the crux of the biblical–Mesopotamian parallel, since liability now attaches to the owner.",
+      "source": "Exodus 21:29",
+      "source_snippet": "the ox shall be stoned and its owner, too, shall be put to death",
+      "tags": ["Verse", "Unit_06", "goring_ox", "warned_ox"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Exodus 21:31 add about a warned ox that gores a man's son or daughter rather than an adult?",
+      "back": "The owner is dealt with according to the same rule as for goring an adult — the warned-ox liability extends to victims who are minors.",
+      "context_logic": "Shows the biblical law generalizes owner liability across victim categories before narrowing to the slave case.",
+      "source": "Exodus 21:31",
+      "source_snippet": "if it gores a man's son or daughter, he shall be dealt with according to the same rule",
+      "tags": ["Verse", "Unit_06", "goring_ox", "warned_ox"]
+    },
+    {
+      "type": "Contrast",
+      "front": "How does the penalty in Exodus 21:32 differ when a warned ox gores a slave rather than a free person?",
+      "back": "The owner pays a fixed sum of thirty shekels of silver to the slave's master, rather than facing death or ransom as for a free victim; the ox is still stoned in either case.",
+      "context_logic": "Sets up the direct comparison with LH §252, where a fixed silver payment likewise replaces capital liability when the victim is a slave.",
+      "source": "Exodus 21:32",
+      "source_snippet": "he shall pay thirty shekels of silver to the master, and the ox shall be stoned",
+      "tags": ["Contrast", "Unit_06", "goring_ox", "slave_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the three principal cases distinguished in the biblical goring-ox law of Exodus 21:28-32?",
+      "back": "(1) Goring by an ox not accustomed to gore, where the act is unpredictable; (2) goring by a known gorer whose owner was warned but failed to take precautions; (3) goring of a slave by such a known, warned ox.",
+      "context_logic": "This three-case structure is what scholars argue is precisely mirrored, case-for-case, in the Laws of Hammurabi.",
+      "source": "Exodus 21:28-32",
+      "source_snippet": "These verses present three principal cases",
+      "tags": ["Concept", "Unit_06", "goring_ox", "biblical_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "What terms does rabbinic literature use for the two types of oxen distinguished in Exodus 21:28-32?",
+      "back": "The 'innocent ox' for an animal with no history of goring, and the 'warned ox' for an animal already known to gore whose owner had been warned.",
+      "context_logic": "This terminology becomes the shorthand used throughout the comparison with the Mesopotamian laws.",
+      "source": "Exodus 21:28-32",
+      "source_snippet": "known in rabbinic literature as the \"innocent ox\" and the \"warned ox\"",
+      "tags": ["Concept", "Unit_06", "innocent_ox", "warned_ox"]
+    },
+    {
+      "type": "Context",
+      "front": "Why does the biblical law's two-tier ox classification (innocent vs. warned) matter for assessing owner liability?",
+      "back": "It ties the owner's culpability to foreseeability: liability escalates only once the owner has been notified of the animal's dangerous propensity and has failed to act — a fault-based, not strict, liability standard.",
+      "context_logic": "This fault-based structure is the specific legal principle scholars point to as unlikely to have arisen independently in two separate legal systems.",
+      "source": "Exodus 21:28-32",
+      "source_snippet": "The two types of oxen distinguished by this law",
+      "tags": ["Context", "Unit_06", "innocent_ox", "warned_ox", "biblical_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Laws of Hammurabi §250 rule when an ox gores a man to death while passing through the streets?",
+      "back": "The case has no basis for a claim — the owner bears no liability, since the goring was unforeseeable, paralleling the biblical 'innocent ox' case.",
+      "context_logic": "Functions as the Mesopotamian counterpart to Exod 21:28 (the innocent-ox case).",
+      "source": "Laws of Hammurabi §250",
+      "source_snippet": "that case has no basis for a claim",
+      "tags": ["Concept", "Unit_06", "goring_ox", "Laws_of_Hammurabi", "innocent_ox"]
+    },
+    {
+      "type": "Concept",
+      "front": "What three conditions must be met under Laws of Hammurabi §251 before an ox owner is held liable for a fatal goring, and what is the penalty?",
+      "back": "The ox must be a known gorer, the authorities of the city quarter must have notified the owner of this, and the owner must have failed to blunt its horns or control it; if it then gores an awīlu (member of the free/elite class) to death, the owner gives 30 shekels of silver.",
+      "context_logic": "This is the Mesopotamian 'warned ox' case, structurally and evidentially matching Exod 21:29.",
+      "source": "Laws of Hammurabi §251",
+      "source_snippet": "he does not blunt its horns or control his ox, and that ox gores to death a member of the awīlu-class, he shall give 30 shekels of silver",
+      "tags": ["Concept", "Unit_06", "goring_ox", "Laws_of_Hammurabi", "warned_ox"]
+    },
+    {
+      "type": "Contrast",
+      "front": "Under Laws of Hammurabi §252, what is the penalty when a warned ox gores a slave to death, and how does it compare to §251's penalty?",
+      "back": "The owner gives 20 shekels of silver — a lesser fixed sum than the 30 shekels owed for a free awīlu-class victim under §251, mirroring the biblical distinction between free persons and slaves.",
+      "context_logic": "Parallels the biblical distinction in Exod 21:32, where a fixed silver payment (30 shekels) replaces capital liability for a slave victim.",
+      "source": "Laws of Hammurabi §252",
+      "source_snippet": "If it is a man's slave, he shall give 20 shekels of silver",
+      "tags": ["Contrast", "Unit_06", "Laws_of_Hammurabi", "slave_law"]
+    },
+    {
+      "type": "Concept",
+      "front": "In what order do Laws of Hammurabi §250-252 present their three goring-ox cases, and how does this compare to the biblical order in Exodus 21:28-32?",
+      "back": "Both texts follow the identical sequence: the innocent ox, the warned ox goring a free person, and the warned ox goring a slave.",
+      "context_logic": "Shared sequencing of cases is one of the structural features cited as evidence for a close relationship between the two law collections.",
+      "source": "Exodus 21:28-32; Laws of Hammurabi §250-252",
+      "source_snippet": "They follow the same order: the innocent ox, the warned ox, and the warned ox that gores a slave",
+      "tags": ["Concept", "Unit_06", "goring_ox", "comparative_law"]
+    },
+    {
+      "type": "Context",
+      "front": "Beyond matching case order, what else do Exodus 21:28-32 and Laws of Hammurabi §250-252 share according to this comparison?",
+      "back": "They agree in specific legal details, not just overall structure — suggesting a closer relationship than a merely generic thematic parallel between ANE legal collections.",
+      "context_logic": "Sets up the following paragraph's detailed criterion-by-criterion comparison of the 'warned ox' definition.",
+      "source": "Exodus 21:28-32; Laws of Hammurabi §250-252",
+      "source_snippet": "The two laws also agree in some of their details",
+      "tags": ["Context", "Unit_06", "comparative_law", "goring_ox"]
+    },
+    {
+      "type": "Concept",
+      "front": "What three criteria define a 'warned ox' in the biblical law of Exodus 21:28-32?",
+      "back": "(a) It has been accustomed to gore in the past; (b) its owner has been warned; (c) yet the owner has not kept it restrained.",
+      "context_logic": "These three criteria are shown to correspond point-for-point with the Mesopotamian definition in LH §251.",
+      "source": "Exodus 21:28-32",
+      "source_snippet": "the 'warned ox' is defined in the Bible on the basis of three criteria",
+      "tags": ["Concept", "Unit_06", "warned_ox", "biblical_law"]
+    },
+    {
+      "type": "Contrast",
+      "front": "What three criteria define a known-gorer ox under Laws of Hammurabi §251, and how do they map onto the biblical criteria for a 'warned ox'?",
+      "back": "(a) The ox is a known gorer; (b) the city-quarter authorities notify the owner that it is a known gorer; (c) the owner does not blunt its horns or control it — matching, point for point, the biblical criteria of prior habit, warning, and the owner's failure to restrain the animal.",
+      "context_logic": "The exact three-part correspondence is presented as stronger evidence of connection than a general thematic resemblance.",
+      "source": "Laws of Hammurabi §251",
+      "source_snippet": "Exactly the same criteria appear in the Code of Hammurabi",
+      "tags": ["Contrast", "Unit_06", "warned_ox", "Laws_of_Hammurabi"]
+    },
+    {
+      "type": "Argument",
+      "front": "Why is the innocent-ox/warned-ox distinction considered especially strong evidence linking the biblical and Mesopotamian goring-ox laws?",
+      "back": "Because this specific two-tier legal principle — liability turning on prior notice of an animal's dangerous habit — is a unique legal principle unknown in other ancient legal systems, making its shared appearance in both corpora unlikely to be coincidental.",
+      "context_logic": "This is the scholarly argument that elevates the parallel from generic ANE resemblance to probable direct connection.",
+      "source": "Exodus 21:28-32; Laws of Hammurabi §251",
+      "source_snippet": "a unique legal principle, unknown in other legal systems",
+      "tags": ["Argument", "Unit_06", "innocent_ox", "warned_ox", "literary_dependence"]
+    },
+    {
+      "type": "Verse",
+      "front": "What does Exodus 21:35 legislate when one man's ox gores another man's ox to death?",
+      "back": "The two owners sell the surviving ox and divide its price, and they also divide the carcass of the dead ox.",
+      "context_logic": "Introduces a second, distinct goring-ox scenario (ox vs. ox) that has its own precise Mesopotamian parallel in the Laws of Eshnunna.",
+      "source": "Exodus 21:35",
+      "source_snippet": "they shall sell the live ox and divide its price, and the dead beast also they shall divide",
+      "tags": ["Verse", "Unit_06", "goring_ox", "Exodus_21"]
+    },
+    {
+      "type": "Context",
+      "front": "How does the case in Exodus 21:35 (ox gores ox) differ in subject matter from the earlier goring-ox cases in Exodus 21:28-32?",
+      "back": "It addresses property loss between two animal owners rather than a human victim, shifting the legal question from bodily/criminal liability to a civil remedy for shared economic loss.",
+      "context_logic": "Marks the transition to a second parallel (with Laws of Eshnunna §53) distinct from the human-victim cases compared to LH §250-252.",
+      "source": "Exodus 21:28-32; Exodus 21:35",
+      "source_snippet": "the case of an ox that gores another ox is addressed",
+      "tags": ["Context", "Unit_06", "goring_ox", "Exodus_21"]
+    },
+    {
+      "type": "Concept",
+      "front": "What does Laws of Eshnunna §53 rule when one ox gores another ox to death?",
+      "back": "The two ox-owners divide the value of the surviving ox and the carcass of the dead ox — the same remedy prescribed in Exodus 21:35.",
+      "context_logic": "Serves as the precise Mesopotamian parallel to the ox-versus-ox case in Exod 21:35.",
+      "source": "Laws of Eshnunna §53",
+      "source_snippet": "the two ox-owners shall divide the value of the living ox and the carcass of the dead ox",
+      "tags": ["Concept", "Unit_06", "Laws_of_Eshnunna", "goring_ox"]
+    },
+    {
+      "type": "Verse-Text Relation",
+      "front": "How precisely does Laws of Eshnunna §53 parallel Exodus 21:35?",
+      "back": "Both texts prescribe an identical remedy: splitting equally both the price of the surviving ox and the carcass of the dead one between the two owners, making this one of the closest parallels discussed in the unit.",
+      "context_logic": "Illustrates a near word-for-word legal parallel, stronger even than the general structural parallel with LH §250-252.",
+      "source": "Exodus 21:35; Laws of Eshnunna §53",
+      "source_snippet": "A precise parallel to this law occurs in the Laws of Eshnunna §53",
+      "tags": ["Verse-Text_Relation", "Unit_06", "Laws_of_Eshnunna", "goring_ox"]
+    },
+    {
+      "type": "Concept",
+      "front": "What is legally unusual ('original') about the equal-division remedy shared by Exodus 21:35 and Laws of Eshnunna §53?",
+      "back": "It disregards the fact that the two oxen might have had different market values — an equal split of value and carcass is imposed regardless of actual worth.",
+      "context_logic": "The oddity of this specific convention — rather than a value-proportional remedy — is what makes its appearance in both texts striking.",
+      "source": "Exodus 21:35; Laws of Eshnunna §53",
+      "source_snippet": "does not take into consideration the fact that the oxen might have different values",
+      "tags": ["Concept", "Unit_06", "Laws_of_Eshnunna", "goring_ox"]
+    },
+    {
+      "type": "Concept",
+      "front": "Beyond the shared legal convention, what additional type of connection may link Exodus 21:35 to Laws of Eshnunna §53?",
+      "back": "Possible borrowing of terminology — biblical law may have adopted linguistic elements from the Mesopotamian legal tradition, a point elaborated further in the lecture's appendix.",
+      "context_logic": "Suggests the parallel may extend from shared legal content to shared vocabulary, strengthening the case for direct contact.",
+      "source": "Exodus 21:35; Laws of Eshnunna §53",
+      "source_snippet": "biblical law may also borrow its terminology from the Mesopotamian one",
+      "tags": ["Concept", "Unit_06", "Laws_of_Eshnunna", "literary_dependence"]
+    },
+    {
+      "type": "Concept",
+      "front": "What are the two main scholarly hypotheses for explaining the similarities between Israelite and Mesopotamian goring-ox laws?",
+      "back": "(1) Direct literary dependence of the Bible on Mesopotamian legal texts; (2) both traditions independently reflect a shared, common ancient Near Eastern legal tradition.",
+      "context_logic": "Frames the open question of transmission that the specific parallels (case order, three-part criteria, equal-division rule) were meant to motivate.",
+      "source": "",
+      "source_snippet": "Some scholars believe that a literary dependence... Others think that we are dealing with a common ancient Near Eastern tradition",
+      "tags": ["Concept", "Unit_06", "literary_dependence", "comparative_law"]
+    },
+    {
+      "type": "Context",
+      "front": "Why can neither the literary-dependence nor the common-tradition hypothesis be conclusively proven for the goring-ox parallels?",
+      "back": "There is no hard data pinpointing the exact time and place of cultural contact between the Israelite and Mesopotamian legal traditions.",
+      "context_logic": "Tempers the strength of the comparative argument: the parallels are impressive, but the mechanism of transmission remains unresolved.",
+      "source": "",
+      "source_snippet": "we cannot point to the exact time and place of the cultural contact",
+      "tags": ["Context", "Unit_06", "literary_dependence", "comparative_law"]
+    }
+  ]
+}
